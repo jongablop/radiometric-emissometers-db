@@ -4,16 +4,18 @@
   "creators": [
     {
       "name": "Gabirondo-López, Jon",
-      "affiliation": "University of the Basque Country EHU",
-      "orcid": ""
+      "affiliation": "University of the Basque Country UPV/EHU",
+      "orcid": "0000-0002-3510-4606"
     },
     {
       "name": "Arredondo, Iñigo",
-      "affiliation": "University of the Basque Country EHU"
+      "affiliation": "University of the Basque Country UPV/EHU",
+      "orcid": "0000-0003-4842-8033"
     },
     {
       "name": "Igartua, Josu M.",
-      "affiliation": "University of the Basque Country EHU"
+      "affiliation": "University of the Basque Country UPV/EHU",
+      "orcid": "0000-0001-7983-5331"
     }
   ],
   "license": "CC-BY-4.0",

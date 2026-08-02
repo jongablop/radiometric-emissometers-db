@@ -1,13 +1,12 @@
 # Radiometric Emissometers DB
 
-A structured, citable dataset of published radiometric emissometer instrument designs,
+[![DOI](https://zenodo.org/badge/1320462913.svg)](https://doi.org/10.5281/zenodo.21762418)
+
+A structured, citable dataset of published radiometric emissometer designs,
 extracted and normalized from the scientific literature: bibliographic metadata,
 instrument specifications, author affiliations, and citation relationships.
 
-This repository holds **data only** — no processing code, no site code. It is built and
-populated by a separate private pipeline repository, and consumed by a separate public
-site repository at a pinned tagged release (see `.zenodo.json` / `CITATION.cff` for how
-to cite a given version).
+The database contains publications reporting new instruments or substantial modifications to existing ones.
 
 ## Contents
 
@@ -84,10 +83,7 @@ Field notes:
   rare paper where Scopus doesn't populate it. `location.affiliations` keeps the full
   author/affiliation list so no information is lost.
 - **`instrument`** only carries the fields that are in scope: detection method, spectral
-  range, direction, temperature measurement/control method, temperature range. Fields such
-  as `semitransparent`, `materials`, `domain`, `vacuum`, `integration_software`,
-  `directional_method`, and `lock_in_amplifier` are intentionally not part of the public
-  schema.
+  range, direction, temperature measurement/control method, temperature range. 
 - **`citations.total_updated`** records when `citations.total` was last pulled from
   Scopus, separate from `meta.updated` (which tracks edits to the record itself) — citation
   counts go stale, this makes that visible.
@@ -98,27 +94,18 @@ Field notes:
 - **`meta.changelog`** is append-only — edits to a record add an entry rather than
   overwriting history.
 - **`instrument.direction`** is one of `directional` (angle-scanning), `normal` (single
-  angle at 0°), or `hemispherical` (integrated over the hemisphere) — the source data
-  distinguishes normal-incidence from angle-scanning measurements, so the schema keeps
-  both rather than collapsing them into one "directional" bucket.
+  angle at near 0°), or `hemispherical` (integrated over the hemisphere).
 
-### Known data quality notes (from `clean.py`'s import)
+### Known data quality notes
 
 - The source spreadsheet doesn't cleanly separate a detection/heating *method* from its
   brand/model (e.g. `"FTIR, Bruker Vertex 70v"`), so `detection_method`,
   `temperature_measurement_method`, and `temperature_control_method` sometimes include a
   brand/model string as a separate list entry rather than only the method name.
-- Values the original curator marked uncertain (trailing `?`/`??`/`???`) had the `?`
+- Values the original curator marked uncertain (trailing `?`) had the `?`
   stripped and were imported as-is; fully unparseable/uncertain values were dropped.
   `spectral_range_um` entries recorded as `"total"` (a total-hemispherical, not spectral,
   measurement) were dropped rather than guessed at.
-  See `radiometric-emissometers-pipeline/clean_report.txt` for the full list of rows this
-  affected.
-- **Known duplicate**: `noid-maki1960emissivity` and
-  `noid-maki1960normalspectralemissivityinfrared` appear to be the same 1960 Maki/Stair/
-  Johnston paper entered twice in the source spreadsheet with slightly different
-  hand-corrected instrument values — not yet resolved, needs a manual decision on which
-  (if not both) to keep.
 
 ## `data/graph.json`
 

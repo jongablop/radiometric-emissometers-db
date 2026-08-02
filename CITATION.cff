@@ -1,12 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
-title: "A database of radiometric emissometer instrument designs"
+title: "A database of radiometric emissometer designs"
 type: dataset
 authors:
-  # TODO: fill in the full author list (keep in sync with .zenodo.json "creators")
-  - family-names: "TODO"
-    given-names: "TODO"
-    affiliation: "TODO"
+  - family-names: "Gabirondo-López"
+    given-names: "Jon"
+    affiliation: "University of the Basque Country UPV/EHU"
+    orcid: "https://orcid.org/0000-0002-3510-4606"
+  - family-names: "Arredondo"
+    given-names: "Iñigo"
+    affiliation: "University of the Basque Country UPV/EHU"
+    orcid: "https://orcid.org/0000-0003-4842-8033"
+  - family-names: "Igartua"
+    given-names: "Josu M."
+    affiliation: "University of the Basque Country UPV/EHU"
+    orcid: "https://orcid.org/0000-0001-7983-5331"
 license: CC-BY-4.0
 repository-code: "https://github.com/jongablop/radiometric-emissometers-db"
 keywords:
@@ -14,4 +22,3 @@ keywords:
   - radiometry
   - instrumentation
   - thermal radiation
-# TODO: set date-released and version when tagging the first Zenodo release
