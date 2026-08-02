@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "A database of radiometric emissometer instrument designs"
+type: dataset
+authors:
+  # TODO: fill in the full author list (keep in sync with .zenodo.json "creators")
+  - family-names: "TODO"
+    given-names: "TODO"
+    affiliation: "TODO"
+license: CC-BY-4.0
+repository-code: "https://github.com/jongablop/radiometric-emissometers-db"
+keywords:
+  - emissivity
+  - radiometry
+  - instrumentation
+  - thermal radiation
+# TODO: set date-released and version when tagging the first Zenodo release

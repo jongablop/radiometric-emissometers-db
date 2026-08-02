@@ -1,0 +1,26 @@
+{
+  "title": "A database of radiometric emissometer instrument designs",
+  "description": "A structured dataset of published radiometric emissometer instrument designs, extracted and normalized from the scientific literature (bibliographic metadata, instrument specifications, author affiliations, and citation relationships).",
+  "creators": [
+    {
+      "name": "TODO: Last, First",
+      "affiliation": "TODO"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "keywords": [
+    "emissivity",
+    "radiometry",
+    "instrumentation",
+    "thermal radiation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "<EKHI Figshare DOI>",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
