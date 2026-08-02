@@ -53,6 +53,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -108,5 +112,14 @@
         "author_position": "last"
       }
     ]
+  },
+  "citations": {
+    "total": 80,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-018-2472-2",
+      "10.1063/5.0073459"
+    ],
+    "cited_by": []
   }
 }

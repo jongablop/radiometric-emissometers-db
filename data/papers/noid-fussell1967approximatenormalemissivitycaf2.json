@@ -43,7 +43,17 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
+  },
+  "citations": {
+    "total": null,
+    "total_updated": null,
+    "cites": [],
+    "cited_by": []
   }
 }

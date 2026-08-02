@@ -49,6 +49,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -92,5 +96,14 @@
         "author_position": "last"
       }
     ]
+  },
+  "citations": {
+    "total": 36,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1016/j.proci.2010.07.042",
+      "10.1109/TIM.2023.3268656"
+    ],
+    "cited_by": []
   }
 }

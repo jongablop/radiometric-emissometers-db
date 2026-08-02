@@ -37,6 +37,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -55,6 +59,17 @@
         "city": "Chania",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 12,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1016/j.ijheatmasstransfer.2012.02.055",
+      "10.1063/1.2393157"
+    ],
+    "cited_by": [
+      "10.1063/1.5116425"
     ]
   }
 }

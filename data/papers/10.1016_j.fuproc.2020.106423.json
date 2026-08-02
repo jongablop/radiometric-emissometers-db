@@ -50,6 +50,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -99,5 +103,14 @@
         "author_position": "corresponding"
       }
     ]
+  },
+  "citations": {
+    "total": 70,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1016/j.ijthermalsci.2024.109454",
+      "10.1109/TIM.2023.3268656"
+    ],
+    "cited_by": []
   }
 }

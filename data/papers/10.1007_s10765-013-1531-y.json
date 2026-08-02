@@ -53,6 +53,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -95,6 +99,24 @@
         "city": "Neubiberg",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 35,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-024-03393-5",
+      "10.1016/j.infrared.2015.10.001",
+      "10.1016/j.jqsrt.2022.108277",
+      "10.1063/1.2393157",
+      "10.1063/5.0073459",
+      "10.1109/TIM.2024.3457934"
+    ],
+    "cited_by": [
+      "10.1007/s10765-008-0442-9",
+      "10.1016/j.applthermaleng.2019.114854",
+      "10.1016/j.expthermflusci.2021.110379",
+      "10.1117/12.542224"
     ]
   }
 }

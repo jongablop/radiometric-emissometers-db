@@ -50,6 +50,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -80,6 +84,24 @@
         "city": "Shenyang",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 36,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-021-02813-0",
+      "10.1016/j.infrared.2020.103572",
+      "10.1063/1.2393157",
+      "10.1109/TIM.2024.3457934"
+    ],
+    "cited_by": [
+      "10.1016/j.applthermaleng.2025.127648",
+      "10.1016/j.expthermflusci.2019.110017",
+      "10.1016/j.expthermflusci.2021.110379",
+      "10.1016/j.ijheatmasstransfer.2015.07.064",
+      "10.1088/1361-6501/ab5e9b",
+      "10.1109/TIM.2019.2944504"
     ]
   }
 }

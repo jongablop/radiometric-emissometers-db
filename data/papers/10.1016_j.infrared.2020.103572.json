@@ -50,6 +50,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -86,6 +90,22 @@
         "city": "Xinxiang",
         "author_position": "corresponding"
       }
+    ]
+  },
+  "citations": {
+    "total": 10,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1063/1.2393157",
+      "10.1063/5.0073459"
+    ],
+    "cited_by": [
+      "10.1007/s10765-018-2472-2",
+      "10.1007/s10765-024-03393-5",
+      "10.1016/j.applthermaleng.2016.11.022",
+      "10.1016/j.ijheatmasstransfer.2021.122092",
+      "10.1063/1.5007225",
+      "10.1088/0026-1394/47/2/S14"
     ]
   }
 }

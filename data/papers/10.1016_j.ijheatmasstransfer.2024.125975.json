@@ -51,6 +51,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -99,6 +103,19 @@
         "city": "Chongqing",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 9,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-015-1866-7"
+    ],
+    "cited_by": [
+      "10.1007/s10765-016-2142-1",
+      "10.1007/s10765-018-2472-2",
+      "10.1016/j.ijheatmasstransfer.2021.122092",
+      "10.1016/j.jqsrt.2020.107316"
     ]
   }
 }

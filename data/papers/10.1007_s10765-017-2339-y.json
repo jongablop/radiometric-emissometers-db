@@ -47,6 +47,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -77,6 +81,18 @@
         "city": "Braunschweig",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 7,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-015-1866-7",
+      "10.1088/1681-7575/ab84ff",
+      "10.1109/TIM.2024.3457934"
+    ],
+    "cited_by": [
+      "10.1016/j.expthermflusci.2021.110379"
     ]
   }
 }

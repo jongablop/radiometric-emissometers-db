@@ -48,6 +48,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -72,6 +76,20 @@
         "city": "Beijing",
         "author_position": "corresponding"
       }
+    ]
+  },
+  "citations": {
+    "total": 2,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-021-02813-0",
+      "10.1007/s10765-022-03129-3",
+      "10.1007/s10765-024-03393-5"
+    ],
+    "cited_by": [
+      "10.1007/s10765-014-1745-7",
+      "10.1007/s10765-016-2142-1",
+      "10.1109/TIM.2019.2944504"
     ]
   }
 }

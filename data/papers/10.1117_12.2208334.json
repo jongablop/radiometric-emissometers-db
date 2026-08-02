@@ -47,6 +47,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -71,6 +75,19 @@
         "city": "Florence",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 1,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1063/1.2393157"
+    ],
+    "cited_by": [
+      "10.1007/s10765-014-1745-7",
+      "10.1016/j.ijheatmasstransfer.2015.07.064",
+      "10.1088/0026-1394/47/2/S14",
+      "10.1364/AO.54.008700"
     ]
   }
 }

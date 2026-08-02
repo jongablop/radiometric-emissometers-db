@@ -49,6 +49,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -74,5 +78,17 @@
         "author_position": "last"
       }
     ]
+  },
+  "citations": {
+    "total": 5,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1016/j.expthermflusci.2021.110379",
+      "10.1016/j.ijthermalsci.2025.110629",
+      "10.1016/j.infrared.2022.104515",
+      "10.1016/j.infrared.2023.105060",
+      "10.1117/12.542224"
+    ],
+    "cited_by": []
   }
 }

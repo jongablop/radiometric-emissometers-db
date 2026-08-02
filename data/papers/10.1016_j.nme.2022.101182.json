@@ -51,6 +51,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -93,6 +97,17 @@
         "city": "Hefei",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 12,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-016-2058-9",
+      "10.1016/j.infrared.2015.10.001"
+    ],
+    "cited_by": [
+      "10.1016/j.ijthermalsci.2024.109454"
     ]
   }
 }

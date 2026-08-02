@@ -44,6 +44,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -62,6 +66,21 @@
         "city": "West Lafayette",
         "author_position": "corresponding"
       }
+    ]
+  },
+  "citations": {
+    "total": 126,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1016/j.ijheatmasstransfer.2012.02.055",
+      "10.1016/j.ijheatmasstransfer.2015.07.064",
+      "10.1016/j.ijheatmasstransfer.2021.122092",
+      "10.1088/0022-3727/42/15/155412",
+      "10.1109/TIM.2019.2944504"
+    ],
+    "cited_by": [
+      "10.1016/j.measurement.2016.04.006",
+      "10.1088/1361-6501/ab5e9b"
     ]
   }
 }

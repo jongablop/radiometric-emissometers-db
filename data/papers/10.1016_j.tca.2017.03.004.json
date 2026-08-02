@@ -52,6 +52,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -100,6 +104,14 @@
         "city": "London",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 34,
+    "total_updated": "2026-08-02",
+    "cites": [],
+    "cited_by": [
+      "10.1007/s10765-013-1400-8"
     ]
   }
 }

@@ -49,6 +49,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -73,6 +77,33 @@
         "city": "Harbin",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 54,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s00340-024-08331-9",
+      "10.1007/s10765-022-03129-3",
+      "10.1016/j.applthermaleng.2019.114854",
+      "10.1016/j.expthermflusci.2021.110379",
+      "10.1016/j.ijheatmasstransfer.2015.07.064",
+      "10.1016/j.ijheatmasstransfer.2017.06.133",
+      "10.1016/j.ijheatmasstransfer.2021.122092",
+      "10.1016/j.ijthermalsci.2025.110629",
+      "10.1016/j.infrared.2015.01.011",
+      "10.1016/j.infrared.2018.06.031",
+      "10.1016/j.infrared.2023.105060",
+      "10.1016/j.measurement.2023.113999",
+      "10.1016/j.solener.2022.01.050",
+      "10.1088/0957-0233/25/9/095501",
+      "10.1109/TIM.2024.3457934",
+      "10.3390/ma12071141",
+      "10.3390/ma15010235"
+    ],
+    "cited_by": [
+      "10.1007/s10765-013-1400-8",
+      "10.1088/1674-1056/25/4/047801"
     ]
   }
 }

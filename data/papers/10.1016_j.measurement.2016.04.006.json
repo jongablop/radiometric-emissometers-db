@@ -47,6 +47,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -84,5 +88,16 @@
         "author_position": "last"
       }
     ]
+  },
+  "citations": {
+    "total": 23,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1016/j.expthermflusci.2021.110379",
+      "10.1016/j.ijheatmasstransfer.2004.10.003",
+      "10.1088/1361-6501/ab5e9b",
+      "10.1109/TIM.2019.2944504"
+    ],
+    "cited_by": []
   }
 }

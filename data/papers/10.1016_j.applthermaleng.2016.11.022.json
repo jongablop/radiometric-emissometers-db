@@ -48,6 +48,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -73,5 +77,19 @@
         "author_position": "corresponding"
       }
     ]
+  },
+  "citations": {
+    "total": 53,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-021-02813-0",
+      "10.1016/j.ijheatmasstransfer.2021.122092",
+      "10.1016/j.ijthermalsci.2025.109809",
+      "10.1016/j.infrared.2020.103572",
+      "10.1088/1681-7575/ab84ff",
+      "10.1109/TIM.2023.3268656",
+      "10.1109/TIM.2024.3457934"
+    ],
+    "cited_by": []
   }
 }

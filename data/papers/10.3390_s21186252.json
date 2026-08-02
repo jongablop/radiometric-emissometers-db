@@ -52,6 +52,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -88,6 +92,27 @@
         "city": "Wurzburg",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 15,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1063/1.2393157",
+      "10.1109/TIM.2024.3457934"
+    ],
+    "cited_by": [
+      "10.1007/s00340-024-08331-9",
+      "10.1007/s10765-008-0442-9",
+      "10.1007/s10765-013-1400-8",
+      "10.1016/j.applthermaleng.2025.127648",
+      "10.1016/j.ijthermalsci.2025.109809",
+      "10.1088/0026-1394/47/2/S14",
+      "10.1088/1681-7575/ab84ff",
+      "10.1088/1742-6596/395/1/012152",
+      "10.1117/12.542224",
+      "10.1117/12.560602",
+      "10.3390/s25020487"
     ]
   }
 }

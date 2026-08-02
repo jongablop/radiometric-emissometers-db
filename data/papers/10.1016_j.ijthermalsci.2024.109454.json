@@ -47,6 +47,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -71,6 +75,25 @@
         "city": "Jinzhou",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 3,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-021-02813-0",
+      "10.1016/j.infrared.2015.01.011",
+      "10.1016/j.nme.2022.101182"
+    ],
+    "cited_by": [
+      "10.1007/s10765-018-2472-2",
+      "10.1016/j.applthermaleng.2019.114854",
+      "10.1016/j.expthermflusci.2021.110379",
+      "10.1016/j.fuproc.2020.106423",
+      "10.1016/j.infrared.2023.105060",
+      "10.1088/0026-1394/47/2/S14",
+      "10.1088/1361-6501/ab5e9b",
+      "10.1088/1681-7575/ab84ff"
     ]
   }
 }

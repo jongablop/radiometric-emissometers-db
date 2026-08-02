@@ -46,6 +46,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -76,6 +80,14 @@
         "city": "Saint Paul lez Durance",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 8,
+    "total_updated": "2026-08-02",
+    "cites": [],
+    "cited_by": [
+      "10.1016/j.cryogenics.2023.103671"
     ]
   }
 }

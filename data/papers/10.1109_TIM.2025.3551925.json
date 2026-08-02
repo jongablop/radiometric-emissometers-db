@@ -49,6 +49,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -85,6 +89,18 @@
         "city": "Shenyang",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 0,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-008-0442-9",
+      "10.1063/5.0073459",
+      "10.1088/0026-1394/47/2/S14"
+    ],
+    "cited_by": [
+      "10.1023/B:IJOT.0000028479.90667.8a"
     ]
   }
 }

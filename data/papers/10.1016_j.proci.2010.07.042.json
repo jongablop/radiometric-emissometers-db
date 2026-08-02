@@ -43,6 +43,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -67,6 +71,17 @@
         "city": "Wuhan",
         "author_position": "corresponding"
       }
+    ]
+  },
+  "citations": {
+    "total": 100,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1016/j.expthermflusci.2019.110017",
+      "10.1109/TIM.2023.3268656"
+    ],
+    "cited_by": [
+      "10.1021/acs.energyfuels.9b03188"
     ]
   }
 }

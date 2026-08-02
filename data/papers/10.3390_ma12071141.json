@@ -53,6 +53,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -89,6 +93,26 @@
         "city": "Shanghai",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 13,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-016-2058-9",
+      "10.1016/j.infrared.2015.10.001",
+      "10.1016/j.measurement.2023.113999",
+      "10.1088/0957-0233/25/9/095501",
+      "10.1109/TIM.2024.3457934"
+    ],
+    "cited_by": [
+      "10.1007/s10765-008-0442-9",
+      "10.1007/s10765-014-1745-7",
+      "10.1007/s10765-015-1866-7",
+      "10.1007/s11018-012-0103-z",
+      "10.1016/j.solener.2022.01.050",
+      "10.1088/1681-7575/ab84ff",
+      "10.1088/1742-6596/13/1/015"
     ]
   }
 }

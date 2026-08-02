@@ -49,6 +49,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -73,6 +77,26 @@
         "city": "Gaithersburg",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 55,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-007-0183-1",
+      "10.1007/s10765-013-1531-y",
+      "10.1007/s10765-016-2058-9",
+      "10.1016/j.ijheatmasstransfer.2015.07.064",
+      "10.1016/j.ijheatmasstransfer.2017.06.133",
+      "10.1016/j.infrared.2015.10.001",
+      "10.1016/j.infrared.2018.06.031",
+      "10.1063/5.0073459",
+      "10.3390/ma15010235",
+      "10.3390/s21186252"
+    ],
+    "cited_by": [
+      "10.1063/1.4819635",
+      "10.1088/1361-6501/ab5e9b"
     ]
   }
 }

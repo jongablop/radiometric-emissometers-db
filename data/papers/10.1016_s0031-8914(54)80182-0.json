@@ -45,6 +45,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -57,6 +61,16 @@
         "city": "Nederland",
         "author_position": "corresponding"
       }
+    ]
+  },
+  "citations": {
+    "total": 321,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-007-0183-1"
+    ],
+    "cited_by": [
+      "10.1016/j.expthermflusci.2019.110017"
     ]
   }
 }

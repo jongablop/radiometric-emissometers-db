@@ -42,6 +42,10 @@
       {
         "date": "2026-08-02",
         "change": "location resolved via Scopus AbstractRetrieval"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "citations resolved via papers-2.db + Scopus citedby_count"
       }
     ]
   },
@@ -84,6 +88,20 @@
         "city": "Braunschweig",
         "author_position": "last"
       }
+    ]
+  },
+  "citations": {
+    "total": 4,
+    "total_updated": "2026-08-02",
+    "cites": [
+      "10.1007/s10765-008-0442-9",
+      "10.1007/s10765-014-1745-7",
+      "10.1016/j.jqsrt.2022.108277",
+      "10.1088/0026-1394/47/2/S14",
+      "10.3390/ma12071141"
+    ],
+    "cited_by": [
+      "scopus_77957053134"
     ]
   }
 }
