@@ -1,10 +1,19 @@
 {
-  "title": "A database of radiometric emissometer instrument designs",
-  "description": "A structured dataset of published radiometric emissometer instrument designs, extracted and normalized from the scientific literature (bibliographic metadata, instrument specifications, author affiliations, and citation relationships).",
+  "title": "A database of radiometric emissometer designs",
+  "description": "A structured dataset of published radiometric emissometer designs, extracted and normalized from the scientific literature (bibliographic metadata, instrument specifications, author affiliations, and citation relationships).",
   "creators": [
     {
-      "name": "TODO: Last, First",
-      "affiliation": "TODO"
+      "name": "Gabirondo-López, Jon",
+      "affiliation": "University of the Basque Country EHU",
+      "orcid": ""
+    },
+    {
+      "name": "Arredondo, Iñigo",
+      "affiliation": "University of the Basque Country EHU"
+    },
+    {
+      "name": "Igartua, Josu M.",
+      "affiliation": "University of the Basque Country EHU"
     }
   ],
   "license": "CC-BY-4.0",
@@ -15,12 +24,5 @@
     "radiometry",
     "instrumentation",
     "thermal radiation"
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "<EKHI Figshare DOI>",
-      "relation": "isSupplementTo",
-      "scheme": "doi"
-    }
   ]
 }

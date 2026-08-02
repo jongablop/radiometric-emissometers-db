@@ -16,6 +16,7 @@
       "FTIR",
       "JASCO FTIR 6100"
     ],
+    "spectral": true,
     "spectral_range_um": [
       5.0,
       12.0
@@ -52,6 +53,10 @@
       {
         "date": "2026-08-02",
         "change": "citations resolved via papers-2.db + Scopus citedby_count"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
       }
     ]
   },

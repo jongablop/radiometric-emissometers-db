@@ -16,6 +16,7 @@
     "detection_method": [
       "Scanning spectrometer"
     ],
+    "spectral": true,
     "spectral_range_um": [
       1.5,
       15.0
@@ -47,6 +48,10 @@
       {
         "date": "2026-08-02",
         "change": "citations resolved via papers-2.db + Scopus citedby_count"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
       }
     ]
   },

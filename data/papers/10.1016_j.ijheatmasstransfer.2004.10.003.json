@@ -16,6 +16,7 @@
       "Fast infrared array spectrometer (FIAS)",
       "Spectraline Model ES100"
     ],
+    "spectral": true,
     "spectral_range_um": [
       1.8,
       4.9
@@ -48,6 +49,10 @@
       {
         "date": "2026-08-02",
         "change": "citations resolved via papers-2.db + Scopus citedby_count"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
       }
     ]
   },

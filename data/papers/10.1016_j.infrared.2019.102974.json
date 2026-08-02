@@ -19,6 +19,7 @@
       "thermoelectric",
       "RM-6A"
     ],
+    "spectral": false,
     "spectral_range_um": null,
     "direction": "hemispherical",
     "temperature_measurement_method": [
@@ -51,6 +52,10 @@
       {
         "date": "2026-08-02",
         "change": "citations resolved via papers-2.db + Scopus citedby_count"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
       }
     ]
   },
