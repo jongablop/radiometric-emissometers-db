@@ -1,0 +1,52 @@
+{
+  "id": "10.1063/1.2393157",
+  "bibliographic": {
+    "doi": "10.1063/1.2393157",
+    "scopus_id": "33751577360",
+    "title": "New experimental device for infrared spectral directional emissivity measurements in a controlled environment",
+    "authors": [
+      "Leire Del Campo",
+      "Raúl B. ?rez-Sáez",
+      "Xabier Esquisabel",
+      "Ignacio Fernández",
+      "Manuel J. Tello"
+    ],
+    "year": 2006,
+    "venue": "Review of Scientific Instruments"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker IFS 66v/S"
+    ],
+    "spectral_range_um": [
+      1.28,
+      25.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electic heater"
+    ],
+    "temperature_range_K": [
+      300.0,
+      1050.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "10.1103/PhysRev.10.377",
+  "bibliographic": {
+    "doi": "10.1103/PhysRev.10.377",
+    "scopus_id": "36149014657",
+    "title": "The true temperature scale of tungsten and its emissive powers at incandescent temperatures",
+    "authors": [
+      "A. G. Worthing"
+    ],
+    "year": 1917,
+    "venue": "Physical Review"
+  },
+  "instrument": {
+    "detection_method": [
+      "pyrometer"
+    ],
+    "spectral_range_um": [
+      0.467,
+      0.665
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "pyrometer"
+    ],
+    "temperature_control_method": [
+      "current through sample"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

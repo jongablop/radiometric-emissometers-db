@@ -1,0 +1,49 @@
+{
+  "id": "10.1117/12.560602",
+  "bibliographic": {
+    "doi": "10.1117/12.560602",
+    "scopus_id": "15744375523",
+    "title": "Device for spectral emissivity measurements of ceramics using a FT-IR-spectrometer",
+    "authors": [
+      "Bauer, Wolfgang",
+      "Moldenhauer, Alexander"
+    ],
+    "year": 2004,
+    "venue": "Interferometry XII: Applications"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR"
+    ],
+    "spectral_range_um": [
+      0.8,
+      25.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "platinum resistance thermometer"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      373.0,
+      1473.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

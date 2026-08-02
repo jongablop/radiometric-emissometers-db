@@ -1,0 +1,50 @@
+{
+  "id": "10.1016/j.ijheatmasstransfer.2021.122092",
+  "bibliographic": {
+    "doi": "10.1016/j.ijheatmasstransfer.2021.122092",
+    "scopus_id": "85117245856",
+    "title": "Measurements of spectral emissivity, reflectance and transmittance at high temperatures using laser heating and auxiliary light source",
+    "authors": [
+      "Jiazhou Li",
+      "Yang Huang",
+      "Lin Fu",
+      "Tairan Fu",
+      "Jiansheng Zhang"
+    ],
+    "year": 2022,
+    "venue": "International Journal of Heat and Mass Transfer"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      2.0,
+      16.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "pyrometer"
+    ],
+    "temperature_control_method": [
+      "laser",
+      "500W"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "10.1007/s10765-007-0183-1",
+  "bibliographic": {
+    "doi": "10.1007/s10765-007-0183-1",
+    "scopus_id": "34250646992",
+    "title": "Temperature-resolved infrared spectral emissivity of SiC and Pt-10Rh for temperatures up to 900°C",
+    "authors": [
+      "Claus P. Cagran",
+      "Leonard M. Hanssen",
+      "Mart Noorma",
+      "Alex V. Gura",
+      "Sergey N. Mekhontsev"
+    ],
+    "year": 2007,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bomem DA3"
+    ],
+    "spectral_range_um": [
+      2.0,
+      20.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "platinum resistance thermometer"
+    ],
+    "temperature_control_method": [
+      "Heat-pipe heaters"
+    ],
+    "temperature_range_K": [
+      793.0,
+      1943.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

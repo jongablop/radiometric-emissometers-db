@@ -1,0 +1,50 @@
+{
+  "id": "10.1016/j.applthermaleng.2016.11.022",
+  "bibliographic": {
+    "doi": "10.1016/j.applthermaleng.2016.11.022",
+    "scopus_id": "84994662907",
+    "title": "Normal spectral emissivity of GH536 (HastelloyX) in three surface conditions",
+    "authors": [
+      "Bo Kong",
+      "Ting Li",
+      "Qitai Eri"
+    ],
+    "year": 2017,
+    "venue": "Applied Thermal Engineering"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Nicolet iS-50"
+    ],
+    "spectral_range_um": [
+      0.9,
+      26.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      400.0,
+      1200.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

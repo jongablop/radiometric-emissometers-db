@@ -1,0 +1,55 @@
+{
+  "id": "10.1109/TIM.2024.3457934",
+  "bibliographic": {
+    "doi": "10.1109/TIM.2024.3457934",
+    "scopus_id": "85204244922",
+    "title": "Fast Measuring Device for the Normal Spectral Emissivity in a Broad Temperature Range",
+    "authors": [
+      "Ruirui Tong",
+      "Kaihua Zhang",
+      "Longfei Li",
+      "Bo Zhang",
+      "Qin Liu",
+      "Yufang Liu",
+      "Kun Yu"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Instrumentation and Measurement"
+  },
+  "instrument": {
+    "detection_method": [
+      "fiber optic spectrometer",
+      "DWARF-Star",
+      "StellarNet Inc."
+    ],
+    "spectral_range_um": [
+      1.0,
+      1.6
+    ],
+    "direction": null,
+    "temperature_measurement_method": [
+      "pyrometer"
+    ],
+    "temperature_control_method": [
+      "induction heating"
+    ],
+    "temperature_range_K": [
+      873.0,
+      2473.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

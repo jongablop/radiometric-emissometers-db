@@ -1,0 +1,49 @@
+{
+  "id": "10.1088/1361-6501/ab5e9b",
+  "bibliographic": {
+    "doi": "10.1088/1361-6501/ab5e9b",
+    "scopus_id": "85081968057",
+    "title": "An accurate instrument for emissivity measurements by direct and indirect methods",
+    "authors": [
+      "Chengxi Zhu",
+      "Matthew J. Hobbs",
+      "Jon R. Willmott"
+    ],
+    "year": 2020,
+    "venue": "Measurement Science and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "InGaAs detector photodiode"
+    ],
+    "spectral_range_um": [
+      2.1,
+      2.5
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      473.0,
+      723.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

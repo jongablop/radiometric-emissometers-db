@@ -1,0 +1,52 @@
+{
+  "id": "10.1016/j.infrared.2022.104515",
+  "bibliographic": {
+    "doi": "10.1016/j.infrared.2022.104515",
+    "scopus_id": "85144602495",
+    "title": "Improving the measurement accuracy of directional spectral emissivity at large emission zenith angle by surface temperature correction",
+    "authors": [
+      "Weilong Wang",
+      "Longfei Li",
+      "Kun Yu",
+      "Kaihua Zhang",
+      "Wenyue Ruan",
+      "Qianjin Zhu",
+      "Yufang Liu"
+    ],
+    "year": 2023,
+    "venue": "Infrared Physics and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      4.0,
+      20.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

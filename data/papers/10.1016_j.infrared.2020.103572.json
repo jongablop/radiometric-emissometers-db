@@ -1,0 +1,52 @@
+{
+  "id": "10.1016/j.infrared.2020.103572",
+  "bibliographic": {
+    "doi": "10.1016/j.infrared.2020.103572",
+    "scopus_id": "85096482827",
+    "title": "A new experimental apparatus for polarized spectral emissivity measurement in a controlled environment",
+    "authors": [
+      "Kun Yu",
+      "Gangquan Wang",
+      "Longfei Li",
+      "Kaihua Zhang",
+      "Yufang Liu"
+    ],
+    "year": 2020,
+    "venue": "Infrared Physics and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "InGaAs detector",
+      "filter spectrometer"
+    ],
+    "spectral_range_um": [
+      1.2,
+      1.6
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      null,
+      1073.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

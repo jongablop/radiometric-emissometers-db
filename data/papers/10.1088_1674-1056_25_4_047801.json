@@ -1,0 +1,52 @@
+{
+  "id": "10.1088/1674-1056/25/4/047801",
+  "bibliographic": {
+    "doi": "10.1088/1674-1056/25/4/047801",
+    "scopus_id": "84963768026",
+    "title": "Apparent directional spectral emissivity determination of semitransparent materials",
+    "authors": [
+      "Chun Yang Niu",
+      "Hong Qi",
+      "Ya Tao Ren",
+      "Li Ming Ruan"
+    ],
+    "year": 2016,
+    "venue": "Chinese Physics B"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "FTIR 6100"
+    ],
+    "spectral_range_um": [
+      2.5,
+      25.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric furnace"
+    ],
+    "temperature_range_K": [
+      300.0,
+      1773.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

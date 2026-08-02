@@ -1,0 +1,52 @@
+{
+  "id": "10.1007/s10765-021-02813-0",
+  "bibliographic": {
+    "doi": "10.1007/s10765-021-02813-0",
+    "scopus_id": "85103860156",
+    "title": "An Apparatus for the Directional Spectral Emissivity Measurement in the Near Infrared Band",
+    "authors": [
+      "Kun Yu",
+      "Ruirui Tong",
+      "Kaihua Zhang",
+      "Yanlei Liu",
+      "Yufang Liu"
+    ],
+    "year": 2021,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "optical fiber spectrometer",
+      "DWARF-Star NIR"
+    ],
+    "spectral_range_um": [
+      0.87,
+      1.7
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      823.0,
+      1073.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

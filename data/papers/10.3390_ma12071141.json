@@ -1,0 +1,55 @@
+{
+  "id": "10.3390/ma12071141",
+  "bibliographic": {
+    "doi": "10.3390/ma12071141",
+    "scopus_id": "85065676755",
+    "title": "An apparatus for spectral emissivity measurements of thermal control materials at low temperatures",
+    "authors": [
+      "Jiayu Ma",
+      "Yuzhi Zhang",
+      "Lingnan Wu",
+      "Haogeng Li",
+      "Lixin Song"
+    ],
+    "year": 2019,
+    "venue": "Materials"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      8.0,
+      14.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [],
+    "temperature_control_method": [
+      "refrigerator (ULCAC CRYOGENICS",
+      "Kanagawa",
+      "Japan)",
+      "a power adjustable heating resistor (SAKAGUCHI",
+      "Tokyo",
+      "Japan)"
+    ],
+    "temperature_range_K": [
+      173.0,
+      213.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

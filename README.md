@@ -22,10 +22,12 @@ data/
 
 ## Record identifiers
 
-Each paper's `id` is its DOI. The 7 papers in the corpus with no DOI use a
-`scopus_<scopus_id>` fallback identifier instead. No-DOI papers still appear in
-`data/papers/` and `data/index.csv`, but as isolated nodes in `data/graph.json` — they
-carry no `cites`/`cited_by` edges.
+Each paper's `id` is its DOI. Of the 7 papers in the corpus with no DOI, 2 have a Scopus
+id and use a `scopus_<scopus_id>` fallback identifier; the remaining 5 (pre-1970 papers
+not in Scopus) use `noid-<bibtex-key>`, reusing the citation key already assigned to them
+in the source bibliography. No-DOI papers still appear in `data/papers/` and
+`data/index.csv`, but as isolated nodes in `data/graph.json` — they carry no
+`cites`/`cited_by` edges.
 
 ## `data/papers/<id>.json` schema
 
@@ -95,6 +97,28 @@ Field notes:
   for this dataset.
 - **`meta.changelog`** is append-only — edits to a record add an entry rather than
   overwriting history.
+- **`instrument.direction`** is one of `directional` (angle-scanning), `normal` (single
+  angle at 0°), or `hemispherical` (integrated over the hemisphere) — the source data
+  distinguishes normal-incidence from angle-scanning measurements, so the schema keeps
+  both rather than collapsing them into one "directional" bucket.
+
+### Known data quality notes (from `clean.py`'s import)
+
+- The source spreadsheet doesn't cleanly separate a detection/heating *method* from its
+  brand/model (e.g. `"FTIR, Bruker Vertex 70v"`), so `detection_method`,
+  `temperature_measurement_method`, and `temperature_control_method` sometimes include a
+  brand/model string as a separate list entry rather than only the method name.
+- Values the original curator marked uncertain (trailing `?`/`??`/`???`) had the `?`
+  stripped and were imported as-is; fully unparseable/uncertain values were dropped.
+  `spectral_range_um` entries recorded as `"total"` (a total-hemispherical, not spectral,
+  measurement) were dropped rather than guessed at.
+  See `radiometric-emissometers-pipeline/clean_report.txt` for the full list of rows this
+  affected.
+- **Known duplicate**: `noid-maki1960emissivity` and
+  `noid-maki1960normalspectralemissivityinfrared` appear to be the same 1960 Maki/Stair/
+  Johnston paper entered twice in the source spreadsheet with slightly different
+  hand-corrected instrument values — not yet resolved, needs a manual decision on which
+  (if not both) to keep.
 
 ## `data/graph.json`
 

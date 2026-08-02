@@ -1,0 +1,54 @@
+{
+  "id": "10.1109/TIM.2019.2944504",
+  "bibliographic": {
+    "doi": "10.1109/TIM.2019.2944504",
+    "scopus_id": "85086311597",
+    "title": "An accurate device for apparent emissivity characterization in controlled atmospheric conditions up to 1423 K",
+    "authors": [
+      "Chengxi Zhu",
+      "Matthew J. Hobbs",
+      "Robert C. Masters",
+      "Cornelia Rodenburg",
+      "Jon R. Willmott"
+    ],
+    "year": 2020,
+    "venue": "IEEE Transactions on Instrumentation and Measurement"
+  },
+  "instrument": {
+    "detection_method": [
+      "custom radiometer",
+      "photodiode"
+    ],
+    "spectral_range_um": [
+      0.85,
+      1.1
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "calculated",
+      "pyrometry on a cavity"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      973.0,
+      1423.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

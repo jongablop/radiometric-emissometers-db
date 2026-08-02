@@ -1,0 +1,52 @@
+{
+  "id": "10.1016/j.infrared.2018.06.031",
+  "bibliographic": {
+    "doi": "10.1016/j.infrared.2018.06.031",
+    "scopus_id": "85049329823",
+    "title": "Development of experimental apparatus for precise emissivity determination based on the improved method compensating disturbances by background radiation",
+    "authors": [
+      "Kaihua Zhang",
+      "Yuejin Zhao",
+      "Kun Yu",
+      "Yufang Liu"
+    ],
+    "year": 2018,
+    "venue": "Infrared Physics and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR"
+    ],
+    "spectral_range_um": [
+      5.0,
+      20.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "calculated",
+      "heat flux"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      373.0,
+      673.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

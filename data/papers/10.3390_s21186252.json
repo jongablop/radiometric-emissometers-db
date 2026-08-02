@@ -1,0 +1,54 @@
+{
+  "id": "10.3390/s21186252",
+  "bibliographic": {
+    "doi": "10.3390/s21186252",
+    "scopus_id": "85115117487",
+    "title": "Development and evaluation of an improved apparatus for measuring the emissivity at high temperatures",
+    "authors": [
+      "Mariacarla Arduini",
+      "Jochen Manara",
+      "Thomas Stark",
+      "Hans Peter Ebert",
+      "Jürgen Hartmann"
+    ],
+    "year": 2021,
+    "venue": "Sensors"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      1.0,
+      20.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "radiation thermometer",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "induction heating"
+    ],
+    "temperature_range_K": [
+      373.0,
+      2400.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

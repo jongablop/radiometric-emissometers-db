@@ -1,0 +1,53 @@
+{
+  "id": "10.1016/j.ijheatmasstransfer.2024.125975",
+  "bibliographic": {
+    "doi": "10.1016/j.ijheatmasstransfer.2024.125975",
+    "scopus_id": "85199144175",
+    "title": "Approaching the emissivity of CMAS at high temperatures by convenient thermocouple-based infrared thermography",
+    "authors": [
+      "Yiwen Lv",
+      "Junjun Wu",
+      "Wenze Yang",
+      "Yuhao Xiang",
+      "Hong Wang",
+      "Xun Zhu",
+      "Qiang Liao"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Heat and Mass Transfer"
+  },
+  "instrument": {
+    "detection_method": [
+      "infrared camera",
+      "FLIR A6703sc"
+    ],
+    "spectral_range_um": null,
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "DHTT"
+    ],
+    "temperature_control_method": [
+      "thermocouple",
+      "DHTT"
+    ],
+    "temperature_range_K": [
+      1073.0,
+      1773.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

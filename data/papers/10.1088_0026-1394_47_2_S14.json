@@ -1,0 +1,50 @@
+{
+  "id": "10.1088/0026-1394/47/2/S14",
+  "bibliographic": {
+    "doi": "10.1088/0026-1394/47/2/S14",
+    "scopus_id": "77949383190",
+    "title": "The determination of the uncertainties of spectral emissivity measurements in air at the PTB",
+    "authors": [
+      "Christian Monte",
+      "Jörg Hollandt"
+    ],
+    "year": 2010,
+    "venue": "Metrologia"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Nicolet 5DXB"
+    ],
+    "spectral_range_um": [
+      4.0,
+      40.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "probe",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      353.0,
+      673.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

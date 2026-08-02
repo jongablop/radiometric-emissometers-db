@@ -1,0 +1,53 @@
+{
+  "id": "10.1063/5.0073459",
+  "bibliographic": {
+    "doi": "10.1063/5.0073459",
+    "scopus_id": "85129144493",
+    "title": "New directional spectral emissivity measurement apparatus simultaneously collecting the blackbody and sample radiation",
+    "authors": [
+      "Zeye Yuan",
+      "Kun Yu",
+      "Longfei Li",
+      "Gangquan Wang",
+      "Kaihua Zhang",
+      "Yufang Liu"
+    ],
+    "year": 2022,
+    "venue": "Review of Scientific Instruments"
+  },
+  "instrument": {
+    "detection_method": [
+      "InGaAs detector with filters with locking anplifier"
+    ],
+    "spectral_range_um": [
+      1.2,
+      1.6
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      573.0,
+      973.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

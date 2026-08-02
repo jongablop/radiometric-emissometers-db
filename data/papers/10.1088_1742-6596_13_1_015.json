@@ -1,0 +1,51 @@
+{
+  "id": "10.1088/1742-6596/13/1/015",
+  "bibliographic": {
+    "doi": "10.1088/1742-6596/13/1/015",
+    "scopus_id": "24644488388",
+    "title": "Fourier transform spectrometer for spectral emissivity measurement in the temperature range between 60 and 1500°C",
+    "authors": [
+      "Dai, Jingmin",
+      "Wang, Xinbei",
+      "Yuan, Guibin"
+    ],
+    "year": 2005,
+    "venue": "Journal of Physics: Conference Series"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "JASCO FTIR 6100"
+    ],
+    "spectral_range_um": [
+      0.6,
+      25.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "pyrometer"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      333.0,
+      1773.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

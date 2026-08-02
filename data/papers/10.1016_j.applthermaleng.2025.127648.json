@@ -1,0 +1,52 @@
+{
+  "id": "10.1016/j.applthermaleng.2025.127648",
+  "bibliographic": {
+    "doi": "10.1016/j.applthermaleng.2025.127648",
+    "scopus_id": "105011511693",
+    "title": "Emissivity measurement device for manufactured parts based on induction heating",
+    "authors": [
+      "Yingying Li",
+      "Longfei Li",
+      "Kun Yu",
+      "Yanlei Liu",
+      "Yufang Liu"
+    ],
+    "year": 2025,
+    "venue": "Applied Thermal Engineering"
+  },
+  "instrument": {
+    "detection_method": [
+      "fiber optic spectrometer",
+      "NIRQuest512-2.5"
+    ],
+    "spectral_range_um": [
+      1.4,
+      2.5
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "induction heating"
+    ],
+    "temperature_range_K": [
+      973.0,
+      1273.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

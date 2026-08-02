@@ -1,0 +1,50 @@
+{
+  "id": "10.1364/AO.54.008700",
+  "bibliographic": {
+    "doi": "10.1364/AO.54.008700",
+    "scopus_id": "85011655527",
+    "title": "Facility for assessing spectral normal emittance of solid materials at high temperature",
+    "authors": [
+      "Luca Mercatelli",
+      "Marco Meucci",
+      "Elisa Sani"
+    ],
+    "year": 2015,
+    "venue": "Applied Optics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "BioRad Excalibur"
+    ],
+    "spectral_range_um": [
+      1.6,
+      25.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      null,
+      1273.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

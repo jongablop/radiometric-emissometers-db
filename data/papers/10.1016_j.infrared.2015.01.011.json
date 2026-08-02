@@ -1,0 +1,54 @@
+{
+  "id": "10.1016/j.infrared.2015.01.011",
+  "bibliographic": {
+    "doi": "10.1016/j.infrared.2015.01.011",
+    "scopus_id": "84922496652",
+    "title": "Apparatus for measuring the emittance of materials from far infrared to visible wavelengths in extreme conditions of temperature",
+    "authors": [
+      "D. De Sousa Meneses",
+      "P. Melin",
+      "L. Del Campo",
+      "L. Cosson",
+      "P. Echegut"
+    ],
+    "year": 2015,
+    "venue": "Infrared Physics and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70",
+      "Bruker Vertex 80v"
+    ],
+    "spectral_range_um": [
+      0.55,
+      500.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "laser",
+      "500W"
+    ],
+    "temperature_range_K": [
+      null,
+      2500.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

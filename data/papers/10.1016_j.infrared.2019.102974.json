@@ -1,0 +1,49 @@
+{
+  "id": "10.1016/j.infrared.2019.102974",
+  "bibliographic": {
+    "doi": "10.1016/j.infrared.2019.102974",
+    "scopus_id": "85070521593",
+    "title": "An in situ online methodology for emissivity measurement between 100?°C and 500?°C utilizing infrared sensor",
+    "authors": [
+      "Xi Chen",
+      "Lin Ye",
+      "Zhixing Zhu",
+      "Kang Gui",
+      "H. Zhang"
+    ],
+    "year": 2019,
+    "venue": "Infrared Physics and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "thermoelectric",
+      "RM-6A"
+    ],
+    "spectral_range_um": null,
+    "direction": "hemispherical",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      373.0,
+      773.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

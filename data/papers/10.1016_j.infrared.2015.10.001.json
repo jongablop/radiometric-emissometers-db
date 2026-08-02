@@ -1,0 +1,52 @@
+{
+  "id": "10.1016/j.infrared.2015.10.001",
+  "bibliographic": {
+    "doi": "10.1016/j.infrared.2015.10.001",
+    "scopus_id": "84945306297",
+    "title": "An emissivity measurement apparatus for near infrared spectrum",
+    "authors": [
+      "Feng Zhang",
+      "Kun Yu",
+      "Kaihua Zhang",
+      "Yanlei Liu",
+      "Kaipin Xu",
+      "Yufang Liu"
+    ],
+    "year": 2015,
+    "venue": "Infrared Physics and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "InGaAs detector with filter with locking anplifier"
+    ],
+    "spectral_range_um": [
+      0.8,
+      2.2
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      473.0,
+      1273.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

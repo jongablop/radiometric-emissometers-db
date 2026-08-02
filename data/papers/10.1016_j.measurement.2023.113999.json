@@ -1,0 +1,50 @@
+{
+  "id": "10.1016/j.measurement.2023.113999",
+  "bibliographic": {
+    "doi": "10.1016/j.measurement.2023.113999",
+    "scopus_id": "85180984602",
+    "title": "Directional spectral emissivity measurement approach in a broad-spectrum at low temperatures: Device and methodology study",
+    "authors": [
+      "Zeye Yuan",
+      "Longfei Li",
+      "Kun Yu",
+      "Kaihua Zhang",
+      "Yufang Liu"
+    ],
+    "year": 2024,
+    "venue": "Measurement: Journal of the International Measurement Confederation"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      5.0,
+      100.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [],
+    "temperature_range_K": [
+      213.0,
+      423.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

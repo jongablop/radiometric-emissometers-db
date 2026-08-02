@@ -14,7 +14,7 @@
       "mediatype": "text/csv",
       "schema": {
         "fields": [
-          { "name": "id", "type": "string", "description": "DOI, or scopus_<id> fallback for no-DOI papers" },
+          { "name": "id", "type": "string", "description": "DOI; scopus_<id> fallback for no-DOI papers with a Scopus id; noid-<bibtex-key> for papers with neither" },
           { "name": "doi", "type": "string" },
           { "name": "scopus_id", "type": "string" },
           { "name": "title", "type": "string" },
@@ -26,7 +26,7 @@
           { "name": "detection_method", "type": "string", "description": "semicolon-separated" },
           { "name": "spectral_range_um_min", "type": "number" },
           { "name": "spectral_range_um_max", "type": "number" },
-          { "name": "direction", "type": "string", "constraints": { "enum": ["directional", "hemispherical"] } },
+          { "name": "direction", "type": "string", "constraints": { "enum": ["directional", "normal", "hemispherical"] }, "description": "directional = angle-scanning; normal = single angle at 0°; hemispherical = integrated over the hemisphere" },
           { "name": "temperature_measurement_method", "type": "string", "description": "semicolon-separated" },
           { "name": "temperature_control_method", "type": "string", "description": "semicolon-separated" },
           { "name": "temperature_range_K_min", "type": "number" },

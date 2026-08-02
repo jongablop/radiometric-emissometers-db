@@ -1,0 +1,49 @@
+{
+  "id": "10.1366/0003702953963607",
+  "bibliographic": {
+    "doi": "10.1366/0003702953963607",
+    "scopus_id": "7565676",
+    "title": "Novel Experimental Technique for Measuring High-Temperature Spectral Emissivities",
+    "authors": [
+      "Mark J. Ballico",
+      "Trebor P. Jones"
+    ],
+    "year": 1995,
+    "venue": "Applied Spectroscopy"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bomem DA 2.16"
+    ],
+    "spectral_range_um": [
+      2.0,
+      22.22
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "heat pipe (sodium)"
+    ],
+    "temperature_range_K": [
+      773.0,
+      1273.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

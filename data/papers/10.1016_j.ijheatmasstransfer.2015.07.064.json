@@ -1,0 +1,47 @@
+{
+  "id": "10.1016/j.ijheatmasstransfer.2015.07.064",
+  "bibliographic": {
+    "doi": "10.1016/j.ijheatmasstransfer.2015.07.064",
+    "scopus_id": "84938632764",
+    "title": "Measurements of the directional spectral emissivity based on a radiation heating source with alternating spectral distributions",
+    "authors": [
+      "Tairan Fu",
+      "Minghao Duan",
+      "Jiaqi Tang",
+      "Congling Shi"
+    ],
+    "year": 2015,
+    "venue": "International Journal of Heat and Mass Transfer"
+  },
+  "instrument": {
+    "detection_method": [
+      "spectrometer (NIR)"
+    ],
+    "spectral_range_um": [
+      1.15,
+      1.6
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater (lamps)"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

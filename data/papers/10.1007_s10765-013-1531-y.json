@@ -1,0 +1,55 @@
+{
+  "id": "10.1007/s10765-013-1531-y",
+  "bibliographic": {
+    "doi": "10.1007/s10765-013-1531-y",
+    "scopus_id": "84890790230",
+    "title": "Direct measurements of infrared normal spectral emissivity of solid materials for high-temperature applications",
+    "authors": [
+      "S. Hatzl",
+      "M. Kirschner",
+      "V. Lippig",
+      "T. Sander",
+      "Ch Mundt",
+      "M. Pfitzner"
+    ],
+    "year": 2013,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "grating monochromator",
+      "SolarTII MS 2704",
+      "4-grating monochromator"
+    ],
+    "spectral_range_um": [
+      0.6,
+      15.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      773.0,
+      1623.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

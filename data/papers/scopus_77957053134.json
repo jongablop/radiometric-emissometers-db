@@ -1,0 +1,50 @@
+{
+  "id": "scopus_77957053134",
+  "bibliographic": {
+    "doi": null,
+    "scopus_id": "77957053134",
+    "title": "The measurement of directional spectral emissivity in the temperature range from 80 °C to 500 °C at the Physikalisch-Technische Bundesanstalt",
+    "authors": [
+      "Christian Monte",
+      "Jörg Hollandt"
+    ],
+    "year": 2010,
+    "venue": "High Temperatures - High Pressures"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Nicolet 5DXB"
+    ],
+    "spectral_range_um": [
+      4.0,
+      40.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "platinum resistance thermometer",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      353.0,
+      773.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

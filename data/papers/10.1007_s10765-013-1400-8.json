@@ -1,0 +1,55 @@
+{
+  "id": "10.1007/s10765-013-1400-8",
+  "bibliographic": {
+    "doi": "10.1007/s10765-013-1400-8",
+    "scopus_id": "85028159647",
+    "title": "New facilities for the measurements of high-temperature thermophysical properties at LNE",
+    "authors": [
+      "Bruno Hay",
+      "Jacques Hameury",
+      "Nolwenn Fleurence",
+      "Pascal Lacipiere",
+      "Marc Grelard",
+      "Vincent Scoarnec",
+      "Guillaume Davee"
+    ],
+    "year": 2014,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70"
+    ],
+    "spectral_range_um": [
+      0.8,
+      10.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "contact thermometry",
+      "bichromatic pyrometry or “pyroreflectometry”"
+    ],
+    "temperature_control_method": [
+      "halogen lamps"
+    ],
+    "temperature_range_K": [
+      null,
+      1723.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

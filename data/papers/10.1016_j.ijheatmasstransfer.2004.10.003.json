@@ -1,0 +1,46 @@
+{
+  "id": "10.1016/j.ijheatmasstransfer.2004.10.003",
+  "bibliographic": {
+    "doi": "10.1016/j.ijheatmasstransfer.2004.10.003",
+    "scopus_id": "13644270642",
+    "title": "Emissivity characteristics of polished aluminum alloy surfaces and assessment of multispectral radiation thermometry (MRT) emissivity models",
+    "authors": [
+      "Chang Da Wen",
+      "Issam Mudawar"
+    ],
+    "year": 2005,
+    "venue": "International Journal of Heat and Mass Transfer"
+  },
+  "instrument": {
+    "detection_method": [
+      "Fast infrared array spectrometer (FIAS)",
+      "Spectraline Model ES100"
+    ],
+    "spectral_range_um": [
+      1.8,
+      4.9
+    ],
+    "direction": null,
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

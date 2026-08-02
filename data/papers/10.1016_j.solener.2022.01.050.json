@@ -1,0 +1,50 @@
+{
+  "id": "10.1016/j.solener.2022.01.050",
+  "bibliographic": {
+    "doi": "10.1016/j.solener.2022.01.050",
+    "scopus_id": "85124313041",
+    "title": "Measuring the spectral emissivity of single particle at high temperature",
+    "authors": [
+      "Lili Yang",
+      "Yezheng Zhan",
+      "Guan Huang"
+    ],
+    "year": 2022,
+    "venue": "Solar Energy"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "ThermoFisher Nicolet Is50"
+    ],
+    "spectral_range_um": [
+      2.5,
+      25.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      773.0,
+      1173.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

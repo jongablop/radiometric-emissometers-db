@@ -1,0 +1,51 @@
+{
+  "id": "10.1016/j.infrared.2023.105060",
+  "bibliographic": {
+    "doi": "10.1016/j.infrared.2023.105060",
+    "scopus_id": "85181145439",
+    "title": "A multispectral radiometry method for measuring the normal spectral emissivity and temperature",
+    "authors": [
+      "Jia Qi Li",
+      "Xin Lin Xia",
+      "Chuang Sun",
+      "Xue Chen",
+      "Qin Yang Wang"
+    ],
+    "year": 2024,
+    "venue": "Infrared Physics and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "Spectrometer",
+      "analytical spectral devices"
+    ],
+    "spectral_range_um": [
+      0.3,
+      2.5
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "Thermocouple",
+      "thermal imager"
+    ],
+    "temperature_control_method": [],
+    "temperature_range_K": [
+      1473.0,
+      1873.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

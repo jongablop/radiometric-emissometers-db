@@ -1,0 +1,52 @@
+{
+  "id": "10.1007/s10765-008-0442-9",
+  "bibliographic": {
+    "doi": "10.1007/s10765-008-0442-9",
+    "scopus_id": "59349119240",
+    "title": "Radiation thermometry and emissivity measurements under vacuum at the PTB",
+    "authors": [
+      "C. Monte",
+      "B. Gutschwager",
+      "S. P. Morozova",
+      "J. Hollandt"
+    ],
+    "year": 2009,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 80v"
+    ],
+    "spectral_range_um": [
+      1.0,
+      1000.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "platinum resistance thermometer",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      273.0,
+      703.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

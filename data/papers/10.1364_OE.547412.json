@@ -1,0 +1,50 @@
+{
+  "id": "10.1364/OE.547412",
+  "bibliographic": {
+    "doi": "10.1364/OE.547412",
+    "scopus_id": "105001357131",
+    "title": "Advanced multispectral thermometry method based on an improved light spectrum optimizer for reliable temperature and emissivity measurement",
+    "authors": [
+      "Xiang Wang",
+      "Luo Gu",
+      "Yue Lin",
+      "Zhiyuan Mao",
+      "Yifan Yuan",
+      "Chen Niu",
+      "Qiujie Yang"
+    ],
+    "year": 2025,
+    "venue": "Optics Express"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "custom"
+    ],
+    "spectral_range_um": [
+      0.8,
+      15.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "No",
+      "calculated"
+    ],
+    "temperature_control_method": [],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

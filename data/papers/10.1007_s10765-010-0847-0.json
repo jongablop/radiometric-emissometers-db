@@ -1,0 +1,50 @@
+{
+  "id": "10.1007/s10765-010-0847-0",
+  "bibliographic": {
+    "doi": "10.1007/s10765-010-0847-0",
+    "scopus_id": "79960697670",
+    "title": "Simultaneous measurement method of normal spectral emissivity and optical constants of solids at high temperature in vacuum",
+    "authors": [
+      "K. Nakazawa",
+      "A. Ohnishi"
+    ],
+    "year": 2010,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "FTS-60A/596; Bio-Rad"
+    ],
+    "spectral_range_um": [
+      1.6,
+      22.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermopile",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      373.0,
+      1673.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

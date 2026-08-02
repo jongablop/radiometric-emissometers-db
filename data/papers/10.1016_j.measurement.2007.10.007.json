@@ -1,0 +1,49 @@
+{
+  "id": "10.1016/j.measurement.2007.10.007",
+  "bibliographic": {
+    "doi": "10.1016/j.measurement.2007.10.007",
+    "scopus_id": "47549112671",
+    "title": "Emissivity reference paints for high temperature applications",
+    "authors": [
+      "Ruediger Brandt",
+      "Colin Bird",
+      "Guenther Neuer"
+    ],
+    "year": 2008,
+    "venue": "Measurement: Journal of the International Measurement Confederation"
+  },
+  "instrument": {
+    "detection_method": [
+      "pyrometer LP2"
+    ],
+    "spectral_range_um": [
+      0.5,
+      8.3
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "pyrometer"
+    ],
+    "temperature_control_method": [
+      "induction heating"
+    ],
+    "temperature_range_K": [
+      1000.0,
+      3000.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

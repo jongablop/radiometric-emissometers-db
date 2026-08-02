@@ -1,0 +1,51 @@
+{
+  "id": "10.1007/s10765-022-03129-3",
+  "bibliographic": {
+    "doi": "10.1007/s10765-022-03129-3",
+    "scopus_id": "85142269466",
+    "title": "New Emissivity Measuring System with High Accuracy Under Controlled Environment Conditions",
+    "authors": [
+      "Kaihua Zhang",
+      "Qingqing Hu",
+      "Kun Yu",
+      "Yufang Liu"
+    ],
+    "year": 2023,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      2.0,
+      20.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      673.0,
+      1073.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

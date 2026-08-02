@@ -1,0 +1,52 @@
+{
+  "id": "10.1007/s10765-016-2058-9",
+  "bibliographic": {
+    "doi": "10.1007/s10765-016-2058-9",
+    "scopus_id": "84961806383",
+    "title": "Apparatus for Measuring Spectral Emissivity of Solid Materials at Elevated Temperatures",
+    "authors": [
+      "Dengfeng Ren",
+      "Hong Tan",
+      "Yimin Xuan",
+      "Yuge Han",
+      "Qiang Li"
+    ],
+    "year": 2016,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 80v"
+    ],
+    "spectral_range_um": [
+      2.0,
+      25.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "pyrometer"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      1073.0,
+      1873.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "10.1016/j.ijheatmasstransfer.2012.02.055",
+  "bibliographic": {
+    "doi": "10.1016/j.ijheatmasstransfer.2012.02.055",
+    "scopus_id": "84859403657",
+    "title": "A new experimental apparatus for measurement of spectral emissivity of opaque materials using a reflector as the dummy light source",
+    "authors": [
+      "Deheng Shi",
+      "Yufang Liu",
+      "Jinfeng Sun",
+      "Zuelue Zhu",
+      "Hui Liu"
+    ],
+    "year": 2012,
+    "venue": "International Journal of Heat and Mass Transfer"
+  },
+  "instrument": {
+    "detection_method": [
+      "pyrometer"
+    ],
+    "spectral_range_um": [
+      1.5,
+      1.5
+    ],
+    "direction": null,
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      700.0,
+      1200.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

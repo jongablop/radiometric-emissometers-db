@@ -1,0 +1,52 @@
+{
+  "id": "10.1088/1742-6596/395/1/012152",
+  "bibliographic": {
+    "doi": "10.1088/1742-6596/395/1/012152",
+    "scopus_id": "84875023729",
+    "title": "Newly designed apparatus for measuring the angular dependent surface emittance in a wide wavelength range and at elevated temperatures up to 1400°C",
+    "authors": [
+      "Rydzek, M",
+      "Stark, T",
+      "Arduini-Schuster, M",
+      "Manara, J"
+    ],
+    "year": 2012,
+    "venue": "Journal of Physics: Conference Series"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      2.0,
+      25.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      473.0,
+      1673.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

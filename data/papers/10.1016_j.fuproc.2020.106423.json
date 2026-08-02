@@ -1,0 +1,52 @@
+{
+  "id": "10.1016/j.fuproc.2020.106423",
+  "bibliographic": {
+    "doi": "10.1016/j.fuproc.2020.106423",
+    "scopus_id": "85082417368",
+    "title": "Temperature and emissivity measurements from combustion of pine wood, rice husk and fir wood using flame emission spectrum",
+    "authors": [
+      "Shu Zheng",
+      "Yu Yang",
+      "Xinyu Li",
+      "Huawei Liu",
+      "Weijie Yan",
+      "Ran Sui",
+      "Qiang Lu"
+    ],
+    "year": 2020,
+    "venue": "Fuel Processing Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "fiber optic spectrometer",
+      "Avantes AvaSpec-Mini2048CL"
+    ],
+    "spectral_range_um": [
+      0.36,
+      1.1
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "combustion furnace"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "10.1016/j.expthermflusci.2021.110379",
+  "bibliographic": {
+    "doi": "10.1016/j.expthermflusci.2021.110379",
+    "scopus_id": "85102104413",
+    "title": "Accuracy improvement for directional polarized spectral emissivity measurement in the wavelength range of 4–20 ?m",
+    "authors": [
+      "Longfei Li",
+      "Kun Yu",
+      "Kaihua Zhang",
+      "Yanlei Liu",
+      "Feng Zhang",
+      "Yufang Liu"
+    ],
+    "year": 2021,
+    "venue": "Experimental Thermal and Fluid Science"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      4.0,
+      20.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

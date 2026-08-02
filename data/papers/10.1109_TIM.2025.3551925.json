@@ -1,0 +1,51 @@
+{
+  "id": "10.1109/TIM.2025.3551925",
+  "bibliographic": {
+    "doi": "10.1109/TIM.2025.3551925",
+    "scopus_id": "105002399139",
+    "title": "A Novel Measurement Method for Material Emissivity Under High Temperature",
+    "authors": [
+      "Jiu Zhang",
+      "Xu Lan",
+      "Runxun Ma",
+      "Feng Yue",
+      "Guohui Mei"
+    ],
+    "year": 2025,
+    "venue": "IEEE Transactions on Instrumentation and Measurement"
+  },
+  "instrument": {
+    "detection_method": [
+      "pyrometer"
+    ],
+    "spectral_range_um": [
+      1.55,
+      1.55
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      893.0,
+      1093.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

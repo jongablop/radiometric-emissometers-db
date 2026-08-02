@@ -1,0 +1,44 @@
+{
+  "id": "10.1007/s11018-012-0103-z",
+  "bibliographic": {
+    "doi": "10.1007/s11018-012-0103-z",
+    "scopus_id": "84872486760",
+    "title": "The development of emissivity measurements under vacuum at the PTB",
+    "authors": [
+      "A. R. Adibekyan",
+      "C. Monte",
+      "M. Kehrt",
+      "S. P. Morozova",
+      "B. Gutschwager",
+      "J. Hollandt"
+    ],
+    "year": 2013,
+    "venue": "Measurement Techniques"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR"
+    ],
+    "spectral_range_um": null,
+    "direction": null,
+    "temperature_measurement_method": [],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

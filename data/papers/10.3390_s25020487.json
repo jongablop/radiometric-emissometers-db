@@ -1,0 +1,49 @@
+{
+  "id": "10.3390/s25020487",
+  "bibliographic": {
+    "doi": "10.3390/s25020487",
+    "scopus_id": "85215808700",
+    "title": "A Measurement Approach for Characterizing Temperature-Related Emissivity Variability in High-Emissivity Materials",
+    "authors": [
+      "Gloria Cosoli",
+      "Paolo Chiariotti",
+      "Beatriz García-Baños",
+      "Giuseppe Pandarese",
+      "Felipe L. Peñaranda-Foix",
+      "Gian Marco Revel"
+    ],
+    "year": 2025,
+    "venue": "Sensors"
+  },
+  "instrument": {
+    "detection_method": [
+      "pyrometer"
+    ],
+    "spectral_range_um": null,
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "pyrometer"
+    ],
+    "temperature_control_method": [
+      "Microwave"
+    ],
+    "temperature_range_K": [
+      null,
+      973.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

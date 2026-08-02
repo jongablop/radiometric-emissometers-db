@@ -1,0 +1,39 @@
+{
+  "id": "10.1023/A:1013103419949",
+  "bibliographic": {
+    "doi": "10.1023/A:1013103419949",
+    "scopus_id": "10844253966",
+    "title": "A simple high-sensitivity radiometer in the infrared for measurements of the directional total emissivity of opaque materials at near-ambient temperatures",
+    "authors": [
+      "A. Pantinakis",
+      "N. Kortsalioudakis"
+    ],
+    "year": 2001,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "thermopile",
+      "EG&G Heimann Opto-\nElectronics Type TPS434"
+    ],
+    "spectral_range_um": null,
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      }
+    ]
+  }
+}

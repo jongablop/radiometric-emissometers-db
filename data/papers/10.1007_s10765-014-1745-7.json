@@ -1,0 +1,53 @@
+{
+  "id": "10.1007/s10765-014-1745-7",
+  "bibliographic": {
+    "doi": "10.1007/s10765-014-1745-7",
+    "scopus_id": "84925482101",
+    "title": "Emissivity Measurement Under Vacuum from 4µm to 100µm and from ?40?C to 450?C at PTB",
+    "authors": [
+      "A. Adibekyan",
+      "C. Monte",
+      "M. Kehrt",
+      "B. Gutschwager",
+      "J. Hollandt"
+    ],
+    "year": 2015,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex"
+    ],
+    "spectral_range_um": [
+      4.0,
+      100.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "platinum resistance thermometer",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      233.0,
+      723.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

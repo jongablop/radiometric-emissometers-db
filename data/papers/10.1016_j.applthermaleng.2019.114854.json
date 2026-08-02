@@ -1,0 +1,49 @@
+{
+  "id": "10.1016/j.applthermaleng.2019.114854",
+  "bibliographic": {
+    "doi": "10.1016/j.applthermaleng.2019.114854",
+    "scopus_id": "85077207308",
+    "title": "Modified two-temperature calibration method for emissivity measurements at high temperatures",
+    "authors": [
+      "Kaihua Zhang",
+      "Yufang Liu"
+    ],
+    "year": 2020,
+    "venue": "Applied Thermal Engineering"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Vertex 70v"
+    ],
+    "spectral_range_um": [
+      2.0,
+      25.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      673.0,
+      1473.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

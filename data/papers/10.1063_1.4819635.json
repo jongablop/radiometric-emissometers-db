@@ -1,0 +1,51 @@
+{
+  "id": "10.1063/1.4819635",
+  "bibliographic": {
+    "doi": "10.1063/1.4819635",
+    "scopus_id": "84884993662",
+    "title": "Measurements of infrared spectral directional emittance at NIST-A status update",
+    "authors": [
+      "Wilthan, Boris",
+      "Hanssen, Leonard M",
+      "Mekhontsev, Sergey"
+    ],
+    "year": 2013,
+    "venue": "AIP Conference Proceedings"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "custom"
+    ],
+    "spectral_range_um": [
+      2.0,
+      20.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "Thermocouple",
+      "radiometrically calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      473.0,
+      1173.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

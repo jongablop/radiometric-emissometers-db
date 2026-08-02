@@ -1,0 +1,50 @@
+{
+  "id": "10.1115/1.4006088",
+  "bibliographic": {
+    "doi": "10.1115/1.4006088",
+    "scopus_id": "84862751289",
+    "title": "Direct measurement of thermal emission from a Fabry-Perot cavity resonator",
+    "authors": [
+      "L. P. Wang",
+      "S. Basu",
+      "Z. M. Zhang"
+    ],
+    "year": 2012,
+    "venue": "Journal of Heat Transfer"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "ABB FTLA2000"
+    ],
+    "spectral_range_um": [
+      2.5,
+      20.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      null,
+      800.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

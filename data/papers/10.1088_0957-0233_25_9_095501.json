@@ -1,0 +1,54 @@
+{
+  "id": "10.1088/0957-0233/25/9/095501",
+  "bibliographic": {
+    "doi": "10.1088/0957-0233/25/9/095501",
+    "scopus_id": "84906090112",
+    "title": "New experimental device for high-temperature normal spectral emissivity measurements of coatings",
+    "authors": [
+      "Petra Honnerová",
+      "Ji?í Martan",
+      "Martin Ku?era",
+      "Milan Honner",
+      "Jacques Hameury"
+    ],
+    "year": 2014,
+    "venue": "Measurement Science and Technology"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Nicolet 6700"
+    ],
+    "spectral_range_um": [
+      1.38,
+      26.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "infrared camera (FLIR A320)"
+    ],
+    "temperature_control_method": [
+      "A fiber laser (Jenoptik",
+      "maximum power 400 W",
+      "wavelength 1070 nm) with a scanning head (Scanlab HurryScan20)"
+    ],
+    "temperature_range_K": [
+      550.0,
+      1473.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

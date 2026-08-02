@@ -1,0 +1,52 @@
+{
+  "id": "10.1063/1.5007225",
+  "bibliographic": {
+    "doi": "10.1063/1.5007225",
+    "scopus_id": "85047409288",
+    "title": "A new experimental apparatus for emissivity measurements of steel and the application of multi-wavelength thermometry to continuous casting billets",
+    "authors": [
+      "Peng Wang",
+      "Zhenwei Hu",
+      "Zhi Xie",
+      "Ming Yan"
+    ],
+    "year": 2018,
+    "venue": "Review of Scientific Instruments"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR fiber-optic spectrometer",
+      "Arcoptix",
+      "model FT-MIR Rocket"
+    ],
+    "spectral_range_um": [
+      2.0,
+      6.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "induction heating"
+    ],
+    "temperature_range_K": [
+      1073.0,
+      1373.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

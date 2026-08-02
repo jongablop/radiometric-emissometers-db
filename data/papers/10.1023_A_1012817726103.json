@@ -1,0 +1,44 @@
+{
+  "id": "10.1023/A:1012817726103",
+  "bibliographic": {
+    "doi": "10.1023/A:1012817726103",
+    "scopus_id": "33750675253",
+    "title": "The spectral directional emissivity of photovoltaic surfaces",
+    "authors": [
+      "D. Labuhn",
+      "S. Kabelac"
+    ],
+    "year": 2001,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR"
+    ],
+    "spectral_range_um": [
+      4.0,
+      20.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "platinum resistance thermometer"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      373.15,
+      473.15
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      }
+    ]
+  }
+}

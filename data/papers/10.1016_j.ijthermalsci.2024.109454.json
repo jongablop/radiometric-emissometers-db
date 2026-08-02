@@ -1,0 +1,49 @@
+{
+  "id": "10.1016/j.ijthermalsci.2024.109454",
+  "bibliographic": {
+    "doi": "10.1016/j.ijthermalsci.2024.109454",
+    "scopus_id": "85205324239",
+    "title": "A directional spectral emissivity measurement device with built-in calibration radiation source",
+    "authors": [
+      "Yang Wang",
+      "Jingmin Dai",
+      "Yufeng Zhang"
+    ],
+    "year": 2025,
+    "venue": "International Journal of Thermal Sciences"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR"
+    ],
+    "spectral_range_um": [
+      2.0,
+      14.0
+    ],
+    "direction": "directional",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      473.0,
+      1473.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

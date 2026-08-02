@@ -1,0 +1,51 @@
+{
+  "id": "10.1063/1.4769084",
+  "bibliographic": {
+    "doi": "10.1063/1.4769084",
+    "scopus_id": "84869448906",
+    "title": "A new experimental setup for making thermal emission measurements in a simulated lunar environment",
+    "authors": [
+      "I. R. Thomas",
+      "B. T. Greenhagen",
+      "N. E. Bowles",
+      "K. L. Donaldson Hanna",
+      "J. Temple",
+      "S. B. Calcutt"
+    ],
+    "year": 2012,
+    "venue": "Review of Scientific Instruments"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker IFS-66v/S"
+    ],
+    "spectral_range_um": [
+      3.3,
+      29.0
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      360.0,
+      500.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

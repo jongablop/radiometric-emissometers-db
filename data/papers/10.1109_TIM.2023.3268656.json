@@ -1,0 +1,51 @@
+{
+  "id": "10.1109/TIM.2023.3268656",
+  "bibliographic": {
+    "doi": "10.1109/TIM.2023.3268656",
+    "scopus_id": "85159829889",
+    "title": "Fast Emissivity Measuring Apparatus With Adjustable Focusing and Field Calibration",
+    "authors": [
+      "Baolin Zhao",
+      "Kaihua Zhang",
+      "Kun Yu",
+      "Yufang Liu"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Instrumentation and Measurement"
+  },
+  "instrument": {
+    "detection_method": [
+      "fiber optic spectrometer",
+      "IdeaOptics NIR25S"
+    ],
+    "spectral_range_um": [
+      1.4,
+      2.5
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "thermocouple"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": [
+      873.0,
+      1173.0
+    ]
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "re-imported from all-corrected.csv"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "10.1023/B:IJOT.0000028479.90667.8a",
+  "bibliographic": {
+    "doi": "10.1023/B:IJOT.0000028479.90667.8a",
+    "scopus_id": "3543121870",
+    "title": "A transient method for total emissivity determination",
+    "authors": [
+      "B. Zhang",
+      "J. Redgrove",
+      "J. Clark"
+    ],
+    "year": 2004,
+    "venue": "International Journal of Thermophysics"
+  },
+  "instrument": {
+    "detection_method": [
+      "FTIR",
+      "Bruker Equinox 55"
+    ],
+    "spectral_range_um": [
+      0.6,
+      9.6
+    ],
+    "direction": "normal",
+    "temperature_measurement_method": [
+      "Thermocouple",
+      "calculated"
+    ],
+    "temperature_control_method": [
+      "electric heater"
+    ],
+    "temperature_range_K": null
+  },
+  "meta": {
+    "created": "2026-08-02",
+    "updated": "2026-08-02",
+    "changelog": [
+      {
+        "date": "2026-08-02",
+        "change": "initial import from all-corrected.csv"
+      }
+    ]
+  }
+}
