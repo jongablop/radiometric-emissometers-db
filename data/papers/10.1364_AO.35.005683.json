@@ -39,6 +39,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "DK",
+    "affiliations": [
+      {
+        "name": "Technical University of Denmark",
+        "country": "DK",
+        "city": "Lyngby",
+        "author_position": "first"
+      },
+      {
+        "name": "Technical University of Denmark",
+        "country": "DK",
+        "city": "Lyngby",
+        "author_position": "middle"
+      },
+      {
+        "name": "Technical University of Denmark",
+        "country": "DK",
+        "city": "Lyngby",
+        "author_position": "last"
       }
     ]
   }

@@ -36,6 +36,27 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "FR",
+    "affiliations": [
+      {
+        "name": "Université Paris-Est Créteil Val de Marne",
+        "country": "FR",
+        "city": "Creteil",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Université Paris-Est Créteil Val de Marne",
+        "country": "FR",
+        "city": "Creteil",
+        "author_position": "last"
       }
     ]
   }

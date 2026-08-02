@@ -45,6 +45,39 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "DE",
+    "affiliations": [
+      {
+        "name": "University of the Bundeswehr Munich",
+        "country": "DE",
+        "city": "Neubiberg",
+        "author_position": "first"
+      },
+      {
+        "name": "University of the Bundeswehr Munich",
+        "country": "DE",
+        "city": "Neubiberg",
+        "author_position": "middle"
+      },
+      {
+        "name": "Rheinisch-Westfälische Technische Hochschule Aachen",
+        "country": "DE",
+        "city": "Aachen",
+        "author_position": "middle"
+      },
+      {
+        "name": "University of the Bundeswehr Munich",
+        "country": "DE",
+        "city": "Neubiberg",
+        "author_position": "last"
       }
     ]
   }

@@ -46,6 +46,57 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CN",
+    "affiliations": [
+      {
+        "name": "East China University of Science and Technology",
+        "country": "CN",
+        "city": "Shanghai",
+        "author_position": "first"
+      },
+      {
+        "name": "East China University of Science and Technology",
+        "country": "CN",
+        "city": "Shanghai",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "East China University of Science and Technology",
+        "country": "CN",
+        "city": "Shanghai",
+        "author_position": "middle"
+      },
+      {
+        "name": "East China University of Science and Technology",
+        "country": "CN",
+        "city": "Shanghai",
+        "author_position": "middle"
+      },
+      {
+        "name": "East China University of Science and Technology",
+        "country": "CN",
+        "city": "Shanghai",
+        "author_position": "middle"
+      },
+      {
+        "name": "Research Institute of Petroleum Processing",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "middle"
+      },
+      {
+        "name": "East China University of Science and Technology",
+        "country": "CN",
+        "city": "Shanghai",
+        "author_position": "last"
       }
     ]
   }

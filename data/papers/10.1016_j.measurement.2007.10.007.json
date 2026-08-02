@@ -43,6 +43,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "DE",
+    "affiliations": [
+      {
+        "name": "Universität Stuttgart",
+        "country": "DE",
+        "city": "Stuttgart",
+        "author_position": "first"
+      },
+      {
+        "name": "Rolls-Royce plc",
+        "country": "GB",
+        "city": "London",
+        "author_position": "middle"
+      },
+      {
+        "name": "Universität Stuttgart",
+        "country": "DE",
+        "city": "Stuttgart",
+        "author_position": "corresponding"
       }
     ]
   }

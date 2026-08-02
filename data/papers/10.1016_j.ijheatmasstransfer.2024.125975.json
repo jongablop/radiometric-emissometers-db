@@ -47,6 +47,57 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CN",
+    "affiliations": [
+      {
+        "name": "Chongqing University",
+        "country": "CN",
+        "city": "Chongqing",
+        "author_position": "first"
+      },
+      {
+        "name": "Chongqing University",
+        "country": "CN",
+        "city": "Chongqing",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Chongqing University",
+        "country": "CN",
+        "city": "Chongqing",
+        "author_position": "middle"
+      },
+      {
+        "name": "Chongqing University",
+        "country": "CN",
+        "city": "Chongqing",
+        "author_position": "middle"
+      },
+      {
+        "name": "Chongqing University",
+        "country": "CN",
+        "city": "Chongqing",
+        "author_position": "middle"
+      },
+      {
+        "name": "Chongqing University",
+        "country": "CN",
+        "city": "Chongqing",
+        "author_position": "middle"
+      },
+      {
+        "name": "Chongqing University",
+        "country": "CN",
+        "city": "Chongqing",
+        "author_position": "last"
       }
     ]
   }

@@ -49,6 +49,57 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "FR",
+    "affiliations": [
+      {
+        "name": "Laboratoire National de Metrologie et d'Essais",
+        "country": "FR",
+        "city": "Paris",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Laboratoire National de Metrologie et d'Essais",
+        "country": "FR",
+        "city": "Paris",
+        "author_position": "middle"
+      },
+      {
+        "name": "Laboratoire National de Metrologie et d'Essais",
+        "country": "FR",
+        "city": "Paris",
+        "author_position": "middle"
+      },
+      {
+        "name": "Laboratoire National de Metrologie et d'Essais",
+        "country": "FR",
+        "city": "Paris",
+        "author_position": "middle"
+      },
+      {
+        "name": "Laboratoire National de Metrologie et d'Essais",
+        "country": "FR",
+        "city": "Paris",
+        "author_position": "middle"
+      },
+      {
+        "name": "Laboratoire National de Metrologie et d'Essais",
+        "country": "FR",
+        "city": "Paris",
+        "author_position": "middle"
+      },
+      {
+        "name": "Laboratoire National de Metrologie et d'Essais",
+        "country": "FR",
+        "city": "Paris",
+        "author_position": "last"
       }
     ]
   }

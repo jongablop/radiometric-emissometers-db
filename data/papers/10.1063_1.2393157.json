@@ -46,6 +46,45 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "ES",
+    "affiliations": [
+      {
+        "name": "Universidad del Pais Vasco",
+        "country": "ES",
+        "city": "Leioa",
+        "author_position": "first"
+      },
+      {
+        "name": "Universidad del Pais Vasco",
+        "country": "ES",
+        "city": "Leioa",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Industria de Turbo Propulsores, S. A.",
+        "country": "ES",
+        "city": "Madrid",
+        "author_position": "middle"
+      },
+      {
+        "name": "Industria de Turbo Propulsores, S. A.",
+        "country": "ES",
+        "city": "Madrid",
+        "author_position": "middle"
+      },
+      {
+        "name": "Universidad del Pais Vasco",
+        "country": "ES",
+        "city": "Leioa",
+        "author_position": "last"
       }
     ]
   }

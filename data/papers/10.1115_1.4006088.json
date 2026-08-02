@@ -44,6 +44,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "US",
+    "affiliations": [
+      {
+        "name": "George W. Woodruff School of Mechanical Engineering",
+        "country": "US",
+        "city": "Atlanta",
+        "author_position": "first"
+      },
+      {
+        "name": "George W. Woodruff School of Mechanical Engineering",
+        "country": "US",
+        "city": "Atlanta",
+        "author_position": "middle"
+      },
+      {
+        "name": "George W. Woodruff School of Mechanical Engineering",
+        "country": "US",
+        "city": "Atlanta",
+        "author_position": "corresponding"
       }
     ]
   }

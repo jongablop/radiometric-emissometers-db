@@ -41,6 +41,39 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CN",
+    "affiliations": [
+      {
+        "name": "Key Laboratory for Thermal Science and Power Engineering of Ministry of Education",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Key Laboratory for Thermal Science and Power Engineering of Ministry of Education",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "middle"
+      },
+      {
+        "name": "Key Laboratory for Thermal Science and Power Engineering of Ministry of Education",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "middle"
+      },
+      {
+        "name": "China Academy of Safety Science and Technology",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "last"
       }
     ]
   }

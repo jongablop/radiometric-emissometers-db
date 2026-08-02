@@ -40,6 +40,27 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "GB",
+    "affiliations": [
+      {
+        "name": "The Open University",
+        "country": "GB",
+        "city": "Milton Keynes",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "The Open University",
+        "country": "GB",
+        "city": "Milton Keynes",
+        "author_position": "last"
       }
     ]
   }

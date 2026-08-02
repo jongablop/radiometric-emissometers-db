@@ -42,6 +42,39 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CN",
+    "affiliations": [
+      {
+        "name": "University of Science and Technology of China",
+        "country": "CN",
+        "city": "Hefei",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "country": "CN",
+        "city": "Hefei",
+        "author_position": "middle"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "country": "CN",
+        "city": "Hefei",
+        "author_position": "middle"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "country": "CN",
+        "city": "Hefei",
+        "author_position": "last"
       }
     ]
   }

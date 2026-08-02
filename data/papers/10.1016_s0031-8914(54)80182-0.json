@@ -41,6 +41,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "US",
+    "affiliations": [
+      {
+        "name": "the N.V. KEMA",
+        "country": "US",
+        "city": "Nederland",
+        "author_position": "corresponding"
       }
     ]
   }

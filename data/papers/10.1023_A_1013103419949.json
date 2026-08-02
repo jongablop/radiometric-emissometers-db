@@ -33,6 +33,27 @@
       {
         "date": "2026-08-02",
         "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "GR",
+    "affiliations": [
+      {
+        "name": "Technical University of Crete",
+        "country": "GR",
+        "city": "Chania",
+        "author_position": "first"
+      },
+      {
+        "name": "Technical University of Crete",
+        "country": "GR",
+        "city": "Chania",
+        "author_position": "last"
       }
     ]
   }

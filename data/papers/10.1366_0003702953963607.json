@@ -43,6 +43,27 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "AU",
+    "affiliations": [
+      {
+        "name": "Commonwealth Scientific and Industrial Research Organisation",
+        "country": "AU",
+        "city": "Canberra",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Commonwealth Scientific and Industrial Research Organisation",
+        "country": "AU",
+        "city": "Canberra",
+        "author_position": "last"
       }
     ]
   }

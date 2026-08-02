@@ -44,6 +44,39 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "US",
+    "affiliations": [
+      {
+        "name": "Penn State College of Engineering",
+        "country": "US",
+        "city": "University Park",
+        "author_position": "first"
+      },
+      {
+        "name": "Penn State College of Engineering",
+        "country": "US",
+        "city": "University Park",
+        "author_position": "middle"
+      },
+      {
+        "name": "Penn State College of Engineering",
+        "country": "US",
+        "city": "University Park",
+        "author_position": "middle"
+      },
+      {
+        "name": "Penn State College of Engineering",
+        "country": "US",
+        "city": "University Park",
+        "author_position": "last"
       }
     ]
   }

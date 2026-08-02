@@ -43,6 +43,51 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "IT",
+    "affiliations": [
+      {
+        "name": "eCampus University",
+        "country": "IT",
+        "city": "Novedrate",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Politecnico di Milano",
+        "country": "IT",
+        "city": "Milan",
+        "author_position": "middle"
+      },
+      {
+        "name": "Universitat Politècnica de València",
+        "country": "ES",
+        "city": "Valencia",
+        "author_position": "middle"
+      },
+      {
+        "name": "Università Politecnica delle Marche",
+        "country": "IT",
+        "city": "Ancona",
+        "author_position": "middle"
+      },
+      {
+        "name": "Universitat Politècnica de València",
+        "country": "ES",
+        "city": "Valencia",
+        "author_position": "middle"
+      },
+      {
+        "name": "Università Politecnica delle Marche",
+        "country": "IT",
+        "city": "Ancona",
+        "author_position": "last"
       }
     ]
   }

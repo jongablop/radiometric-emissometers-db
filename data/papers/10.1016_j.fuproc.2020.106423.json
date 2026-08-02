@@ -46,6 +46,57 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CN",
+    "affiliations": [
+      {
+        "name": "North China Electric Power University",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "first"
+      },
+      {
+        "name": "North China Electric Power University",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "middle"
+      },
+      {
+        "name": "North China Electric Power University",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "middle"
+      },
+      {
+        "name": "North China Electric Power University",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "middle"
+      },
+      {
+        "name": "China University of Mining and Technology",
+        "country": "CN",
+        "city": "Xuzhou",
+        "author_position": "middle"
+      },
+      {
+        "name": "School of Engineering and Applied Science",
+        "country": "US",
+        "city": "Princeton",
+        "author_position": "middle"
+      },
+      {
+        "name": "North China Electric Power University",
+        "country": "CN",
+        "city": "Beijing",
+        "author_position": "corresponding"
       }
     ]
   }

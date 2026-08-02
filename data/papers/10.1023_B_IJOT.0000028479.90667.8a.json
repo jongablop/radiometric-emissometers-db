@@ -38,6 +38,33 @@
       {
         "date": "2026-08-02",
         "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "GB",
+    "affiliations": [
+      {
+        "name": "National Physical Laboratory",
+        "country": "GB",
+        "city": "Middlesex",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "National Physical Laboratory",
+        "country": "GB",
+        "city": "Middlesex",
+        "author_position": "middle"
+      },
+      {
+        "name": "National Physical Laboratory",
+        "country": "GB",
+        "city": "Middlesex",
+        "author_position": "last"
       }
     ]
   }

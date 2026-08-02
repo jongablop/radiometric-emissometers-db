@@ -47,6 +47,57 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "US",
+    "affiliations": [
+      {
+        "name": "Advanced Fuel Research Incorporated",
+        "country": "US",
+        "city": "East Hartford",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Advanced Fuel Research Incorporated",
+        "country": "US",
+        "city": "East Hartford",
+        "author_position": "middle"
+      },
+      {
+        "name": "Advanced Fuel Research Incorporated",
+        "country": "US",
+        "city": "East Hartford",
+        "author_position": "middle"
+      },
+      {
+        "name": "Advanced Fuel Research Incorporated",
+        "country": "US",
+        "city": "East Hartford",
+        "author_position": "middle"
+      },
+      {
+        "name": "Advanced Fuel Research Incorporated",
+        "country": "US",
+        "city": "East Hartford",
+        "author_position": "middle"
+      },
+      {
+        "name": "Advanced Fuel Research Incorporated",
+        "country": "US",
+        "city": "East Hartford",
+        "author_position": "middle"
+      },
+      {
+        "name": "Advanced Fuel Research Incorporated",
+        "country": "US",
+        "city": "East Hartford",
+        "author_position": "last"
       }
     ]
   }

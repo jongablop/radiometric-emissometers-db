@@ -44,6 +44,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "IT",
+    "affiliations": [
+      {
+        "name": "CNR - Istituto Nazionale di Ottica",
+        "country": "IT",
+        "city": "Florence",
+        "author_position": "first"
+      },
+      {
+        "name": "CNR - Istituto Nazionale di Ottica",
+        "country": "IT",
+        "city": "Florence",
+        "author_position": "middle"
+      },
+      {
+        "name": "CNR - Istituto Nazionale di Ottica",
+        "country": "IT",
+        "city": "Florence",
+        "author_position": "corresponding"
       }
     ]
   }

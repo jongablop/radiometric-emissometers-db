@@ -43,6 +43,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "GB",
+    "affiliations": [
+      {
+        "name": "The University of Sheffield",
+        "country": "GB",
+        "city": "Sheffield",
+        "author_position": "first"
+      },
+      {
+        "name": "The University of Sheffield",
+        "country": "GB",
+        "city": "Sheffield",
+        "author_position": "middle"
+      },
+      {
+        "name": "The University of Sheffield",
+        "country": "GB",
+        "city": "Sheffield",
+        "author_position": "last"
       }
     ]
   }

@@ -35,6 +35,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "SI",
+    "affiliations": [
+      {
+        "name": "Univerza v Ljubljani",
+        "country": "SI",
+        "city": "Ljubljana",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Univerza v Ljubljani",
+        "country": "SI",
+        "city": "Ljubljana",
+        "author_position": "middle"
+      },
+      {
+        "name": "Univerza v Ljubljani",
+        "country": "SI",
+        "city": "Ljubljana",
+        "author_position": "last"
       }
     ]
   }

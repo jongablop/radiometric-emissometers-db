@@ -34,6 +34,39 @@
       {
         "date": "2026-08-02",
         "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "ES",
+    "affiliations": [
+      {
+        "name": "Universitat Politècnica de Catalunya",
+        "country": "ES",
+        "city": "Barcelona",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Universitat Politècnica de Catalunya",
+        "country": "ES",
+        "city": "Barcelona",
+        "author_position": "middle"
+      },
+      {
+        "name": "Universitat Politècnica de Catalunya",
+        "country": "ES",
+        "city": "Barcelona",
+        "author_position": "middle"
+      },
+      {
+        "name": "Universitat Politècnica de Catalunya",
+        "country": "ES",
+        "city": "Barcelona",
+        "author_position": "last"
       }
     ]
   }

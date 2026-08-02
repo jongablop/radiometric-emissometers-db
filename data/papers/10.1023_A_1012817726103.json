@@ -38,6 +38,27 @@
       {
         "date": "2026-08-02",
         "change": "initial import from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "DE",
+    "affiliations": [
+      {
+        "name": "OHB System AG",
+        "country": "DE",
+        "city": "Bremen",
+        "author_position": "first"
+      },
+      {
+        "name": "Helmut Schmidt University - University of the Federal Armed Forces Hamburg",
+        "country": "DE",
+        "city": "Hamburg",
+        "author_position": "corresponding"
       }
     ]
   }

@@ -49,6 +49,63 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CN",
+    "affiliations": [
+      {
+        "name": "Harbin Institute of Technology",
+        "country": "CN",
+        "city": "Harbin",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "country": "CN",
+        "city": "Harbin",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Jilin University",
+        "country": "CN",
+        "city": "Changchun",
+        "author_position": "middle"
+      },
+      {
+        "name": "Shanghai Spaceflight Precision Machinery Institute",
+        "country": "CN",
+        "city": "Shanghai",
+        "author_position": "middle"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "country": "CN",
+        "city": "Harbin",
+        "author_position": "middle"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "country": "CN",
+        "city": "Harbin",
+        "author_position": "middle"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "country": "CN",
+        "city": "Harbin",
+        "author_position": "middle"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "country": "CN",
+        "city": "Harbin",
+        "author_position": "last"
       }
     ]
   }

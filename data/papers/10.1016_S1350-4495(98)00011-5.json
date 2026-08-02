@@ -44,6 +44,39 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "US",
+    "affiliations": [
+      {
+        "name": "Johns Hopkins University Applied Physics Laboratory",
+        "country": "US",
+        "city": "Laurel",
+        "author_position": "first"
+      },
+      {
+        "name": "Johns Hopkins University Applied Physics Laboratory",
+        "country": "US",
+        "city": "Laurel",
+        "author_position": "middle"
+      },
+      {
+        "name": "Johns Hopkins University Applied Physics Laboratory",
+        "country": "US",
+        "city": "Laurel",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Johns Hopkins University Applied Physics Laboratory",
+        "country": "US",
+        "city": "Laurel",
+        "author_position": "last"
       }
     ]
   }

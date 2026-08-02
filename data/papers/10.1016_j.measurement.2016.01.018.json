@@ -43,6 +43,45 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "IT",
+    "affiliations": [
+      {
+        "name": "Centro Italiano Ricerche Aerospaziali",
+        "country": "IT",
+        "city": "Capua",
+        "author_position": "first"
+      },
+      {
+        "name": "Centro Italiano Ricerche Aerospaziali",
+        "country": "IT",
+        "city": "Capua",
+        "author_position": "middle"
+      },
+      {
+        "name": "Università degli Studi di Napoli Federico II",
+        "country": "IT",
+        "city": "Naples",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Università degli Studi di Napoli Federico II",
+        "country": "IT",
+        "city": "Naples",
+        "author_position": "middle"
+      },
+      {
+        "name": "Università degli Studi di Napoli Federico II",
+        "country": "IT",
+        "city": "Naples",
+        "author_position": "last"
       }
     ]
   }

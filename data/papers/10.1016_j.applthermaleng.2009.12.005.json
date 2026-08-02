@@ -35,6 +35,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "FR",
+    "affiliations": [
+      {
+        "name": "Université de Lille",
+        "country": "FR",
+        "city": "Lille",
+        "author_position": "first"
+      },
+      {
+        "name": "Université de Lille",
+        "country": "FR",
+        "city": "Lille",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Université de Lille",
+        "country": "FR",
+        "city": "Lille",
+        "author_position": "last"
       }
     ]
   }

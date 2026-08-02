@@ -42,6 +42,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "GB",
+    "affiliations": [
+      {
+        "name": "Department of Physics",
+        "country": "GB",
+        "city": "Cambridge",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Department of Physics",
+        "country": "GB",
+        "city": "Cambridge",
+        "author_position": "middle"
+      },
+      {
+        "name": "Department of Physics",
+        "country": "GB",
+        "city": "Cambridge",
+        "author_position": "last"
       }
     ]
   }

@@ -39,6 +39,27 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "JP",
+    "affiliations": [
+      {
+        "name": "National Metrology Institute of Japan",
+        "country": "JP",
+        "city": "Tsukuba",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "National Metrology Institute of Japan",
+        "country": "JP",
+        "city": "Tsukuba",
+        "author_position": "last"
       }
     ]
   }

@@ -43,6 +43,21 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "DE",
+    "affiliations": [
+      {
+        "name": "Westinghouse Research & Development Center",
+        "country": "US",
+        "city": "Pittsburgh",
+        "author_position": "corresponding"
       }
     ]
   }

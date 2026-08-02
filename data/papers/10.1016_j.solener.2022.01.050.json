@@ -44,6 +44,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CN",
+    "affiliations": [
+      {
+        "name": "Nanjing University of Aeronautics and Astronautics",
+        "country": "CN",
+        "city": "Nanjing",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Nanjing University of Aeronautics and Astronautics",
+        "country": "CN",
+        "city": "Nanjing",
+        "author_position": "middle"
+      },
+      {
+        "name": "Nanjing University of Aeronautics and Astronautics",
+        "country": "CN",
+        "city": "Nanjing",
+        "author_position": "last"
       }
     ]
   }

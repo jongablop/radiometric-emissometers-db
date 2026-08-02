@@ -43,6 +43,45 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "FR",
+    "affiliations": [
+      {
+        "name": "Paris-Est Sup",
+        "country": "FR",
+        "city": "Marne-la-Vallee",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Paris-Est Sup",
+        "country": "FR",
+        "city": "Marne-la-Vallee",
+        "author_position": "middle"
+      },
+      {
+        "name": "Paris-Est Sup",
+        "country": "FR",
+        "city": "Marne-la-Vallee",
+        "author_position": "middle"
+      },
+      {
+        "name": "Paris-Est Sup",
+        "country": "FR",
+        "city": "Marne-la-Vallee",
+        "author_position": "middle"
+      },
+      {
+        "name": "Paris-Est Sup",
+        "country": "FR",
+        "city": "Marne-la-Vallee",
+        "author_position": "last"
       }
     ]
   }

@@ -45,6 +45,51 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "GB",
+    "affiliations": [
+      {
+        "name": "University of Oxford",
+        "country": "GB",
+        "city": "Oxford",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Jet Propulsion Laboratory",
+        "country": "US",
+        "city": "Pasadena",
+        "author_position": "middle"
+      },
+      {
+        "name": "University of Oxford",
+        "country": "GB",
+        "city": "Oxford",
+        "author_position": "middle"
+      },
+      {
+        "name": "Brown University",
+        "country": "US",
+        "city": "Providence",
+        "author_position": "middle"
+      },
+      {
+        "name": "University of Oxford",
+        "country": "GB",
+        "city": "Oxford",
+        "author_position": "middle"
+      },
+      {
+        "name": "University of Oxford",
+        "country": "GB",
+        "city": "Oxford",
+        "author_position": "last"
       }
     ]
   }

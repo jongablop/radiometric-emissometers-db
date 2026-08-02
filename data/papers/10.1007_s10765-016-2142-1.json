@@ -44,6 +44,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CN",
+    "affiliations": [
+      {
+        "name": "College of Information Science and Engineering, Northeastern University",
+        "country": "CN",
+        "city": "Shenyang",
+        "author_position": "first"
+      },
+      {
+        "name": "College of Information Science and Engineering, Northeastern University",
+        "country": "CN",
+        "city": "Shenyang",
+        "author_position": "middle"
+      },
+      {
+        "name": "College of Information Science and Engineering, Northeastern University",
+        "country": "CN",
+        "city": "Shenyang",
+        "author_position": "corresponding"
       }
     ]
   }

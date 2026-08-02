@@ -43,6 +43,27 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "DE",
+    "affiliations": [
+      {
+        "name": "Universität Duisburg-Essen",
+        "country": "DE",
+        "city": "Duisburg",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Universität Duisburg-Essen",
+        "country": "DE",
+        "city": "Duisburg",
+        "author_position": "last"
       }
     ]
   }

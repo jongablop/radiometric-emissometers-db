@@ -41,6 +41,33 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "RU",
+    "affiliations": [
+      {
+        "name": "Joint Institute for High Temperatures of the Russian Academy of Sciences",
+        "country": "RU",
+        "city": "Moscow",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "Joint Institute for High Temperatures of the Russian Academy of Sciences",
+        "country": "RU",
+        "city": "Moscow",
+        "author_position": "middle"
+      },
+      {
+        "name": "Joint Institute for High Temperatures of the Russian Academy of Sciences",
+        "country": "RU",
+        "city": "Moscow",
+        "author_position": "last"
       }
     ]
   }

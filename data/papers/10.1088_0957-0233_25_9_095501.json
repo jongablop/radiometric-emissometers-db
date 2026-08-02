@@ -48,6 +48,45 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "CZ",
+    "affiliations": [
+      {
+        "name": "University of West Bohemia",
+        "country": "CZ",
+        "city": "Plzen",
+        "author_position": "corresponding"
+      },
+      {
+        "name": "University of West Bohemia",
+        "country": "CZ",
+        "city": "Plzen",
+        "author_position": "middle"
+      },
+      {
+        "name": "University of West Bohemia",
+        "country": "CZ",
+        "city": "Plzen",
+        "author_position": "middle"
+      },
+      {
+        "name": "University of West Bohemia",
+        "country": "CZ",
+        "city": "Plzen",
+        "author_position": "middle"
+      },
+      {
+        "name": "Laboratoire National de Metrologie et d'Essais",
+        "country": "FR",
+        "city": "Paris",
+        "author_position": "last"
       }
     ]
   }

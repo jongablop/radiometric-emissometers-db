@@ -44,6 +44,27 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-08-02",
+        "change": "location resolved via Scopus AbstractRetrieval"
+      }
+    ]
+  },
+  "location": {
+    "corresponding_country": "JP",
+    "affiliations": [
+      {
+        "name": "Tokai University",
+        "country": "JP",
+        "city": "Tokyo",
+        "author_position": "first"
+      },
+      {
+        "name": "JAXA Institute of Space and Astronautical Science",
+        "country": "JP",
+        "city": "Sagamihara",
+        "author_position": "corresponding"
       }
     ]
   }
