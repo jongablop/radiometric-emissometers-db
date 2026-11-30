@@ -30,9 +30,8 @@ coded. Every v1 key is kept; a v1 reader still opens every record.
   family; `data/vocab/codebook.json` holds the closed lists; `data/places.json` the geocoded cities.
 - **Schemas.** `data/schema/*.schema.json` (JSON Schema 2020-12) for records, instruments and repairs; the
   datapackage declares version 2.0.0 and the counts.
-- **File names.** Record files are named from the id with «/» and the characters Windows forbids replaced by «_»
-  (five ids carry «:», e.g. `10.1023_A_1012817726103.json`); v1's names could not be checked out on Windows. The id
-  inside every file is unchanged; readers should take the id from the file, not from its name.
+- **File names.** As in v1: the id with «/» and the characters Windows forbids replaced by «_» (five ids carry «:»,
+  e.g. `10.1023_A_1012817726103.json`); the id inside every file is the record's id.
 - **Passages.** The verbatim passages behind the values are quotations from copyrighted papers and are not part of
   this CC-BY package; the page numbers are.
 
