@@ -1,3 +1,5 @@
+> **Version 2.0.0 (prepared 2026-11-30, not yet released).** What changed from 1.0.0 is in CHANGELOG.md.
+
 # Radiometric Emissometers DB
 
 [![DOI](https://zenodo.org/badge/1320462913.svg)](https://doi.org/10.5281/zenodo.21762418)
