@@ -32,37 +32,37 @@
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 5
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
         "infrared-grade sapphire (15 mm × 1.0 mm, 975 K)",
         "sapphire wafer (50 mm × 0.4 mm, 773 K)"
       ],
-      "page": 9
+      "page": null
     },
     "domain": {
       "value": [
         "solar",
         "aerospace"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "The own code is the inversion (PSAD forward model, SPSO optimiser) that turns normal emissivity and transmissivity into n and κ and then directional emissivity; no acquisition software named.",
-      "page": 10
+      "page": null
     },
     "V02": {
       "value": "qualitative",
       "note": "PID named, no gains, periods or stability; the blackbody is switched on 30 min before use.",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -92,13 +92,13 @@
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "One blackbody furnace (RT1500, UK, up to 1450 °C, effective emissivity 0.995) at two temperatures gives the response and the instrument background; it is then viewed again at the test temperature.",
-      "page": 5
+      "page": null
     },
     "V08": {
       "value": "alumina or other ceramic",
       "compared_against": "literature",
       "note": "Sapphire at 975 K against Sova et al. 1998; the inverse directional results are also checked against direct measurements at 30° and 60° on the same system, and the PSAD model against a vector Monte Carlo calculation.",
-      "page": 9
+      "page": null
     },
     "V09": {
       "value": "not mentioned",
@@ -113,11 +113,11 @@
       "largest_mm": 50,
       "spot_mm": null,
       "shape": "disc",
-      "page": 11
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 2
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -125,11 +125,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 4
+      "page": null
     }
   },
   "coding": {

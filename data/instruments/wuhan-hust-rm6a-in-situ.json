@@ -28,15 +28,15 @@
       "value": [
         "bolometer"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "flat-plate blackbody",
-      "page": 6
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
-      "page": 5
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -45,25 +45,25 @@
         "oxidised brass plate",
         "aero engine (field test)"
       ],
-      "page": 7
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "other"
       ],
-      "page": 9
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "The PC-side system that triggers the blade, reads the RS485 data and computes the emissivity is the group's own; it has no name and no language is given.",
-      "page": 4
+      "page": null
     },
     "V02": {
       "value": "qualitative",
-      "page": 7
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -72,12 +72,12 @@
     "V04": {
       "value": "supplementary file",
       "note": "The content of the supplementary material is not described; emissivity results are given as figures in the paper.",
-      "page": 9
+      "page": null
     },
     "V05": {
       "value": "a single number",
       "note": "An error bound from calibration and verification tests, not an uncertainty budget; per-sample maximum errors (0.029, 0.002) are also given.",
-      "page": 1
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -86,23 +86,23 @@
       "relative": false,
       "wavelength_um": "2 to 16 (band)",
       "temperature_K": "373 to 773",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "A blackbody database is built at each temperature and the target is compared with it; the blackbody emissivity is corrected with a thermal imager (Table 1, 0.98 to 0.94).",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "NEXTEL or another black coating",
       "compared_against": "an NMI",
-      "page": 7
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 6
+      "page": null
     },
     "V10": {
       "value": "not stated",
@@ -113,11 +113,11 @@
       "largest_mm": null,
       "spot_mm": null,
       "shape": "plate",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -125,11 +125,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 7
+      "page": null
     }
   },
   "coding": {

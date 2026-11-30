@@ -146,20 +146,20 @@
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
         "TiO2 microarc-oxidation coatings on Ti6Al2Zr1Mo1V alloy (30 and 60 min)",
         "uncoated Ti6Al2Zr1Mo1V alloy (oxidising at 700 °C)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {

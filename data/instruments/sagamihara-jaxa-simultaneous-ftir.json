@@ -32,24 +32,24 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
         "ZrO2 (normal spectral emissivity, 773-973 K)",
         "Al2O3 and Si3N4 (reflectivity at room temperature, Christiansen wavelengths)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -60,7 +60,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 3
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -87,7 +87,7 @@
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -96,11 +96,11 @@
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": null,
@@ -110,7 +110,7 @@
     },
     "V12": {
       "value": "mixed",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -118,11 +118,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 8
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

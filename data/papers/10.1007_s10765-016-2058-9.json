@@ -65,11 +65,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "temperature_control_method completed from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -146,29 +146,29 @@
       "value": [
         "DTGS"
       ],
-      "page": 11
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 8
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 11
+      "page": null
     },
     "materials_measured": {
       "value": [
         "SiC (pressure-sintered, 95 %)",
         "graphite"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "energy"
       ],
-      "page": 2
+      "page": null
     }
   },
   "coding": {
@@ -183,7 +183,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 3,
+      "page": null,
       "v1": [
         "pyrometer"
       ],
@@ -193,7 +193,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "incomplete",
-      "page": 1,
+      "page": null,
       "v1": [
         "electric heater"
       ],

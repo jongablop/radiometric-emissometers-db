@@ -36,15 +36,15 @@
       "value": [
         "InGaAs"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -52,7 +52,7 @@
         "Armco iron",
         "pure copper (during oxidation)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
@@ -60,18 +60,18 @@
         "aerospace",
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "Own acquisition system written in LabVIEW (proprietary environment); instruments named (SR830 lock-ins, Zolix detector, Labsphere sphere, Fluke TIX640 imager).",
-      "page": 2
+      "page": null
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -80,11 +80,11 @@
     "V04": {
       "value": "on request",
       "note": "Recoded 29 Nov 2026 when «on request» entered the list (first pass had «none»).",
-      "page": 9
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 8
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -93,38 +93,38 @@
       "relative": true,
       "wavelength_um": 1.5,
       "temperature_K": 873,
-      "page": 9
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "Blackbody and sample radiation collected simultaneously through one detector; an optical-path correction coefficient ξ calibrated with the blackbody at the sample position.",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
       "note": "Three check materials: silicon against the Fresnel formulas, Armco iron against Campo, Yu and Iuchi, oxidising copper against refs. 36–38.",
-      "page": 7
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": 50,
       "spot_mm": 2,
       "shape": "disc",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -132,11 +132,11 @@
     },
     "V14": {
       "value": "monochromatic",
-      "page": 3
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 4
+      "page": null
     }
   },
   "coding": {

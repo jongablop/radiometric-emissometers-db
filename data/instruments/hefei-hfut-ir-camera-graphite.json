@@ -28,11 +28,11 @@
       "value": [
         "other"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -42,13 +42,13 @@
       "value": [
         "graphite (four surface roughness grades, Ra 1.41 to 6.907 µm)"
       ],
-      "page": 8
+      "page": null
     },
     "domain": {
       "value": [
         "nuclear"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -59,7 +59,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -71,7 +71,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 5
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -80,13 +80,13 @@
       "relative": false,
       "wavelength_um": "7.5 to 13 (band), 10.2 and 10.8 (filters)",
       "temperature_K": "423 to 773",
-      "page": 6
+      "page": null
     },
     "V07": {
       "value": "regression over several temperatures",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -95,11 +95,11 @@
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": null,
@@ -109,7 +109,7 @@
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -117,11 +117,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

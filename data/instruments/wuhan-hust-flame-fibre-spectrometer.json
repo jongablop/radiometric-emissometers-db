@@ -28,11 +28,11 @@
       "value": [
         "other"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -44,13 +44,13 @@
         "red phosphorus flame",
         "pulverized-coal flames in a 420 t/h boiler furnace"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": 5
+      "page": null
     }
   },
   "layers": {
@@ -69,7 +69,7 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 6
+      "page": null
     },
     "V05": {
       "value": "none",
@@ -83,20 +83,20 @@
       "relative": null,
       "wavelength_um": null,
       "temperature_K": null,
-      "page": 6
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
       "note": "Spectral responsivity calibration against one blackbody furnace at five temperatures (1560-1640 K), found independent of temperature; the flame emissivity is then the ratio of the calibrated intensity to Planck (Wien) at the two-colour temperature.",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "none",
       "compared_against": "literature",
       "note": "The comparison is with another published algorithm (Cai et al. 2007) applied to the same spectra, not with another instrument or a reference material.",
-      "page": 6
+      "page": null
     },
     "V09": {
       "value": "not mentioned",
@@ -104,17 +104,17 @@
     },
     "V10": {
       "value": "air",
-      "page": 4
+      "page": null
     },
     "V11": {
       "largest_mm": 30,
       "spot_mm": null,
       "shape": "other",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -122,11 +122,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "combustion or torch",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

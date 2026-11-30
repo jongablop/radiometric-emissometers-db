@@ -61,11 +61,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "direction corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "direction corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -114,28 +114,28 @@
         "InGaAs",
         "PbS"
       ],
-      "page": 1
+      "page": null
     },
     "reference_type": {
       "value": "other",
-      "page": 1
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": 1
+      "page": null
     },
     "materials_measured": {
       "value": [
         "B-implanted silicon (amorphised, annealed in situ)",
         "self-implanted silicon"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -150,7 +150,7 @@
   "evidence": {
     "instrument.direction": {
       "verdict": "corrected",
-      "page": 1,
+      "page": null,
       "v1": "normal",
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
@@ -158,7 +158,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": 2,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

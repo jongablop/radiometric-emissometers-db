@@ -33,28 +33,28 @@
         "InGaAs",
         "PbS"
       ],
-      "page": 1
+      "page": null
     },
     "reference_type": {
       "value": "other",
-      "page": 1
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": 1
+      "page": null
     },
     "materials_measured": {
       "value": [
         "B-implanted silicon (amorphised, annealed in situ)",
         "self-implanted silicon"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -65,7 +65,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -78,7 +78,7 @@
     "V05": {
       "value": "qualitative discussion of sources",
       "note": "Temperature errors are quantified source by source (pyrometer emissivity setting, Planck fit) but no emissivity uncertainty is derived or combined.",
-      "page": 1
+      "page": null
     },
     "V06": {
       "stated": "no",
@@ -94,7 +94,7 @@
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "unclear",
-      "page": 1
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -113,11 +113,11 @@
       "largest_mm": 10,
       "spot_mm": null,
       "shape": "square",
-      "page": 1
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -125,11 +125,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electron beam",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

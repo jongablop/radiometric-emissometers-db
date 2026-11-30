@@ -61,7 +61,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -118,15 +118,15 @@
       "value": [
         "MCT"
       ],
-      "page": 5
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 6
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -134,7 +134,7 @@
         "SiC",
         "316L stainless steel"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
@@ -143,7 +143,7 @@
         "solar",
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -158,7 +158,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": 1,
+      "page": null,
       "v1": [
         "FTIR"
       ],

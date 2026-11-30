@@ -62,15 +62,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "spectral_range_um completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+        "change": "temperature_control_method completed from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -139,28 +139,28 @@
       "value": [
         "DTGS"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
         "silicon carbide (98.5 wt%, 25 mm diameter, 2 mm thick)",
         "sapphire (UV grade, 2 mm thick; transmissivity, emissivity, reflectivity)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -175,7 +175,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": 4,
+      "page": null,
       "v1": [
         "FTIR",
         "Bruker Vertex 70v"
@@ -186,7 +186,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "incomplete",
-      "page": 1,
+      "page": null,
       "v1": [
         3.0,
         12.0
@@ -197,7 +197,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "incomplete",
-      "page": 3,
+      "page": null,
       "v1": [
         "electric heater"
       ],

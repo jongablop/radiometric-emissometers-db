@@ -8,7 +8,7 @@ coded. Every v1 key is kept; a v1 reader still opens every record.
 - **Repairs.** 270 instrument fields on 114 records were repaired from the text of the papers:
   corrections where the text contradicts the v1 value, completions where it names more (`data/repairs.json`, each
   with the v1 value, the v2 value, the verdict and the page; every record's `evidence` and `meta.changelog` say the
-  same). 4 location and record defects were corrected or flagged.
+  same). 10 location and record defects were corrected or flagged.
 - **Instruments.** 117 instrument files (`data/instruments/`), 16 of them
   gathering several papers, each with its records and their roles, the lineage state (confirmed by the papers or
   probable on matching hardware), the hardware block and fifteen coded variables (integration, control, software,

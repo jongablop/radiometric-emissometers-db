@@ -35,7 +35,7 @@
     },
     "reference_type": {
       "value": "other",
-      "page": 6
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -47,14 +47,14 @@
         "HiE-Coat 840-C high-emissivity paint",
         "HiE-Coat 840-CM high-emissivity paint"
       ],
-      "page": 5
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing",
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -65,7 +65,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -73,12 +73,12 @@
     },
     "V04": {
       "value": "on request",
-      "page": 16
+      "page": null
     },
     "V05": {
       "value": "Monte Carlo propagation",
       "note": "10^6 iterations; the input is the manufacturer's uncertainty of the reference paint's emissivity; other experimental factors are assumed to be inside that input.",
-      "page": 11
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -88,38 +88,38 @@
       "wavelength_um": "total",
       "temperature_K": "673 to 773",
       "note": "Absolute (emissivity units); temperature converted from 400-500 °C.",
-      "page": 14
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "No blackbody: the emissivity is the ratio of the two pyrometers' radiated powers (Stefan-Boltzmann assumed for both) times the reference paint's datasheet emissivity, holder and paint assumed at the same temperature; the paint's emissivity and standard deviation come from the manufacturer.",
-      "page": 1
+      "page": null
     },
     "V08": {
       "value": "NEXTEL or another black coating",
       "compared_against": "literature",
       "note": "Validation on a second high-emissivity paint (AREMCO HiE-Coat 840-CM) against its datasheet; the quartz holder against Petrov and Reznik 1972.",
-      "page": 14
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 15
+      "page": null
     },
     "V11": {
       "largest_mm": 15,
       "spot_mm": 1.5,
       "shape": "other",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -127,11 +127,11 @@
     },
     "V14": {
       "value": "total",
-      "page": 10
+      "page": null
     },
     "V15": {
       "value": "other or several",
-      "page": 4
+      "page": null
     }
   },
   "coding": {

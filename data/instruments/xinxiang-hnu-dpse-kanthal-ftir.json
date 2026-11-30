@@ -36,22 +36,22 @@
       "value": [
         "DTGS"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
         "SiC ceramic (smooth, 50 mm diameter, 2 mm)",
         "high-emissivity coating F952 (the shutter)"
       ],
-      "page": 6
+      "page": null
     },
     "domain": {
       "value": [
@@ -59,7 +59,7 @@
         "metrology",
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -70,7 +70,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 3
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -82,7 +82,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 8
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -91,36 +91,36 @@
       "relative": true,
       "wavelength_um": "4 to 20 (4.02 % at 4 µm, S-polarised, 80°, 700 °C; 0.34 % at 20 µm, 300 °C)",
       "temperature_K": "573 to 973",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "modified two-temperature (one room-temperature reference)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 5
+      "page": null
     },
     "V08": {
       "value": "silicon carbide",
       "compared_against": "an NMI",
-      "page": 7
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": 50.0,
       "spot_mm": null,
       "shape": "disc",
-      "page": 6
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -128,11 +128,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

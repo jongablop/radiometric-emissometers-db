@@ -31,11 +31,11 @@
         "PbS",
         "other"
       ],
-      "page": 8
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 10
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -45,13 +45,13 @@
       "value": [
         "platinum (99.95 %), polished sample A and as-received sample B"
       ],
-      "page": 14
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -62,7 +62,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 5
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -70,12 +70,12 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 15
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "The budget covers the thermal causes only (nonuniform temperature over the fibre spot and the thermocouple uncertainty), with detector sensitivities k(T) and a coverage factor of 2; sensor noise and spurious signals are listed but not quantified.",
-      "page": 12
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -84,36 +84,36 @@
       "relative": true,
       "wavelength_um": 2.2,
       "temperature_K": 973,
-      "page": 12
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 10
+      "page": null
     },
     "V08": {
       "value": "platinum or Pt-10Rh",
       "compared_against": "another instrument",
-      "page": 1
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 13
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 5
+      "page": null
     },
     "V11": {
       "largest_mm": 10,
       "spot_mm": 3.5,
       "shape": "disc",
-      "page": 7
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -121,11 +121,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "lamps or solar",
-      "page": 5
+      "page": null
     }
   },
   "coding": {

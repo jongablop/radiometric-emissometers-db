@@ -30,11 +30,11 @@
       "value": [
         "other"
       ],
-      "page": 5
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 5
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -44,20 +44,20 @@
       "value": [
         "R-type thermocouple bead and wires (Pt-13Rh / Pt)"
       ],
-      "page": 4
+      "page": null
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "LabVIEW for the thermocouple voltages, MATLAB for the video; the multispectral fit (polynomial emissivity, Newton iteration) is given as equations only.",
-      "page": 4
+      "page": null
     },
     "V02": {
       "value": "not described",
@@ -84,20 +84,20 @@
       "relative": null,
       "wavelength_um": null,
       "temperature_K": null,
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "no",
       "note": "No blackbody at the sample's temperature: the spectrometer is calibrated against a Mikron M330 blackbody furnace and the emissivity and temperature are fitted together with a polynomial emissivity model (multispectral pyrometry, cubic). The NIST-calibrated tungsten ribbon lamp calibrates the camera's R channel; traceability is stated for that lamp only.",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "platinum or Pt-10Rh",
       "compared_against": "literature",
       "note": "The sample is Pt-13Rh; compared with Ma and Long 2013 (S type, Pt-10Rh), Neuer and Jaroma-Weiland 1998 and Worthing 1926 (platinum). The temperature, not the emissivity, is checked against the thermocouple's own voltage.",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "not mentioned",
@@ -111,11 +111,11 @@
       "largest_mm": 1.34,
       "spot_mm": null,
       "shape": "other",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -123,11 +123,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "combustion or torch",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

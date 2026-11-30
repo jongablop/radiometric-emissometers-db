@@ -31,15 +31,15 @@
       "value": [
         "MCT"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -49,24 +49,24 @@
         "graphite composite",
         "tantalum (conducting trial)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "No program is named; the paper describes what the minicomputer's own routine does (target selection, wavelength drum stepping, averaging, emissivity and standard deviation, gain warnings, live plot).",
-      "page": 2
+      "page": null
     },
     "V02": {
       "value": "qualitative",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -79,7 +79,7 @@
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "A 1981 error analysis, not a GUM budget by name: sample temperature depression (modelled), tube temperature distribution (measured), cavity quality with sample and with hole size (measured), veiling glare and wavelength calibration (negligible), combined into an overall limit.",
-      "page": 5
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -88,36 +88,36 @@
       "relative": true,
       "wavelength_um": "1.5 to 15",
       "temperature_K": "1300 to 1900",
-      "page": 5
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 3
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": 9.53,
       "spot_mm": 1.57,
       "shape": "other",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -125,11 +125,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "Joule (current through the sample)",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

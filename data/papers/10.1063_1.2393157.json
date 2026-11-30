@@ -62,7 +62,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
+        "change": "temperature_control_method corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -159,27 +159,27 @@
       "value": [
         "DTGS"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 5
+      "page": null
     },
     "materials_measured": {
       "value": [
         "Armco iron (99.8 % pure), three surface states"
       ],
-      "page": 6
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -194,7 +194,7 @@
   "evidence": {
     "instrument.temperature_control_method": {
       "verdict": "corrected",
-      "page": 3,
+      "page": null,
       "v1": [
         "electic heater"
       ],

@@ -34,11 +34,11 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -46,24 +46,24 @@
         "Hexoloy ST (TiB2-toughened SiC), as received and oxidized",
         "Coors AD995 alumina (reference check)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "The code described is the correction-factor model (non-isothermal enclosure, view factors, transient sample cooling), not acquisition or control software; no integration tool is named.",
-      "page": 4
+      "page": null
     },
     "V02": {
       "value": "qualitative",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -77,7 +77,7 @@
     "V05": {
       "value": "qualitative discussion of sources",
       "note": "Three systematic sources are modelled (correction factors C1-C3, at most 0.2 % deviation); repeatability shown as 95 % confidence bars on Fig. 4; the overall ±0.05 is an estimate, not a combination.",
-      "page": 5
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -86,36 +86,36 @@
       "relative": false,
       "wavelength_um": "1 to 8",
       "temperature_K": "773 to 1773",
-      "page": 5
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "alumina or other ceramic",
       "compared_against": "literature",
-      "page": 4
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 1
+      "page": null
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "not stated",
-      "page": 3
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -123,11 +123,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

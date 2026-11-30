@@ -32,15 +32,15 @@
       "value": [
         "InSb"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -54,24 +54,24 @@
         "thermocolour coatings",
         "propane flame (emission spectrum)"
       ],
-      "page": 3
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "A PC program written for the apparatus; the computer (PC-AT) turns the swivel mirror and reads the lock-in output through a scanner and a digital voltmeter. No language, environment or bus is named.",
-      "page": 4
+      "page": null
     },
     "V02": {
       "value": "qualitative",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -83,7 +83,7 @@
     },
     "V05": {
       "value": "a single number",
-      "page": 4
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -92,26 +92,26 @@
       "relative": true,
       "wavelength_um": "1.8 to 5.6",
       "temperature_K": "700 to 1800",
-      "page": 4
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "unclear",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "inert gas",
-      "page": 5
+      "page": null
     },
     "V11": {
       "largest_mm": null,
@@ -121,7 +121,7 @@
     },
     "V12": {
       "value": "university",
-      "page": 11
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -129,11 +129,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 4
+      "page": null
     }
   },
   "coding": {

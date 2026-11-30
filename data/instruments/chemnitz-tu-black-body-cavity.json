@@ -28,11 +28,11 @@
       "value": [
         "other"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -43,25 +43,25 @@
         "polished aluminium 1100",
         "NiTi shape-memory alloy Ni42.5Ti49.9Cu7.5Cr0.1 (two rough, one polished)"
       ],
-      "page": 7
+      "page": null
     },
     "domain": {
       "value": [
         "other",
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "LabVIEW (thermostat control, PID heater), InfraTec IRBIS 3.1 (camera control and image analysis), XILab 1.19.1 (xy-stage); all proprietary. 'Code Availability Not applicable.'",
-      "page": 5
+      "page": null
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 6
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -69,11 +69,11 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 13
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 10
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -82,36 +82,36 @@
       "relative": false,
       "wavelength_um": "1.5 to 5.2 (camera band)",
       "temperature_K": "313 to 423",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
-      "page": 1
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 1
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 9
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 6
+      "page": null
     },
     "V11": {
       "largest_mm": 10,
       "spot_mm": 3,
       "shape": "disc",
-      "page": 7
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -119,11 +119,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 8
+      "page": null
     },
     "V15": {
       "value": "other or several",
-      "page": 4
+      "page": null
     }
   },
   "coding": {

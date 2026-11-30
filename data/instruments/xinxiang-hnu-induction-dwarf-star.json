@@ -28,15 +28,15 @@
       "value": [
         "InGaAs"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -44,26 +44,26 @@
         "graphite",
         "tungsten"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "LabVIEW (National Instruments) is the integration environment; COMSOL Multiphysics is named for the heater simulation.",
-      "page": 3
+      "page": null
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "Open-loop heating: the induction current follows the current–time relation obtained from the COMSOL simulation (constant 680 kHz); the acquisition cycle is 1 s; the blackbody has its own PID controller.",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -75,7 +75,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 9
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -84,36 +84,36 @@
       "relative": null,
       "wavelength_um": "1.0 to 1.6",
       "temperature_K": "873 to 2473",
-      "page": 10
+      "page": null
     },
     "V07": {
       "value": "regression over several temperatures",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 5
+      "page": null
     },
     "V08": {
       "value": "silicon carbide",
       "compared_against": "literature",
-      "page": 8
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 5
+      "page": null
     },
     "V10": {
       "value": "inert gas",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": 25,
       "spot_mm": null,
       "shape": "other",
-      "page": 3
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -121,11 +121,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "induction",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

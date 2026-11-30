@@ -35,7 +35,7 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -45,13 +45,13 @@
       "value": [
         "cryogenically compatible epoxy microwave absorber loaded with carbonyl iron powder at 0, 5, 10, 20, 30 and 50 % tap volume"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -62,7 +62,7 @@
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "Controller (refrigerating-heating water circulator, stability ±0.01 °C) and setpoints (ten between 19 and 45 °C); no settling time is given (a procedural error from incomplete stabilisation is suspected for one sample).",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -76,7 +76,7 @@
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Type A by jackknife on the Deming fit; type B from the camera specification, blackbody non-ideality (εBB = 0.995 worst case) and interpolation error, with sensitivity coefficients; combined in quadrature (Eqs. 4–7).",
-      "page": 2
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -86,14 +86,14 @@
       "wavelength_um": "7.5-13",
       "temperature_K": "292-318",
       "note": "A «no larger than» figure over six samples (standard uncertainty, error bars plotted at one standard uncertainty); per-sample values only in Figs. 5 and 6. U left null by the guide's rule.",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "regression over several temperatures",
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "yes",
       "note": "Ten blackbody and ten sample radiances fitted by a Deming regression; the PRT is called calibrated and CASOTS is said to perform comparably to a NIST IR blackbody, but no traceability chain is stated.",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -102,7 +102,7 @@
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "not stated",
@@ -112,11 +112,11 @@
       "largest_mm": 10.7,
       "spot_mm": null,
       "shape": "plate",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "national metrology institute",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -124,11 +124,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "cooling (cryogenic or fluid)",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

@@ -33,7 +33,7 @@
         "InGaAs",
         "InSb"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "not stated",
@@ -47,25 +47,25 @@
       "value": [
         "AISI 310S austenitic stainless steel (oxidised in the first runs)"
       ],
-      "page": 4
+      "page": null
     },
     "domain": {
       "value": [
         "solar"
       ],
-      "page": 9
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "Fluent models the front-back temperature difference for the systematic uncertainty; the acquisition and filter-wheel software is not named.",
-      "page": 7
+      "page": null
     },
     "V02": {
       "value": "qualitative",
       "note": "The solar flux is set by the louvered shutter (regulation accuracy 0.1°); the measurements are taken during free cooling after the shutter closes.",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -78,7 +78,7 @@
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Only the temperature enters the budget: instrumental (±0.004 T), averaging of two thermocouples, and a systematic front-back term modelled with Fluent (Tsys = 0.0018 T + 0.5073), propagated by Eq. (4); the radiometric terms are not budgeted.",
-      "page": 7
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -88,37 +88,37 @@
       "wavelength_um": "1.4-5",
       "temperature_K": null,
       "note": "A «less than» figure; U left null. Per-point values are only in Fig. 8.",
-      "page": 8
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
       "note": "Emittance from the apparent temperature of calibrated pyrometric devices (εap = 1) against the true thermocouple temperature (Eq. 3); the blackbody used for the prior calibration is not described.",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 5
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 5
+      "page": null
     },
     "V11": {
       "largest_mm": 40,
       "spot_mm": 10,
       "shape": "square",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "research centre or agency",
-      "page": 2
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -126,11 +126,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 4
+      "page": null
     },
     "V15": {
       "value": "lamps or solar",
-      "page": 5
+      "page": null
     }
   },
   "coding": {

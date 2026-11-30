@@ -64,15 +64,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text, p. 6 (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "temperature_range_K completed from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -149,22 +149,22 @@
       "value": [
         "DTGS"
       ],
-      "page": 6
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 6
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 6
+      "page": null
     },
     "materials_measured": {
       "value": [
         "oxidized stainless steel",
         "n-type phosphorus-doped silicon wafer (double-sided ground)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
@@ -185,7 +185,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": 6,
+      "page": null,
       "v1": [
         "FTIR",
         "Bruker Vertex 70v"
@@ -196,7 +196,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 5,
+      "page": null,
       "v1": [
         "pyrometer"
       ],
@@ -206,7 +206,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "incomplete",
-      "page": 1,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

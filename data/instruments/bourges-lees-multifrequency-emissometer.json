@@ -32,11 +32,11 @@
       "value": [
         "thermopile"
       ],
-      "page": 5
+      "page": null
     },
     "reference_type": {
       "value": "other",
-      "page": 5
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -46,7 +46,7 @@
       "value": [
         "PVC slab coated with aluminium paint (Rust Oleum 7315)"
       ],
-      "page": 5
+      "page": null
     },
     "domain": {
       "value": [
@@ -63,7 +63,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 5
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -71,11 +71,11 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 7
+      "page": null
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": 6
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -84,36 +84,36 @@
       "relative": false,
       "wavelength_um": "total (detector window 1 to 50 µm)",
       "temperature_K": null,
-      "page": 6
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "yes",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "another instrument",
-      "page": 2
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 3
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 5
+      "page": null
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "plate",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 2
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -121,11 +121,11 @@
     },
     "V14": {
       "value": "total",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "other or several",
-      "page": 5
+      "page": null
     }
   },
   "coding": {

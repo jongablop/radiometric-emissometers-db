@@ -28,40 +28,40 @@
       "value": [
         "InGaAs"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
         "alumina (α-Al2O3, 99.8 %)",
         "hexagonal boron nitride (hot-pressed)"
       ],
-      "page": 10
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "Own acquisition software (real-time acquisition from the three spectrometers, calibration on the fly) and an own Bayesian MCMC model in PyMC3 (NUTS sampler, HITRAN/HAPI absorption); neither is released.",
-      "page": 4
+      "page": null
     },
     "V02": {
       "value": "qualitative",
       "note": "The device itself controls nothing: the sample cools freely; the laboratory reference (HAIRL) heated at 0.4 K/s and stabilised 15 min.",
-      "page": 11
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -74,7 +74,7 @@
     "V05": {
       "value": "qualitative discussion of sources",
       "note": "Calibration residuals per spectrometer and the field-calibration correction (11 % to 0.4 %) are given; the Bayesian model yields posterior densities, but no emissivity uncertainty is stated.",
-      "page": 4
+      "page": null
     },
     "V06": {
       "stated": "no",
@@ -91,12 +91,12 @@
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "no",
       "note": "Second-degree polynomial per wavelength over blackbody-furnace temperatures 500–1500 °C, plus a daily field correction with a Thorlabs SLS203L lamp; the blackbody is called calibrated without traceability or emissivity.",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "alumina or other ceramic",
       "compared_against": "another instrument",
-      "page": 10
+      "page": null
     },
     "V09": {
       "value": "not mentioned",
@@ -104,30 +104,30 @@
     },
     "V10": {
       "value": "air",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": 12,
       "shape": "not stated",
-      "page": 15
+      "page": null
     },
     "V12": {
       "value": "mixed",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "bilateral",
       "note": "A two-instrument comparison on two samples (the device against the UPV/EHU HAIRL emissometer), not a formal intercomparison.",
-      "page": 10
+      "page": null
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 11
+      "page": null
     }
   },
   "coding": {

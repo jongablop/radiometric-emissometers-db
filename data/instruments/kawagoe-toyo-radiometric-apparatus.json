@@ -29,11 +29,11 @@
         "InGaAs",
         "PbS"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -43,13 +43,13 @@
       "value": [
         "cold rolled steel sheet"
       ],
-      "page": 3
+      "page": null
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -88,7 +88,7 @@
       "value": "one blackbody",
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "yes",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -97,21 +97,21 @@
     },
     "V09": {
       "value": "blacksur or enclosure approximation",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 1
+      "page": null
     },
     "V11": {
       "largest_mm": 88,
       "spot_mm": 5,
       "shape": "disc",
-      "page": 3
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -119,11 +119,11 @@
     },
     "V14": {
       "value": "monochromatic",
-      "page": 3
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

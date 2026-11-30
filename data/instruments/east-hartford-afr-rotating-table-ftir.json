@@ -32,11 +32,11 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 1
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -50,14 +50,14 @@
         "silicon carbide",
         "coal ash and slag deposits"
       ],
-      "page": 8
+      "page": null
     },
     "domain": {
       "value": [
         "energy",
         "materials processing"
       ],
-      "page": 8
+      "page": null
     }
   },
   "layers": {
@@ -81,7 +81,7 @@
     "V05": {
       "value": "a single number",
       "note": "The only quantified figure is for the temperature (±10 K), not for the emittance; no emittance uncertainty is given.",
-      "page": 5
+      "page": null
     },
     "V06": {
       "stated": "no",
@@ -96,30 +96,30 @@
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 1
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": 38.1,
       "spot_mm": 4.0,
       "shape": "disc",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "industry",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -127,11 +127,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "combustion or torch",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

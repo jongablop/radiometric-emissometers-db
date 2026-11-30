@@ -30,22 +30,22 @@
       "value": [
         "DTGS"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 1
+      "page": null
     },
     "materials_measured": {
       "value": [
         "alumina (99.5 wt%, Huachuang Fine Ceramic)",
         "aluminium (99.6 wt%, polished)"
       ],
-      "page": 5
+      "page": null
     },
     "domain": {
       "value": [
@@ -53,18 +53,18 @@
         "fundamental",
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "OPUS (Bruker) for the spectrometer; SHIMADEN SR23 PID and PAC01A regulator for the heater; no own code.",
-      "page": 3
+      "page": null
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -73,12 +73,12 @@
     "V04": {
       "value": "tables in the paper",
       "note": "Only the aluminium values at the four temperatures (Table 5); the spectra are figures.",
-      "page": 7
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Table 6 is the budget; the standard uncertainty of the sample surface temperature feeding it was computed by the Monte Carlo method (Table 3).",
-      "page": 7
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -87,36 +87,36 @@
       "relative": true,
       "wavelength_um": "5 to 20 (2.28 % at 5, 1.53 % at 12, 1.06 % at 17)",
       "temperature_K": 373,
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "regression over several temperatures",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 5
+      "page": null
     },
     "V08": {
       "value": "alumina or other ceramic",
       "compared_against": "literature",
-      "page": 6
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "inert gas",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": 40.0,
       "spot_mm": 5.0,
       "shape": "square",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -124,11 +124,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

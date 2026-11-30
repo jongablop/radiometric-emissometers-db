@@ -33,27 +33,27 @@
         "InSb",
         "MCT"
       ],
-      "page": 7
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 6
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 10
+      "page": null
     },
     "materials_measured": {
       "value": [
         "Fecralloy steel (medium-ground)"
       ],
-      "page": 10
+      "page": null
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": 15
+      "page": null
     }
   },
   "layers": {
@@ -78,7 +78,7 @@
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": 2
+      "page": null
     },
     "V06": {
       "stated": "no",
@@ -87,37 +87,37 @@
       "relative": null,
       "wavelength_um": null,
       "temperature_K": null,
-      "page": 12
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 10
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "unclear",
       "note": "The validation material is the Fecralloy sample itself; the comparison is between two methods on the same apparatus (transient hemispherical total against integrated normal spectral), not against another instrument or the literature.",
-      "page": 12
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": 10,
       "spot_mm": null,
       "shape": "disc",
-      "page": 10
+      "page": null
     },
     "V12": {
       "value": "national metrology institute",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -125,11 +125,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 10
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 6
+      "page": null
     }
   },
   "coding": {

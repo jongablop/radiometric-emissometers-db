@@ -60,15 +60,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
+        "change": "spectral_range_um corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -119,7 +119,7 @@
         "Si",
         "other"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "not stated",
@@ -135,14 +135,14 @@
         "Rolls-Royce high-emissivity paint HE23",
         "on grit-blasted Nimonic 75 substrates"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "metrology"
       ],
-      "page": 4
+      "page": null
     }
   },
   "coding": {
@@ -157,7 +157,7 @@
   "evidence": {
     "instrument.spectral_range_um": {
       "verdict": "corrected",
-      "page": 3,
+      "page": null,
       "v1": [
         0.5,
         8.3
@@ -168,7 +168,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 2,
+      "page": null,
       "v1": [
         "pyrometer"
       ],
@@ -178,7 +178,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": 1,
+      "page": null,
       "v1": [
         1000.0,
         3000.0

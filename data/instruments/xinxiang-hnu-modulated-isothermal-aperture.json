@@ -28,28 +28,28 @@
       "value": [
         "DTGS"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
         "silicon carbide (6H-SiC)",
         "Armco iron"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -61,7 +61,7 @@
     "V02": {
       "value": "qualitative",
       "note": "The aperture control (water circulation, Pt100, setpoints 300 and 360 K) is described; the sample heater control is not detailed beyond electric heating with a stability of 0.5 K in the budget.",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -74,7 +74,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 7
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -84,39 +84,39 @@
       "wavelength_um": "4 (2.37 %), 14 (1.38 %), 20 (2.27 %)",
       "temperature_K": 1073,
       "note": "Combined uncertainty with Type A and B components; no coverage factor is written.",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "Blackbody and sample are each measured with the isothermal aperture at two temperatures (300 and 360 K); the ratio of the two blackbody-minus-sample differences removes the response function and the surrounding radiation (Eq. 7).",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "silicon carbide",
       "compared_against": "literature",
       "note": "Armco iron is the second reference material, compared through its Hagen-Rubens resistivity with Campo et al.",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
       "note": "Argon flush for Armco iron; the water-vapour and CO2 features in the SiC spectra show measurements through air.",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": 30,
       "spot_mm": null,
       "shape": "disc",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -124,11 +124,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

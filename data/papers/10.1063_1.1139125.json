@@ -101,27 +101,27 @@
       "value": [
         "pyroelectric"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
         "alumina (Coors AD 995, 99.5 % pure)"
       ],
-      "page": 5
+      "page": null
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {

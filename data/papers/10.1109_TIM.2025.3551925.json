@@ -62,11 +62,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "temperature_range_K completed from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -132,7 +132,7 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -142,14 +142,14 @@
       "value": [
         "oxidized Inconel 600 alloy"
       ],
-      "page": 4
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing",
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -164,7 +164,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 3,
+      "page": null,
       "v1": [
         "calculated"
       ],
@@ -174,7 +174,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "incomplete",
-      "page": 2,
+      "page": null,
       "v1": [
         893.0,
         1093.0

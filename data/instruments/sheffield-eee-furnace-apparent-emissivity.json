@@ -29,11 +29,11 @@
         "Si",
         "photodiode"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -43,14 +43,14 @@
       "value": [
         "type 304 stainless steel (SS304), polished and oxidized"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "metrology",
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -61,7 +61,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 5
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -69,12 +69,12 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 9
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Twelve components in emissivity units (Table IV), combined in quadrature per equation (11); the paper calls the k = 2 result a combined standard uncertainty.",
-      "page": 5
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -83,36 +83,36 @@
       "relative": false,
       "wavelength_um": "0.85 to 1.1 (band)",
       "temperature_K": "973 to 1423",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "yes",
-      "page": 5
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "blacksur or enclosure approximation",
-      "page": 3
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 4
+      "page": null
     },
     "V11": {
       "largest_mm": 25,
       "spot_mm": 14,
       "shape": "disc",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -120,11 +120,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

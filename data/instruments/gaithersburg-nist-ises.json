@@ -50,28 +50,28 @@
         "Si",
         "InGaAs"
       ],
-      "page": 6
+      "page": null
     },
     "reference_type": {
       "value": "heat-pipe blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 6
+      "page": null
     },
     "materials_measured": {
       "value": [
         "beta-SiC (pressureless sintered silicon carbide)",
         "Pt-10Rh (zirconia-grain-stabilised)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -82,7 +82,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 5
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -91,11 +91,11 @@
     "V04": {
       "value": "tables in the paper",
       "note": "Table I holds the sphere-reflectometer emittances at 905 and 1550 nm; the FTIR spectral emittances are only plotted (Figs 2–5), with a few values quoted in the text (Pt-10Rh at 4 µm: 0.089, 0.100, 0.109).",
-      "page": 9
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 15
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -104,18 +104,18 @@
       "relative": true,
       "wavelength_um": "2 to 20 (sample temperature at 905 nm)",
       "temperature_K": 873,
-      "page": 15
+      "page": null
     },
     "V07": {
       "value": "modified two-temperature (one room-temperature reference)",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
-      "page": 6
+      "page": null
     },
     "V08": {
       "value": "platinum or Pt-10Rh",
       "compared_against": "literature",
-      "page": 13
+      "page": null
     },
     "V09": {
       "value": "not mentioned",
@@ -123,17 +123,17 @@
     },
     "V10": {
       "value": "air",
-      "page": 7
+      "page": null
     },
     "V11": {
       "largest_mm": 19,
       "spot_mm": null,
       "shape": "disc",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "national metrology institute",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -141,11 +141,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "other or several",
-      "page": 5
+      "page": null
     }
   },
   "coding": {

@@ -43,11 +43,11 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 5
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 6
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -55,7 +55,7 @@
         "polished copper",
         "tungsten"
       ],
-      "page": 10
+      "page": null
     },
     "domain": {
       "value": [
@@ -63,7 +63,7 @@
         "aerospace",
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -74,7 +74,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 7
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -83,7 +83,7 @@
     "V04": {
       "value": "on request",
       "note": "Recoded 29 Nov 2026 when «on request» entered the list (first pass had «none»).",
-      "page": 16
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
@@ -96,7 +96,7 @@
       "relative": true,
       "wavelength_um": "1 to 20",
       "temperature_K": "1200 and 2400",
-      "page": 9
+      "page": null
     },
     "V07": {
       "value": "regression over several temperatures",
@@ -107,25 +107,25 @@
     "V08": {
       "value": "NEXTEL or another black coating",
       "compared_against": "literature",
-      "page": 10
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 13
+      "page": null
     },
     "V11": {
       "largest_mm": 20,
       "spot_mm": null,
       "shape": "disc",
-      "page": 10
+      "page": null
     },
     "V12": {
       "value": "research centre or agency",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -133,11 +133,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "induction",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

@@ -68,15 +68,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+        "change": "spectral_range_um completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -146,28 +146,28 @@
       "value": [
         "MCT"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": 1
+      "page": null
     },
     "materials_measured": {
       "value": [
         "quartz",
         "stainless steel"
       ],
-      "page": 9
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -182,7 +182,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": 5,
+      "page": null,
       "v1": [
         "FTIR",
         "Bruker Vertex 70v"
@@ -193,7 +193,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "incomplete",
-      "page": 3,
+      "page": null,
       "v1": [
         8.0,
         14.0
@@ -204,7 +204,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "corrected",
-      "page": 4,
+      "page": null,
       "v1": [],
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

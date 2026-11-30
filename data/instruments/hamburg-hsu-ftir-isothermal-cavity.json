@@ -32,23 +32,23 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 1
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 7
+      "page": null
     },
     "materials_measured": {
       "value": [
         "glass-coated amorphous silicon solar cell (glass protective layer)"
       ],
-      "page": 14
+      "page": null
     },
     "domain": {
       "value": [
         "solar"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -59,7 +59,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 7
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -71,7 +71,7 @@
     },
     "V05": {
       "value": "a single number",
-      "page": 7
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -81,13 +81,13 @@
       "wavelength_um": "4.0 to 20.0",
       "temperature_K": "373.15 to 473.15",
       "note": "A «smaller than» bound, so U is left null per the guide; the degree-of-polarization measurements carry up to 15 %.",
-      "page": 7
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 7
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -96,7 +96,7 @@
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 7
+      "page": null
     },
     "V10": {
       "value": "not stated",
@@ -106,11 +106,11 @@
       "largest_mm": 150,
       "spot_mm": 20,
       "shape": "disc",
-      "page": 7
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -118,7 +118,7 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 7
+      "page": null
     },
     "V15": {
       "value": "not stated",

@@ -28,15 +28,15 @@
       "value": [
         "DTGS"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -44,13 +44,13 @@
         "Si3N4 particles (3, 4 and 5 mm)",
         "sheet SiC (98.5 %)"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
         "solar"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -60,7 +60,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 3
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -72,7 +72,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 8
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -81,36 +81,36 @@
       "relative": null,
       "wavelength_um": "2.5 to 25",
       "temperature_K": 1073,
-      "page": 8
+      "page": null
     },
     "V07": {
       "value": "two blackbodies (two-temperature method)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "silicon carbide",
       "compared_against": "literature",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "inert gas",
-      "page": 4
+      "page": null
     },
     "V11": {
       "largest_mm": 5,
       "spot_mm": 4,
       "shape": "other",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -118,11 +118,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

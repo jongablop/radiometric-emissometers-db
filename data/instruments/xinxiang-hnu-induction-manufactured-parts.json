@@ -28,15 +28,15 @@
       "value": [
         "InGaAs"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -44,14 +44,14 @@
         "SS304 tubes (S5-S8)",
         "Inconel 718 3D-printed rocket nozzles (S9-S12)"
       ],
-      "page": 6
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing",
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -62,7 +62,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 6
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -71,12 +71,12 @@
     "V04": {
       "value": "on request",
       "note": "Recoded 29 Nov 2026 when «on request» entered the list (first pass had «none»).",
-      "page": 12
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Five components (two signals, response function, two temperatures) with partial derivatives, contributions tabulated at two temperatures and three wavelengths, combined in quadrature.",
-      "page": 9
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -86,40 +86,40 @@
       "wavelength_um": "1.4 to 2.5",
       "temperature_K": "973 to 1273",
       "note": "Given in percent without saying whether relative to the emissivity or in emissivity units; combined (standard), no coverage factor.",
-      "page": 11
+      "page": null
     },
     "V07": {
       "value": "two blackbodies (two-temperature method)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "One ISOTECH R970 blackbody read at two temperatures (T_bb1, T_bb2) gives the response function; the two-temperature method with a single source.",
-      "page": 5
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
       "note": "Oxidized SS304 rectangles at 1.5 µm against Shi, Zhu, Zhang, Cao and others; repeatability from three identical samples at 973 K (standard deviation to mean up to 4.2 %).",
-      "page": 6
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
       "note": "The reflected term is written in the signal equation and then argued negligible, not measured.",
-      "page": 6
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 6
+      "page": null
     },
     "V11": {
       "largest_mm": 40,
       "spot_mm": 1.5,
       "shape": "other",
-      "page": 6
+      "page": null
     },
     "V12": {
       "value": "university",
       "note": "One author also at the Institute of Physics, Henan Academy of Sciences; the device sits in the university's key laboratory.",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -127,11 +127,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "induction",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

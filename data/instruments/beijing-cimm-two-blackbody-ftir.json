@@ -29,40 +29,40 @@
         "MCT",
         "DTGS"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "heat-pipe blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 1
+      "page": null
     },
     "materials_measured": {
       "value": [
         "conductive silica film",
         "SiC"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, open",
       "note": "Only the RS232 interface between the temperature controller and the computer is named; no software or programming environment.",
-      "page": 5
+      "page": null
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 5
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -74,7 +74,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 7
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -83,22 +83,22 @@
       "relative": true,
       "wavelength_um": "8 to 14",
       "temperature_K": "361 to 444 (88 to 171.1 °C)",
-      "page": 8
+      "page": null
     },
     "V07": {
       "value": "two blackbodies (two-temperature method)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "unclear",
-      "page": 7
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "not stated",
@@ -108,11 +108,11 @@
       "largest_mm": null,
       "spot_mm": null,
       "shape": "not stated",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "industry",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -120,11 +120,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 4
+      "page": null
     }
   },
   "coding": {

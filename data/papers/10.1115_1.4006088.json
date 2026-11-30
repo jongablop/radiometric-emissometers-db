@@ -60,7 +60,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "temperature_range_K completed from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -113,28 +113,28 @@
         "DTGS",
         "InSb"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
         "6H-SiC wafer (doped, reference)",
         "asymmetric Fabry-Perot cavity resonator (SiO2 cavity between Au films on Si, SiO2 protection layer)"
       ],
-      "page": 3
+      "page": null
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": 8
+      "page": null
     }
   },
   "coding": {
@@ -149,7 +149,7 @@
   "evidence": {
     "instrument.temperature_range_K": {
       "verdict": "incomplete",
-      "page": 2,
+      "page": null,
       "v1": [
         null,
         800.0

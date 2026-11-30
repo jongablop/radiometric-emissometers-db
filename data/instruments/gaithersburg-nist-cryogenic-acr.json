@@ -28,41 +28,41 @@
       "value": [
         "other"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "none",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
         "polished 304L stainless steel thermal-shield plates",
         "silver-coated stainless steel plate assembly with cavity and insulating spacer"
       ],
-      "page": 4
+      "page": null
     },
     "domain": {
       "value": [
         "nuclear",
         "aerospace"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "Own diffraction code (Kirchhoff theory for cylindrically symmetric systems, refs 11-12), described by its method only; acquisition and control software not named.",
-      "page": 6
+      "page": null
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "Two independently controlled zones (two heaters and a silicon diode each), drift and stabilization time given; the controller type is not named.",
-      "page": 5
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -75,7 +75,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 7
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -85,38 +85,38 @@
       "wavelength_um": "broadband (total)",
       "temperature_K": "80 to 300",
       "note": "U records the upper bound of the stated range, absolute emissivity units.",
-      "page": 2
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "no",
       "note": "No blackbody: the absolute power from the ACR, a computed configuration factor and diffraction factor, and the contact temperature give the emissivity through the Stefan–Boltzmann law.",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
       "note": "The polished stainless steel sample is set against Roger et al. 1979 (hemispherical, 340-1100 K); slope agreement only.",
-      "page": 7
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 6
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": 400,
       "spot_mm": 100,
       "shape": "plate",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "mixed",
-      "page": 2
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -124,11 +124,11 @@
     },
     "V14": {
       "value": "total",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "other or several",
-      "page": 4
+      "page": null
     }
   },
   "coding": {

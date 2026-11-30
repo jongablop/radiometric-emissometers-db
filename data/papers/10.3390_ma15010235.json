@@ -71,11 +71,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -180,28 +180,28 @@
       "value": [
         "DTGS"
       ],
-      "page": 5
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 5
+      "page": null
     },
     "materials_measured": {
       "value": [
         "ZrO2 (CeO2-doped) thermal barrier coating artefacts, about 60 µm, on Ni-based superalloy"
       ],
-      "page": 3
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "metrology"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -216,7 +216,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": 5,
+      "page": null,
       "v1": [
         "FTIR",
         "Bruker Vertex 70"
@@ -227,7 +227,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 4,
+      "page": null,
       "v1": [
         "thermocouple",
         "calculated"

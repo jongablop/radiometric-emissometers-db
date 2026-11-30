@@ -32,7 +32,7 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -42,26 +42,26 @@
       "value": [
         "oxidized Inconel 600 alloy"
       ],
-      "page": 4
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing",
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "The authors' own Windows Forms application in C# (a proprietary Microsoft environment) reads the pyrometer over RS485; the stepping motor's control is not named.",
-      "page": 4
+      "page": null
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "The sequencing is parameterised (tube parked 300 mm above the furnace, descent 0.848 s, dwell 0.208 s, ascent 0.864 s, Table II; furnace stability ±0.1 °C), but the furnace's controller type is not given.",
-      "page": 3
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -69,7 +69,7 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 5
+      "page": null
     },
     "V05": {
       "value": "none",
@@ -83,22 +83,22 @@
       "relative": null,
       "wavelength_um": 1.55,
       "temperature_K": "893 and 1093",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 1
+      "page": null
     },
     "V08": {
       "value": "oxidised Inconel",
       "compared_against": "literature",
-      "page": 1
+      "page": null
     },
     "V09": {
       "value": "blacksur or enclosure approximation",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "not stated",
@@ -108,11 +108,11 @@
       "largest_mm": 8,
       "spot_mm": 1.5,
       "shape": "disc",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -120,11 +120,11 @@
     },
     "V14": {
       "value": "monochromatic",
-      "page": 4
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

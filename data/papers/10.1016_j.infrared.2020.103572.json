@@ -63,7 +63,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -129,15 +129,15 @@
       "value": [
         "InGaAs"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -145,13 +145,13 @@
         "pure iron, polished, unoxidized and oxidized",
         "standard silicon carbide, single-side polished"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -166,7 +166,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 2,
+      "page": null,
       "v1": [
         "thermocouple"
       ],

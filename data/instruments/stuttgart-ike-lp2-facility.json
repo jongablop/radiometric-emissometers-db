@@ -33,7 +33,7 @@
         "Si",
         "other"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "not stated",
@@ -49,14 +49,14 @@
         "Rolls-Royce high-emissivity paint HE23",
         "on grit-blasted Nimonic 75 substrates"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "metrology"
       ],
-      "page": 4
+      "page": null
     }
   },
   "layers": {
@@ -67,7 +67,7 @@
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "Heating regime with times and overshoot given; the controller type is not named.",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -80,7 +80,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 4
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -90,14 +90,14 @@
       "wavelength_um": 0.9,
       "temperature_K": 1000,
       "note": "Table 1, Uncertainty budget of the emissivity measurements; dominated by temperature and surface-temperature inhomogeneity.",
-      "page": 3
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "no",
       "note": "The black body used for calibration and its emissivity are not described; traceability (PTB, via a tungsten ribbon lamp) is stated for the temperature measurement.",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -107,21 +107,21 @@
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 1
+      "page": null
     },
     "V11": {
       "largest_mm": 15,
       "spot_mm": 5,
       "shape": "disc",
-      "page": 3
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -129,11 +129,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 3
+      "page": null
     },
     "V15": {
       "value": "induction",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

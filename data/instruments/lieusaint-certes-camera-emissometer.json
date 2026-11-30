@@ -28,11 +28,11 @@
       "value": [
         "bolometer"
       ],
-      "page": 6
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 6
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -44,13 +44,13 @@
         "soda-lime glass (2, 4 and 6 mm)",
         "stainless steel (2 mm)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -61,7 +61,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -69,11 +69,11 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 11
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 8
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -83,37 +83,37 @@
       "wavelength_um": "7.9 to 12.7 (camera band)",
       "temperature_K": 313,
       "note": "Combined standard uncertainty (law of propagation, so k = 1 by construction); the representative value is soda-lime glass 4 mm at 40 °C.",
-      "page": 11
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "yes",
       "note": "No blackbody in the emissivity measurement itself: the reference is the camera's calibration curve, fitted against the cone blackbody at ten setpoints; thermocouples calibrated against Pt100 class B/10 with ITS-90 conversions, no traceability chain stated.",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "another instrument",
-      "page": 11
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 11
+      "page": null
     },
     "V11": {
       "largest_mm": 50,
       "spot_mm": 8,
       "shape": "square",
-      "page": 10
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -121,7 +121,7 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 3
+      "page": null
     },
     "V15": {
       "value": "not stated",

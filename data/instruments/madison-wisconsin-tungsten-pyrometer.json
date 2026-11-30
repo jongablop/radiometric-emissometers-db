@@ -28,27 +28,27 @@
       "value": [
         "other"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
         "outgassed tungsten"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
         "fundamental"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -88,12 +88,12 @@
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "platinum or Pt-10Rh",
       "compared_against": "literature",
-      "page": 2
+      "page": null
     },
     "V09": {
       "value": "not mentioned",
@@ -101,17 +101,17 @@
     },
     "V10": {
       "value": "vacuum",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": 75,
       "spot_mm": null,
       "shape": "other",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -119,7 +119,7 @@
     },
     "V14": {
       "value": "monochromatic",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "not stated",

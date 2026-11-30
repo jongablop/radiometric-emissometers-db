@@ -119,11 +119,11 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 6
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 6
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -131,14 +131,14 @@
         "copper",
         "stainless steel (V2A, 18 % Cr, 10 % Ni)"
       ],
-      "page": 7
+      "page": null
     },
     "domain": {
       "value": [
         "energy",
         "metrology"
       ],
-      "page": 3
+      "page": null
     }
   },
   "coding": {

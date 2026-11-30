@@ -58,19 +58,19 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "direction completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+        "change": "direction completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -111,29 +111,29 @@
         "InSb",
         "MCT"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
         "nickel polycrystalline plate (99.99 %, oxidising in air at 1100 K)",
         "thymol-blue solution (transmittance demonstration)"
       ],
-      "page": 5
+      "page": null
     },
     "domain": {
       "value": [
         "fundamental",
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -148,7 +148,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": 2,
+      "page": null,
       "v1": [
         "spectrophotometer grating-dispersion-type"
       ],
@@ -158,7 +158,7 @@
     },
     "instrument.direction": {
       "verdict": "incomplete",
-      "page": 4,
+      "page": null,
       "v1": "normal",
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
@@ -166,7 +166,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 5,
+      "page": null,
       "v1": [
         "thermocouple"
       ],
@@ -176,7 +176,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": 5,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

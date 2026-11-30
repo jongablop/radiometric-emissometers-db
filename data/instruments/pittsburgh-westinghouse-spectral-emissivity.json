@@ -29,28 +29,28 @@
         "photomultiplier",
         "thermopile"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
         "tungsten single crystal",
         "polycrystalline tungsten (smooth and sandblasted, r.m.s. roughness 0.38-1.14 µm)"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
@@ -61,7 +61,7 @@
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "The controller type (anode current feedback on a regulated HV supply) and the supply ratings are given; no setpoints or periods. The two cathode currents are set independently to correct gradients.",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -74,7 +74,7 @@
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "A 1968 error analysis, not a GUM budget by name: systematic effects corrected by computed or measured factors (fBB, fRS, fWT, fR combined into fT), random sources quantified (1 %, 2 %, 1 %) and combined into a total; no sensitivity coefficients.",
-      "page": 5
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -84,36 +84,36 @@
       "wavelength_um": "0.35 to 6",
       "temperature_K": "2000 to 3000",
       "note": "U records the upper end of the stated 3-4 % total error; no coverage factor.",
-      "page": 5
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 6
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": 25.4,
       "spot_mm": null,
       "shape": "other",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "industry",
-      "page": 2
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -121,11 +121,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electron beam",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

@@ -108,15 +108,15 @@
       "value": [
         "DTGS"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -124,13 +124,13 @@
         "Si3N4 particles (3, 4 and 5 mm)",
         "sheet SiC (98.5 %)"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
         "solar"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {

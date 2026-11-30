@@ -28,15 +28,15 @@
       "value": [
         "other"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -45,13 +45,13 @@
         "YSZ TBC on Inconel 718 with NiCoCrAlY bond coat",
         "Ni-based superalloy Inconel 718"
       ],
-      "page": 4
+      "page": null
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
@@ -63,7 +63,7 @@
     "V02": {
       "value": "qualitative",
       "note": "Ramp rate and soak time are given; no controller type, setpoint or period.",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -72,7 +72,7 @@
     "V04": {
       "value": "tables in the paper",
       "note": "One table with one wavelength and one temperature; the spectra are curves (figures 8, 9 and 12).",
-      "page": 15
+      "page": null
     },
     "V05": {
       "value": "none",
@@ -92,7 +92,7 @@
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -102,7 +102,7 @@
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "not stated",
@@ -117,7 +117,7 @@
     },
     "V12": {
       "value": "university",
-      "page": 2
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -125,11 +125,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 13
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

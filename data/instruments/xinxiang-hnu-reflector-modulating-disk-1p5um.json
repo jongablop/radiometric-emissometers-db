@@ -44,27 +44,27 @@
       "value": [
         "photodiode"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
         "SUS 201 stainless steel"
       ],
-      "page": 3
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -75,7 +75,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -87,7 +87,7 @@
     },
     "V05": {
       "value": "a single number",
-      "page": 2
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -97,22 +97,22 @@
       "wavelength_um": 1.5,
       "temperature_K": "773 to 1373",
       "note": "A «better than» figure only, so U is left null as the guide asks; the paper says the uncertainty of the apparatus will be analysed in later work.",
-      "page": 2
+      "page": null
     },
     "V07": {
       "value": "two blackbodies (two-temperature method)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "another instrument",
-      "page": 3
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 1
+      "page": null
     },
     "V10": {
       "value": "not stated",
@@ -122,11 +122,11 @@
       "largest_mm": 100,
       "spot_mm": 10,
       "shape": "disc",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -138,7 +138,7 @@
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

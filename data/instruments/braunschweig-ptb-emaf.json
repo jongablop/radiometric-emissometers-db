@@ -53,15 +53,15 @@
         "DTGS",
         "MCT"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -69,14 +69,14 @@
         "coated glass, Saint Gobain EKO (doped tin dioxide, 180 nm)",
         "coated glass, SIV Solarsiv Blue 30/37 (titanium oxynitride, 30 nm)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "energy",
         "solar"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -87,7 +87,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -95,12 +95,12 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 7
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Tabelle 1 (sources of the surface-temperature uncertainty, each with its contribution, quadrature sum) and Tabelle 2 (propagation to the emissivity) form a budget before the GUM by name.",
-      "page": 5
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -109,36 +109,36 @@
       "relative": true,
       "wavelength_um": "2.5 to 45",
       "temperature_K": 400,
-      "page": 5
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "another instrument",
-      "page": 6
+      "page": null
     },
     "V09": {
       "value": "blacksur or enclosure approximation",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 4
+      "page": null
     },
     "V11": {
       "largest_mm": 90,
       "spot_mm": null,
       "shape": "disc",
-      "page": 3
+      "page": null
     },
     "V12": {
       "value": "national metrology institute",
-      "page": 7
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -146,11 +146,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

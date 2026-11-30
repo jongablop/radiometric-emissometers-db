@@ -38,7 +38,7 @@
       "value": [
         "thermopile"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "none",
@@ -52,7 +52,7 @@
       "value": [
         "isostatic-pressed graphite (SGL Carbon R6650)"
       ],
-      "page": 11
+      "page": null
     },
     "domain": {
       "value": [
@@ -60,7 +60,7 @@
         "energy",
         "nuclear"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
@@ -83,7 +83,7 @@
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": 11
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -93,48 +93,48 @@
       "wavelength_um": 1.064,
       "temperature_K": "1000 to 1723",
       "note": "No coverage factor; called preliminary. Heat capacity taken from a literature fit with u(cp) = 2 %.",
-      "page": 11
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "no",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "an NMI",
-      "page": 11
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 10
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 5
+      "page": null
     },
     "V11": {
       "largest_mm": 10.0,
       "spot_mm": 9.2,
       "shape": "disc",
-      "page": 5
+      "page": null
     },
     "V12": {
       "value": "national metrology institute",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "multilateral (CCT or EURAMET)",
-      "page": 11
+      "page": null
     },
     "V14": {
       "value": "monochromatic",
-      "page": 11
+      "page": null
     },
     "V15": {
       "value": "other or several",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

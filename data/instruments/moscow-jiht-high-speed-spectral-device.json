@@ -34,7 +34,7 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -45,13 +45,13 @@
         "silica glass grade KI (anhydrous, electrically fused)",
         "silica glass grade KSG (flame fused, 0.15 % OH)"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -71,11 +71,11 @@
     "V04": {
       "value": "tables in the paper",
       "note": "Table 1 gives the derived absorption coefficient at 22 wavelengths and three temperatures; the emissivity itself is only in Figures 1 and 2.",
-      "page": 4
+      "page": null
     },
     "V05": {
       "value": "a single number",
-      "page": 2
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -85,36 +85,36 @@
       "wavelength_um": "2 to 5",
       "temperature_K": "600 to 1700",
       "note": "A «did not exceed» bound, not a combined uncertainty with a coverage factor; U left null.",
-      "page": 2
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "plate",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "research centre or agency",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -122,11 +122,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "induction",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

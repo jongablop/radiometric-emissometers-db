@@ -116,21 +116,21 @@
       "value": [
         "DTGS"
       ],
-      "page": 8
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 8
+      "page": null
     },
     "materials_measured": {
       "value": [
         "natural PTFE foil (0.5 mm)"
       ],
-      "page": 8
+      "page": null
     },
     "domain": {
       "value": [
@@ -138,7 +138,7 @@
         "materials processing",
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {

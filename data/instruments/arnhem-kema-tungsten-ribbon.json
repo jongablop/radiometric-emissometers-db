@@ -32,27 +32,27 @@
         "PbS",
         "other"
       ],
-      "page": 18
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 11
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": 18
+      "page": null
     },
     "materials_measured": {
       "value": [
         "tungsten ribbon (straight-rolled, 50 µm, Philips)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -63,7 +63,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 15
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -72,12 +72,12 @@
     "V04": {
       "value": "tables in the paper",
       "note": "The full results are a graph (Fig. 6, readable to 0.01 = 5 mm); Table II gives averages at four wavelengths at 2600 K; the comprehensive tables are in the companion paper (Physica 20, 669).",
-      "page": 21
+      "page": null
     },
     "V05": {
       "value": "qualitative discussion of sources",
       "note": "Sources are enumerated and partly quantified (blackbody deviation below 0.003 to 0.005, voltmeter linearity below 0.1 per cent, five causes of spread), the random part is given as a mean square error per wavelength, but nothing is combined.",
-      "page": 20
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -87,36 +87,36 @@
       "wavelength_um": "0.25 to 2.6 (0.5, 0.2, 1.0, 1.1 per cent at 0.25, 0.45, 1.4, 2.6 µm)",
       "temperature_K": 2600,
       "note": "U is the largest of the four tabulated mean square errors (Table II); it is a statistical precision, not an expanded uncertainty.",
-      "page": 21
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
-      "page": 13
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 10
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 13
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 16
+      "page": null
     },
     "V11": {
       "largest_mm": 160,
       "spot_mm": 0.3,
       "shape": "ribbon",
-      "page": 12
+      "page": null
     },
     "V12": {
       "value": "industry",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -124,11 +124,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 3
+      "page": null
     },
     "V15": {
       "value": "Joule (current through the sample)",
-      "page": 11
+      "page": null
     }
   },
   "coding": {

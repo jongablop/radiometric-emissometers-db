@@ -32,7 +32,7 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -42,20 +42,20 @@
       "value": [
         "OFHC copper"
       ],
-      "page": 2
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "Fluent is the simulation code for the cavity and sample temperature field; the pyrometer is «controlled by a remote PC» with unnamed software.",
-      "page": 5
+      "page": null
     },
     "V02": {
       "value": "not described",
@@ -67,7 +67,7 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 5
+      "page": null
     },
     "V05": {
       "value": "none",
@@ -88,7 +88,7 @@
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -101,17 +101,17 @@
     },
     "V10": {
       "value": "air",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "not stated",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "mixed",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -119,11 +119,11 @@
     },
     "V14": {
       "value": "monochromatic",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

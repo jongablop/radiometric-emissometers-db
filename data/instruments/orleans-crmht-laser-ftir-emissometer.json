@@ -31,15 +31,15 @@
         "InSb",
         "Si"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -47,7 +47,7 @@
         "magnesia (MgO) single crystal",
         "alumina (Al2O3) single crystal and ceramic"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
@@ -55,7 +55,7 @@
         "aerospace",
         "fundamental"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -66,7 +66,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": 3
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -79,7 +79,7 @@
     "V05": {
       "value": "qualitative discussion of sources",
       "note": "No uncertainty figure. Error sources (thermal gradients, parasite fluxes, laser scattering) are discussed and designed against; accuracy is checked by comparison with the indirect method and with phase transitions.",
-      "page": 2
+      "page": null
     },
     "V06": {
       "stated": "no",
@@ -94,30 +94,30 @@
       "value": "modified two-temperature (one room-temperature reference)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "another instrument",
-      "page": 5
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": 10,
       "spot_mm": 3,
       "shape": "disc",
-      "page": 3
+      "page": null
     },
     "V12": {
       "value": "research centre or agency",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -125,11 +125,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "laser",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

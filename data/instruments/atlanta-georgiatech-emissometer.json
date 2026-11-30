@@ -31,39 +31,39 @@
         "DTGS",
         "InSb"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
         "6H-SiC wafer (doped, reference)",
         "asymmetric Fabry-Perot cavity resonator (SiO2 cavity between Au films on Si, SiO2 protection layer)"
       ],
-      "page": 3
+      "page": null
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": 8
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "LabVIEW drives the rotary stage; the FTIR acquisition software is not named.",
-      "page": 2
+      "page": null
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -76,7 +76,7 @@
     "V05": {
       "value": "qualitative discussion of sources",
       "note": "The surface-temperature offset is modelled (1D heat balance, ΔT < 1.6 K at 800 K) and its effect quantified (< 1.5 %); the overall 0.03 is stated without a budget or combination.",
-      "page": 3
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -86,18 +86,18 @@
       "wavelength_um": "2.5 to 20",
       "temperature_K": "600 and 800",
       "note": "Absolute, emissivity units; no coverage factor.",
-      "page": 3
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 3
+      "page": null
     },
     "V08": {
       "value": "silicon carbide",
       "compared_against": "literature",
-      "page": 3
+      "page": null
     },
     "V09": {
       "value": "not mentioned",
@@ -105,17 +105,17 @@
     },
     "V10": {
       "value": "air",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": 25.4,
       "spot_mm": null,
       "shape": "square",
-      "page": 3
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -123,11 +123,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

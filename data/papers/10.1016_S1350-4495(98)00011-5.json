@@ -63,15 +63,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+        "change": "spectral_range_um completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -121,15 +121,15 @@
       "value": [
         "MCT"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "other",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -139,14 +139,14 @@
         "yttria",
         "spinel"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "fundamental"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -161,7 +161,7 @@
   "evidence": {
     "instrument.spectral_range_um": {
       "verdict": "incomplete",
-      "page": 4,
+      "page": null,
       "v1": [
         2.0,
         20.0
@@ -172,7 +172,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "corrected",
-      "page": 5,
+      "page": null,
       "v1": [
         "thermocouple",
         "pyrometer",
@@ -184,7 +184,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": 1,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

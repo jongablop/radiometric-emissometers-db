@@ -32,7 +32,7 @@
     },
     "reference_type": {
       "value": "other",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -42,25 +42,25 @@
       "value": [
         "isostatically pressed isotropic polycrystalline graphite (SGL grade R6650P5)"
       ],
-      "page": 3
+      "page": null
     },
     "domain": {
       "value": [
         "nuclear",
         "aerospace"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "The described code is the authors' inverse method (FFT filtering, Levenberg-Marquardt fit of FEA thermograms), which also converts radiance to true temperature with the measured emissivity; the FEA runs in the commercial FlexPDE. No instrument-control software is named; the digitiser is a Nicolet Pro 34.",
-      "page": 3
+      "page": null
     },
     "V02": {
       "value": "qualitative",
-      "page": 3
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -68,12 +68,12 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": 8
+      "page": null
     },
     "V05": {
       "value": "a single number",
       "note": "The emissivity uncertainty is stated (5 %, and an expanded value per measurement in Table 5, k = 2) without a budget; the weighted three-level factorial propagation of Section 4.3 concerns specific heat, thermal conductivity and diffusivity, not the emissivity. Table 2's footnote calls 0.05 a standard uncertainty while Table 5's footnote calls its values expanded (k = 2).",
-      "page": 1
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -82,13 +82,13 @@
       "relative": false,
       "wavelength_um": 0.64,
       "temperature_K": "1709 to 2390",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 7
+      "page": null
     },
     "V08": {
       "value": "none",
@@ -101,17 +101,17 @@
     },
     "V10": {
       "value": "inert gas",
-      "page": 3
+      "page": null
     },
     "V11": {
       "largest_mm": 4.95,
       "spot_mm": 0.4,
       "shape": "disc",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "research centre or agency",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -119,11 +119,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 7
+      "page": null
     },
     "V15": {
       "value": "laser",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

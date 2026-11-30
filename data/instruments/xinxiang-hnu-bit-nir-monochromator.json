@@ -28,15 +28,15 @@
       "value": [
         "InGaAs"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -44,13 +44,13 @@
         "oxidized nickel",
         "304 austenitic stainless steel (oxidized)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
@@ -61,7 +61,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 2
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -69,12 +69,12 @@
     },
     "V04": {
       "value": "supplementary file",
-      "page": 6
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Table 1 lists the input uncertainties (blackbody emissivity, temperatures, stabilities, monochromator, noise) and the combined total; sensitivity coefficients are not shown.",
-      "page": 6
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -83,36 +83,36 @@
       "relative": true,
       "wavelength_um": 0.8,
       "temperature_K": 473,
-      "page": 6
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 4
+      "page": null
     },
     "V09": {
       "value": "blacksur or enclosure approximation",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": 50,
       "spot_mm": null,
       "shape": "disc",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -120,11 +120,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 2
+      "page": null
     }
   },
   "coding": {

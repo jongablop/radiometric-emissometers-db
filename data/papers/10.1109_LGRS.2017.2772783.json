@@ -59,15 +59,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "spectral corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "spectral corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "spectral_range_um corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "location corrected: Boulder (NIST) (v2.0.0)"
+        "change": "location: Boulder (NIST) (v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -109,7 +109,7 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -119,13 +119,13 @@
       "value": [
         "cryogenically compatible epoxy microwave absorber loaded with carbonyl iron powder at 0, 5, 10, 20, 30 and 50 % tap volume"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -140,7 +140,7 @@
   "evidence": {
     "instrument.spectral": {
       "verdict": "corrected",
-      "page": 1,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
@@ -148,7 +148,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "corrected",
-      "page": 1,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
@@ -158,7 +158,7 @@
       "verdict": "corrected",
       "v1": "Gaithersburg",
       "note": "Boulder (NIST)",
-      "source": "lineage review, 30 Nov 2026"
+      "source": "lineage review and coding, 30 Nov 2026"
     }
   }
 }

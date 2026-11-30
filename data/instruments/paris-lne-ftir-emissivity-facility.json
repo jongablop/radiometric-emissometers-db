@@ -34,18 +34,18 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 6
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
         "none reported (validation on tungsten and graphite in progress)",
         "silicon carbide of the blackbody cavity (Fig. 2, measured earlier by LNE)"
       ],
-      "page": 12
+      "page": null
     },
     "domain": {
       "value": [
@@ -53,7 +53,7 @@
         "energy",
         "nuclear"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -77,7 +77,7 @@
     "V05": {
       "value": "a single number",
       "note": "A design target only: the paper says the assessment of the measurement uncertainties is the next step.",
-      "page": 4
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -87,36 +87,36 @@
       "wavelength_um": "0.8 to 10",
       "temperature_K": "above 1073",
       "note": "U is null because the 2 % is a target, not an evaluated uncertainty.",
-      "page": 4
+      "page": null
     },
     "V07": {
       "value": "modified two-temperature (one room-temperature reference)",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "unclear",
-      "page": 12
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "controlled or several",
-      "page": 6
+      "page": null
     },
     "V11": {
       "largest_mm": 25,
       "spot_mm": null,
       "shape": "disc",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "national metrology institute",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -124,11 +124,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 4
+      "page": null
     },
     "V15": {
       "value": "lamps or solar",
-      "page": 6
+      "page": null
     }
   },
   "coding": {

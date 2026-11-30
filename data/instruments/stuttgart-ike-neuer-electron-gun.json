@@ -28,15 +28,15 @@
       "value": [
         "thermopile"
       ],
-      "page": 11
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 14
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
-      "page": 12
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -45,24 +45,24 @@
         "tantalum",
         "tungsten"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "fundamental"
       ],
-      "page": 2
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "MEMI is the institute's own evaluation program (reference [6], «Computer program of the institute for nuclear engineering», 1970): bore temperature to surface temperature and the emittance from the two voltages. Acquisition is digital (analogue-to-digital converter, paper tape); no control software is named.",
-      "page": 9
+      "page": null
     },
     "V02": {
       "value": "qualitative",
-      "page": 11
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -70,12 +70,12 @@
     },
     "V04": {
       "value": "none",
-      "page": 18
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "A 1971 error analysis, not a GUM budget by name: five relative error sources f1–f5 (wall reflection, air absorption, detector zero drift, detector reproducibility and linearity, surface temperature), each quantified as a function of temperature and emittance (Figure 7), combined by worst-case linear addition (Figure 8).",
-      "page": 9
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -84,36 +84,36 @@
       "relative": true,
       "wavelength_um": "total",
       "temperature_K": "1000 to 3000",
-      "page": 1
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 13
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": 19
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 4
+      "page": null
     },
     "V10": {
       "value": "vacuum",
-      "page": 11
+      "page": null
     },
     "V11": {
       "largest_mm": 15,
       "spot_mm": 4.3,
       "shape": "disc",
-      "page": 2
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 20
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -121,11 +121,11 @@
     },
     "V14": {
       "value": "total",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electron beam",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

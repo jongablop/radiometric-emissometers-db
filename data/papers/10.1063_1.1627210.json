@@ -61,11 +61,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "detection_method corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "direction corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
+        "change": "direction corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -105,15 +105,15 @@
       "value": [
         "MCT"
       ],
-      "page": 2
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
@@ -122,13 +122,13 @@
         "glassy carbon",
         "silicon nitride (JFCC Referceram)"
       ],
-      "page": 1
+      "page": null
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -143,7 +143,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "corrected",
-      "page": 2,
+      "page": null,
       "v1": [
         "FTIR",
         "JASCO FTIR 6100"
@@ -154,7 +154,7 @@
     },
     "instrument.direction": {
       "verdict": "corrected",
-      "page": 4,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

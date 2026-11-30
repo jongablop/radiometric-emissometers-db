@@ -65,11 +65,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
@@ -158,22 +158,22 @@
       "value": [
         "DTGS"
       ],
-      "page": 3
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
         "SiC ceramic (smooth, 50 mm diameter, 2 mm)",
         "high-emissivity coating F952 (the shutter)"
       ],
-      "page": 6
+      "page": null
     },
     "domain": {
       "value": [
@@ -181,7 +181,7 @@
         "metrology",
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -196,7 +196,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": 3,
+      "page": null,
       "v1": [
         "FTIR",
         "Bruker Vertex 70v"
@@ -207,7 +207,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 4,
+      "page": null,
       "v1": [
         "thermocouple"
       ],

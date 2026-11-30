@@ -30,40 +30,40 @@
         "InSb",
         "MCT"
       ],
-      "page": 12
+      "page": null
     },
     "reference_type": {
       "value": "none",
-      "page": 8
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 12
+      "page": null
     },
     "materials_measured": {
       "value": [
         "HGH RCN1250N1 standard blackbody at 105 and 325 °C (test target)",
         "steel plate welded on a graphite square, remote target at 500 m, 617 °C"
       ],
-      "page": 13
+      "page": null
     },
     "domain": {
       "value": [
         "aerospace",
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "The own algorithm (LSO with a Cauchy inverse-cumulative mutation, three weighted objective functions) is described with its parameters but not released; the atmospheric transmittance comes from the CART software of the Anhui Institute of Optics and Fine Mechanics (named, not open).",
-      "page": 1
+      "page": null
     },
     "V02": {
       "value": "qualitative",
-      "page": 15
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -71,7 +71,7 @@
     },
     "V04": {
       "value": "on request",
-      "page": 18
+      "page": null
     },
     "V05": {
       "value": "none",
@@ -93,30 +93,30 @@
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
       "note": "Emissivity is the measured radiance over Planck's radiance at the inverted temperature; no reference blackbody enters the measurement and the spectrometer's radiometric calibration is not described.",
-      "page": 8
+      "page": null
     },
     "V08": {
       "value": "other",
       "compared_against": "an NMI",
-      "page": 16
+      "page": null
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": 16
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 16
+      "page": null
     },
     "V11": {
       "largest_mm": 750,
       "spot_mm": null,
       "shape": "square",
-      "page": 15
+      "page": null
     },
     "V12": {
       "value": "research centre or agency",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -124,7 +124,7 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 16
+      "page": null
     },
     "V15": {
       "value": "not stated",

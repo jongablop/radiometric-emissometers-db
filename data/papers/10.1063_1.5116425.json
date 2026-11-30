@@ -62,15 +62,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method corrected from the paper's text, p. 8 (coding pass, v2.0.0)"
+        "change": "detection_method corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um corrected from the paper's text, p. 8 (coding pass, v2.0.0)"
+        "change": "spectral_range_um corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+        "change": "temperature_control_method corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -128,11 +128,11 @@
         "PbS",
         "other"
       ],
-      "page": 8
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 10
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
@@ -142,13 +142,13 @@
       "value": [
         "platinum (99.95 %), polished sample A and as-received sample B"
       ],
-      "page": 14
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
@@ -163,7 +163,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "corrected",
-      "page": 8,
+      "page": null,
       "v1": [
         "spectrometer (NIR",
         "NeoSpectra 1",
@@ -182,7 +182,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "corrected",
-      "page": 8,
+      "page": null,
       "v1": [
         1.3,
         13.0
@@ -193,7 +193,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "corrected",
-      "page": 5,
+      "page": null,
       "v1": [
         "electic heater",
         "lamp inside of ellipsoid mirror"

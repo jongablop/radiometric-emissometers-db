@@ -28,21 +28,21 @@
       "value": [
         "DTGS"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 5
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 4
+      "page": null
     },
     "materials_measured": {
       "value": [
         "6H-SiC wafer (n-type doped)"
       ],
-      "page": 8
+      "page": null
     },
     "domain": {
       "value": [
@@ -50,7 +50,7 @@
         "solar",
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -61,7 +61,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 6
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -73,7 +73,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 9
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -82,36 +82,36 @@
       "relative": true,
       "wavelength_um": "2.5 to 25 (400 to 4000 cm-1)",
       "temperature_K": 800,
-      "page": 9
+      "page": null
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 7
+      "page": null
     },
     "V08": {
       "value": "silicon carbide",
       "compared_against": "literature",
-      "page": 8
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 8
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 9
+      "page": null
     },
     "V11": {
       "largest_mm": 20,
       "spot_mm": null,
       "shape": "square",
-      "page": 8
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -119,11 +119,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 1
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 6
+      "page": null
     }
   },
   "coding": {

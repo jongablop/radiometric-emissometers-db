@@ -31,11 +31,11 @@
       "value": [
         "other"
       ],
-      "page": 4
+      "page": null
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": 4
+      "page": null
     },
     "signal_recovery": {
       "value": "not stated",
@@ -45,13 +45,13 @@
       "value": [
         "biomass (mahogany pellet) volatile combustion flame"
       ],
-      "page": 5
+      "page": null
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -62,7 +62,7 @@
     "V02": {
       "value": "qualitative",
       "note": "The flame is set by fuel feed (200 g/min) and air flows (Table 2); no temperature controller.",
-      "page": 4
+      "page": null
     },
     "V03": {
       "value": "none",
@@ -75,7 +75,7 @@
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": 7
+      "page": null
     },
     "V06": {
       "stated": "no",
@@ -91,12 +91,12 @@
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": 4
+      "page": null
     },
     "V08": {
       "value": "none",
       "compared_against": "another instrument",
-      "page": 11
+      "page": null
     },
     "V09": {
       "value": "not mentioned",
@@ -104,17 +104,17 @@
     },
     "V10": {
       "value": "air",
-      "page": 4
+      "page": null
     },
     "V11": {
       "largest_mm": 100,
       "spot_mm": null,
       "shape": "other",
-      "page": 4
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -122,11 +122,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": 7
+      "page": null
     },
     "V15": {
       "value": "combustion or torch",
-      "page": 1
+      "page": null
     }
   },
   "coding": {

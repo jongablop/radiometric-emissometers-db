@@ -45,14 +45,14 @@
         "blast-furnace slag CMAS (C-, H-, B- and T-CMAS)",
         "Pt-Rh thermocouple bead (benchmark)"
       ],
-      "page": 4
+      "page": null
     },
     "domain": {
       "value": [
         "materials processing",
         "energy"
       ],
-      "page": 1
+      "page": null
     }
   },
   "layers": {
@@ -63,19 +63,19 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": 3
+      "page": null
     },
     "V03": {
       "value": "on request",
-      "page": 10
+      "page": null
     },
     "V04": {
       "value": "supplementary file",
-      "page": 7
+      "page": null
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": 4
+      "page": null
     },
     "V06": {
       "stated": "yes",
@@ -84,36 +84,36 @@
       "relative": true,
       "wavelength_um": "3 to 5",
       "temperature_K": "1073 to 1773 (800 to 1500 °C)",
-      "page": 7
+      "page": null
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": 2
+      "page": null
     },
     "V08": {
       "value": "platinum or Pt-10Rh",
       "compared_against": "literature",
-      "page": 1
+      "page": null
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": 2
+      "page": null
     },
     "V10": {
       "value": "air",
-      "page": 2
+      "page": null
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "other",
-      "page": 3
+      "page": null
     },
     "V12": {
       "value": "university",
-      "page": 1
+      "page": null
     },
     "V13": {
       "value": "none",
@@ -121,11 +121,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": 2
+      "page": null
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": 3
+      "page": null
     }
   },
   "coding": {

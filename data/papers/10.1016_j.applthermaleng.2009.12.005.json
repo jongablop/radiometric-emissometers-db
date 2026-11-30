@@ -62,27 +62,27 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "spectral corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "spectral_range_um corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
+        "change": "temperature_control_method corrected from the paper's text (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -128,28 +128,28 @@
       "value": [
         "MCT"
       ],
-      "page": 1
+      "page": null
     },
     "reference_type": {
       "value": "flat-plate blackbody",
-      "page": 3
+      "page": null
     },
     "signal_recovery": {
       "value": "none",
-      "page": 3
+      "page": null
     },
     "materials_measured": {
       "value": [
         "ventilated brake disc friction surface (during and after braking)",
         "disc covered with a known-emissivity black paint (validation)"
       ],
-      "page": 5
+      "page": null
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": 2
+      "page": null
     }
   },
   "coding": {
@@ -164,7 +164,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": 1,
+      "page": null,
       "v1": [
         "pyrometer two-color"
       ],
@@ -174,7 +174,7 @@
     },
     "instrument.spectral": {
       "verdict": "corrected",
-      "page": 2,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
@@ -182,7 +182,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "corrected",
-      "page": 2,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
@@ -190,7 +190,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": 2,
+      "page": null,
       "v1": [
         "pyrometer"
       ],
@@ -200,7 +200,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "corrected",
-      "page": 5,
+      "page": null,
       "v1": [],
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
@@ -208,7 +208,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": 1,
+      "page": null,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",

@@ -123,28 +123,28 @@
         "MCT",
         "Si"
       ],
-      "page": 1
+      "page": null
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": 2
+      "page": null
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": 2
+      "page": null
     },
     "materials_measured": {
       "value": [
         "black paint surface"
       ],
-      "page": 3
+      "page": null
     },
     "domain": {
       "value": [
         "metrology",
         "other"
       ],
-      "page": 1
+      "page": null
     }
   },
   "coding": {
