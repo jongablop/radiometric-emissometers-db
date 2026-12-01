@@ -16,7 +16,7 @@
   },
   "instrument": {
     "detection_method": [
-      "Multiband radiation thermometer with grating"
+      "multiband radiation thermometer, 112 wavelengths: 64-element silicon/germanium hybrid linear array with a holographic grating (0.5 to 1.6 µm) and 48-element InSb linear array with a LiF prism (1.3 to 5.3 µm)"
     ],
     "spectral": true,
     "spectral_range_um": [
@@ -37,7 +37,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -54,8 +54,13 @@
       {
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
+      },
+      {
+        "date": "2026-11-30",
+        "change": "detection_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "JP",
@@ -97,5 +102,63 @@
     "total_updated": "2026-08-02",
     "cites": [],
     "cited_by": []
+  },
+  "instrument_key": "tsukuba-nrlm-multiband-dc",
+  "scope": {
+    "value": "in scope",
+    "reason": "Describes a new multiband radiometric system for normal spectral emissivity of DC-heated metals with a rear-cavity reference."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "Si",
+        "InSb"
+      ],
+      "page": 5
+    },
+    "reference_type": {
+      "value": "variable-temperature blackbody",
+      "page": 6
+    },
+    "signal_recovery": {
+      "value": "none",
+      "page": 5
+    },
+    "materials_measured": {
+      "value": [
+        "Inconel 625",
+        "Monel",
+        "painted cold-rolled steel (cavity effective emissivity)",
+        "thirty kinds of pure metals and alloys prepared"
+      ],
+      "page": 4
+    },
+    "domain": {
+      "value": [
+        "metrology"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
+  },
+  "evidence": {
+    "instrument.detection_method": {
+      "verdict": "incomplete",
+      "page": 5,
+      "v1": [
+        "Multiband radiation thermometer with grating"
+      ],
+      "coder": "assistant (Claude Fable 5.1), first pass",
+      "date": "2026-11-29",
+      "accepted": "30 Nov 2026, Josu: «I accept the repairs as a block» (E08)"
+    }
   }
 }

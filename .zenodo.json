@@ -26,5 +26,6 @@
     "radiometry",
     "instrumentation",
     "thermal radiation"
-  ]
+  ],
+  "version": "2.0.0"
 }

@@ -34,7 +34,7 @@
   },
   "meta": {
     "created": "2026-08-02",
-    "updated": "2026-08-02",
+    "updated": "2026-11-30",
     "changelog": [
       {
         "date": "2026-08-02",
@@ -52,7 +52,8 @@
         "date": "2026-08-02",
         "change": "re-imported from all-corrected.csv"
       }
-    ]
+    ],
+    "schema_version": "2.0.0"
   },
   "location": {
     "corresponding_country": "DE",
@@ -81,5 +82,47 @@
       "10.1063/5.0073459"
     ],
     "cited_by": []
+  },
+  "instrument_key": "hamburg-hsu-ftir-isothermal-cavity",
+  "scope": {
+    "value": "in scope",
+    "reason": "Introduces an FTIR emissometer comparing sample radiation with an isothermal cavity and reports spectral directional emissivity of PV surfaces."
+  },
+  "instrument_ext": {
+    "detectors": {
+      "value": [
+        "not stated"
+      ],
+      "page": null
+    },
+    "reference_type": {
+      "value": "cavity blackbody",
+      "page": 1
+    },
+    "signal_recovery": {
+      "value": "interferometer modulation",
+      "page": 7
+    },
+    "materials_measured": {
+      "value": [
+        "glass-coated amorphous silicon solar cell (glass protective layer)"
+      ],
+      "page": 14
+    },
+    "domain": {
+      "value": [
+        "solar"
+      ],
+      "page": 1
+    }
+  },
+  "coding": {
+    "coder": "assistant (Claude Fable 5.1), first pass",
+    "date": "2026-11-29",
+    "read_fully": true,
+    "is_new_apparatus": "yes",
+    "role": "first description",
+    "verified_by": null,
+    "state": "first pass"
   }
 }
