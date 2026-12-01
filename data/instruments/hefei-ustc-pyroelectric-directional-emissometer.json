@@ -28,15 +28,15 @@
       "value": [
         "pyroelectric"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": null
+      "page": 1
     },
     "materials_measured": {
       "value": [
@@ -51,14 +51,14 @@
         "SiC",
         "skin (palm)"
       ],
-      "page": null
+      "page": 8
     },
     "domain": {
       "value": [
         "aerospace",
         "solar"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -69,7 +69,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": null
+      "page": 7
     },
     "V03": {
       "value": "none",
@@ -77,12 +77,12 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": null
+      "page": 8
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "A 1994 error analysis, not a GUM budget by name: four relative terms (two signals, blackbody emissivity, temperature difference) quantified and combined in quadrature (Eq. 8) for two cases.",
-      "page": null
+      "page": 10
     },
     "V06": {
       "stated": "yes",
@@ -91,22 +91,22 @@
       "relative": true,
       "wavelength_um": "total",
       "temperature_K": 600,
-      "page": null
+      "page": 10
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": null
+      "page": 2
     },
     "V08": {
       "value": "other",
       "compared_against": "an NMI",
-      "page": null
+      "page": 7
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 6
     },
     "V10": {
       "value": "not stated",
@@ -116,11 +116,11 @@
       "largest_mm": 25,
       "spot_mm": 4,
       "shape": "disc",
-      "page": null
+      "page": 3
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -128,11 +128,11 @@
     },
     "V14": {
       "value": "total",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 3
     }
   },
   "coding": {

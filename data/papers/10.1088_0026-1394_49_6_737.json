@@ -58,11 +58,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "spectral corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "spectral corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um completed from the paper's text (coding pass, v2.0.0)"
+        "change": "spectral_range_um completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -114,29 +114,29 @@
       "value": [
         "other"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "none",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "polished 304L stainless steel thermal-shield plates",
         "silver-coated stainless steel plate assembly with cavity and insulating spacer"
       ],
-      "page": null
+      "page": 4
     },
     "domain": {
       "value": [
         "nuclear",
         "aerospace"
       ],
-      "page": null
+      "page": 2
     }
   },
   "coding": {
@@ -151,7 +151,7 @@
   "evidence": {
     "instrument.spectral": {
       "verdict": "corrected",
-      "page": null,
+      "page": 2,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
@@ -159,7 +159,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 3,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",

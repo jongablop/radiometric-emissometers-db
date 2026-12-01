@@ -64,11 +64,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -151,28 +151,28 @@
         "Si",
         "InGaAs"
       ],
-      "page": null
+      "page": 6
     },
     "reference_type": {
       "value": "heat-pipe blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 6
     },
     "materials_measured": {
       "value": [
         "beta-SiC (pressureless sintered silicon carbide)",
         "Pt-10Rh (zirconia-grain-stabilised)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -187,7 +187,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "corrected",
-      "page": null,
+      "page": 1,
       "v1": [
         "platinum resistance thermometer"
       ],
@@ -197,7 +197,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": null,
+      "page": 4,
       "v1": [
         793.0,
         1943.0

@@ -110,15 +110,15 @@
       "value": [
         "MCT"
       ],
-      "page": null
+      "page": 5
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 5
     },
     "materials_measured": {
       "value": [
@@ -126,13 +126,13 @@
         "electrochemically oxidized aluminium",
         "Inconel 718 thermally oxidized at 1100 K for 20 h"
       ],
-      "page": null
+      "page": 4
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

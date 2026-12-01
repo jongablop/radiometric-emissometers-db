@@ -56,7 +56,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method corrected from the paper's text, p. 6 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
@@ -92,7 +92,7 @@
       "value": [
         "MCT"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "not stated",
@@ -100,7 +100,7 @@
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 1
     },
     "materials_measured": {
       "value": [
@@ -110,14 +110,14 @@
         "aluminum oxynitride (ALON)",
         "fused silica"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "aerospace",
         "fundamental"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -132,7 +132,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "corrected",
-      "page": null,
+      "page": 6,
       "v1": [
         "Thermocouple",
         "calculated"

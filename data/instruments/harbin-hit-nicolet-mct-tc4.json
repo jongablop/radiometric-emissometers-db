@@ -28,15 +28,15 @@
       "value": [
         "MCT"
       ],
-      "page": null
+      "page": 5
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 5
     },
     "materials_measured": {
       "value": [
@@ -44,13 +44,13 @@
         "electrochemically oxidized aluminium",
         "Inconel 718 thermally oxidized at 1100 K for 20 h"
       ],
-      "page": null
+      "page": 4
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -62,7 +62,7 @@
     "V02": {
       "value": "qualitative",
       "note": "Set temperatures 473-973 K in 100 K steps and a 5 min stabilisation (blackbody, and sample heater «set to the same stabilization period») are given; the controller type is not.",
-      "page": null
+      "page": 5
     },
     "V03": {
       "value": "none",
@@ -70,12 +70,12 @@
     },
     "V04": {
       "value": "on request",
-      "page": null
+      "page": 10
     },
     "V05": {
       "value": "a single number",
       "note": "Accuracy is a comparison with the energy method using a welded thermocouple and repeatability is a standard deviation of ten runs; no uncertainty budget.",
-      "page": null
+      "page": 10
     },
     "V06": {
       "stated": "yes",
@@ -85,18 +85,18 @@
       "wavelength_um": "2 to 14",
       "temperature_K": "473 to 973",
       "note": "Only a comparison error and a repeatability are stated, so U is left null.",
-      "page": null
+      "page": 1
     },
     "V07": {
       "value": "regression over several temperatures",
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "no",
-      "page": null
+      "page": 3
     },
     "V08": {
       "value": "none",
       "compared_against": "unclear",
-      "page": null
+      "page": 8
     },
     "V09": {
       "value": "not mentioned",
@@ -110,11 +110,11 @@
       "largest_mm": 30,
       "spot_mm": 15,
       "shape": "disc",
-      "page": null
+      "page": 4
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -122,11 +122,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 5
     }
   },
   "coding": {

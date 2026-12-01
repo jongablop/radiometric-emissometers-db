@@ -65,11 +65,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method corrected from the paper's text, p. 7 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text, p. 15 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -144,11 +144,11 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 5
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 6
     },
     "materials_measured": {
       "value": [
@@ -156,7 +156,7 @@
         "polished copper",
         "tungsten"
       ],
-      "page": null
+      "page": 10
     },
     "domain": {
       "value": [
@@ -164,7 +164,7 @@
         "aerospace",
         "energy"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -179,7 +179,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "corrected",
-      "page": null,
+      "page": 7,
       "v1": [
         "thermocouple",
         "radiation thermometer",
@@ -191,7 +191,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": null,
+      "page": 15,
       "v1": [
         373.0,
         2400.0

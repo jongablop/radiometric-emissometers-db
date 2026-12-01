@@ -90,27 +90,27 @@
       "value": [
         "Golay"
       ],
-      "page": null
+      "page": 2
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 6
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": null
+      "page": 2
     },
     "materials_measured": {
       "value": [
         "clear float glass"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

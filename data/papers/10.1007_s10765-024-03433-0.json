@@ -63,15 +63,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "spectral corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "spectral corrected from the paper's text, p. 8 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "spectral_range_um corrected from the paper's text, p. 8 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_control_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -123,11 +123,11 @@
       "value": [
         "other"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "none",
@@ -138,14 +138,14 @@
         "polished aluminium 1100",
         "NiTi shape-memory alloy Ni42.5Ti49.9Cu7.5Cr0.1 (two rough, one polished)"
       ],
-      "page": null
+      "page": 7
     },
     "domain": {
       "value": [
         "other",
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -160,7 +160,7 @@
   "evidence": {
     "instrument.spectral": {
       "verdict": "corrected",
-      "page": null,
+      "page": 8,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
@@ -168,7 +168,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "corrected",
-      "page": null,
+      "page": 8,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
@@ -176,7 +176,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 5,
       "v1": [
         "electric heater"
       ],

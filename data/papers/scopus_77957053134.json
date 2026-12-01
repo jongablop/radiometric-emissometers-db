@@ -102,28 +102,28 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 9
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 10
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 9
     },
     "materials_measured": {
       "value": [
         "infrared-black reference coating (paint for radiation thermometry up to 800 °C)",
         "gold"
       ],
-      "page": null
+      "page": 11
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": null
+      "page": 2
     }
   },
   "coding": {

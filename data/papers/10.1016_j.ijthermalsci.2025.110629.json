@@ -64,11 +64,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method corrected from the paper's text, p. 6 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -134,28 +134,28 @@
       "value": [
         "InGaAs"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "not stated",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "silicon carbide"
       ],
-      "page": null
+      "page": 2
     },
     "domain": {
       "value": [
         "aerospace",
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -170,7 +170,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 4,
       "v1": [
         "spectrometer",
         "Zolix Omin-3007i"
@@ -181,7 +181,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "corrected",
-      "page": null,
+      "page": 6,
       "v1": [],
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

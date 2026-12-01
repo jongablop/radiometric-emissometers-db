@@ -97,23 +97,23 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 1
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 7
     },
     "materials_measured": {
       "value": [
         "glass-coated amorphous silicon solar cell (glass protective layer)"
       ],
-      "page": null
+      "page": 14
     },
     "domain": {
       "value": [
         "solar"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

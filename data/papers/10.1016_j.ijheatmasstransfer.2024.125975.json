@@ -66,15 +66,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "spectral completed from the paper's text (coding pass, v2.0.0)"
+        "change": "spectral completed from the paper's text, p. 2 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um completed from the paper's text (coding pass, v2.0.0)"
+        "change": "spectral_range_um completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -164,14 +164,14 @@
         "blast-furnace slag CMAS (C-, H-, B- and T-CMAS)",
         "Pt-Rh thermocouple bead (benchmark)"
       ],
-      "page": null
+      "page": 4
     },
     "domain": {
       "value": [
         "materials processing",
         "energy"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -186,7 +186,7 @@
   "evidence": {
     "instrument.spectral": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 2,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
@@ -194,7 +194,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 3,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
@@ -202,7 +202,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 3,
       "v1": [
         "thermocouple",
         "DHTT"

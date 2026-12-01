@@ -57,7 +57,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -114,15 +114,15 @@
         "Si",
         "InSb"
       ],
-      "page": null
+      "page": 5
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 6
     },
     "signal_recovery": {
       "value": "none",
-      "page": null
+      "page": 5
     },
     "materials_measured": {
       "value": [
@@ -131,13 +131,13 @@
         "painted cold-rolled steel (cavity effective emissivity)",
         "thirty kinds of pure metals and alloys prepared"
       ],
-      "page": null
+      "page": 4
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -152,7 +152,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 5,
       "v1": [
         "Multiband radiation thermometer with grating"
       ],

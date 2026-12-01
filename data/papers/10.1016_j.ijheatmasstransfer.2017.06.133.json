@@ -132,28 +132,28 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 2
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 2
     },
     "materials_measured": {
       "value": [
         "high-purity (99 wt%) alumina"
       ],
-      "page": null
+      "page": 5
     },
     "domain": {
       "value": [
         "solar",
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

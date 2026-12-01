@@ -141,11 +141,11 @@
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
@@ -153,14 +153,14 @@
         "polished SiC (reference)",
         "polished Al2O3 (reference)"
       ],
-      "page": null
+      "page": 5
     },
     "domain": {
       "value": [
         "energy",
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

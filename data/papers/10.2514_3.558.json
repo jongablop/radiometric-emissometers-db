@@ -110,11 +110,11 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
@@ -122,13 +122,13 @@
         "Hexoloy ST (TiB2-toughened SiC), as received and oxidized",
         "Coors AD995 alumina (reference check)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

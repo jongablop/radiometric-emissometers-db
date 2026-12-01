@@ -63,19 +63,19 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text, p. 8 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_control_method corrected from the paper's text, p. 3 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -144,7 +144,7 @@
       "value": [
         "thermopile"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "none",
@@ -158,7 +158,7 @@
       "value": [
         "isostatic-pressed graphite (SGL Carbon R6650)"
       ],
-      "page": null
+      "page": 11
     },
     "domain": {
       "value": [
@@ -166,7 +166,7 @@
         "energy",
         "nuclear"
       ],
-      "page": null
+      "page": 2
     }
   },
   "coding": {
@@ -181,7 +181,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 8,
       "v1": [
         "radiation thermometer LP5"
       ],
@@ -191,7 +191,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 1,
       "v1": [
         "calculated"
       ],
@@ -201,7 +201,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "corrected",
-      "page": null,
+      "page": 3,
       "v1": [
         "induction heating"
       ],
@@ -211,7 +211,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": null,
+      "page": 1,
       "v1": [
         null,
         1000.0

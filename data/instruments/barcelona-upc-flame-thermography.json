@@ -28,11 +28,11 @@
       "value": [
         "other"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "flat-plate blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "not stated",
@@ -43,19 +43,19 @@
         "gasoline pool-fire flames",
         "diesel oil pool-fire flames"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
-      "page": null
+      "page": 7
     },
     "V02": {
       "value": "not described",
@@ -73,7 +73,7 @@
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": null
+      "page": 3
     },
     "V06": {
       "stated": "yes",
@@ -83,38 +83,38 @@
       "wavelength_um": "7.5-13",
       "temperature_K": null,
       "note": "Not a measurement uncertainty: the spread of the result over the range of an assumed parameter. The camera's accuracy (±2 % of range) is a temperature figure.",
-      "page": null
+      "page": 9
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "No calibration source: the camera's factory calibration gives temperatures; a plate of emissivity 0.95 behind the flame gives the transmissivity, and εf follows from Eq. (8) with an assumed εt = 0.85.",
-      "page": null
+      "page": 5
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": null
+      "page": 12
     },
     "V09": {
       "value": "mentioned, not quantified",
       "note": "Flame reflection is assumed zero; the ambient term Ta appears in the Stefan-Boltzmann balances but is not discussed as reflected radiation.",
-      "page": null
+      "page": 2
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 3
     },
     "V11": {
       "largest_mm": 500,
       "spot_mm": null,
       "shape": "other",
-      "page": null
+      "page": 6
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -126,7 +126,7 @@
     },
     "V15": {
       "value": "combustion or torch",
-      "page": null
+      "page": 1
     }
   },
   "coding": {

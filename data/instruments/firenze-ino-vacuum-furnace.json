@@ -40,25 +40,25 @@
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
         "hafnium carbide (HfC, dense)",
         "tantalum diboride (TaB2, 70 %, 80 % and 90 % density)"
       ],
-      "page": null
+      "page": 3
     },
     "domain": {
       "value": [
         "solar",
         "energy"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -68,7 +68,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": null
+      "page": 2
     },
     "V03": {
       "value": "none",
@@ -82,7 +82,7 @@
     "V05": {
       "value": "a single number",
       "note": "One dominant source named (the sample temperature, 50 K) and the resulting figure; no budget.",
-      "page": null
+      "page": 4
     },
     "V06": {
       "stated": "yes",
@@ -92,50 +92,50 @@
       "wavelength_um": "4 to 20",
       "temperature_K": 1080,
       "note": "No coverage factor; U recorded for the longer wavelengths, 20 % below 4 µm.",
-      "page": null
+      "page": 5
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "no",
       "note": "The blackbody (C.I. Systems SR-2) is set to the sample's temperature and viewed along an identical optical path, so no transfer function is needed; «calibrated» without saying against what.",
-      "page": null
+      "page": 2
     },
     "V08": {
       "value": "alumina or other ceramic",
       "compared_against": "another instrument",
       "note": "The ceramics are ultra-high-temperature ceramics (HfC, TaB2) measured before on MEDIASE (PROMES-CNRS solar furnace) at 2.7, 5, 5.5 and 8-14 µm; temperature ranges do not overlap (INO up to about 1100 K, MEDIASE from 1100 K). Also compared with emittance from room-temperature reflectance (Kirchhoff).",
-      "page": null
+      "page": 3
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "vacuum",
-      "page": null
+      "page": 2
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "disc",
-      "page": null
+      "page": 3
     },
     "V12": {
       "value": "research centre or agency",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "bilateral",
-      "page": null
+      "page": 1
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 2
     }
   },
   "coding": {

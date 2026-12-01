@@ -60,11 +60,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "direction corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "direction corrected from the paper's text, p. 9 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method corrected from the paper's text, p. 5 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -119,29 +119,29 @@
         "MCT",
         "DTGS"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "heat-pipe blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 1
     },
     "materials_measured": {
       "value": [
         "conductive silica film",
         "SiC"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "aerospace",
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -156,7 +156,7 @@
   "evidence": {
     "instrument.direction": {
       "verdict": "corrected",
-      "page": null,
+      "page": 9,
       "v1": "normal",
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
@@ -164,7 +164,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "corrected",
-      "page": null,
+      "page": 5,
       "v1": [
         "thermocouple"
       ],

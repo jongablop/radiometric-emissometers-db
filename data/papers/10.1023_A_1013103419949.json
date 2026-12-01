@@ -52,7 +52,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K completed from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -95,29 +95,29 @@
       "value": [
         "thermopile"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "clear float glass",
         "mat enamel black paint on float glass (reference)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "energy",
         "solar"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -132,7 +132,7 @@
   "evidence": {
     "instrument.temperature_range_K": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 1,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

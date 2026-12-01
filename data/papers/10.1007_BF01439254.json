@@ -104,15 +104,15 @@
       "value": [
         "pyroelectric"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": null
+      "page": 1
     },
     "materials_measured": {
       "value": [
@@ -127,14 +127,14 @@
         "SiC",
         "skin (palm)"
       ],
-      "page": null
+      "page": 8
     },
     "domain": {
       "value": [
         "aerospace",
         "solar"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

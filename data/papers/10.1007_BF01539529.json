@@ -102,15 +102,15 @@
         "DTGS",
         "MCT"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
@@ -118,14 +118,14 @@
         "coated glass, Saint Gobain EKO (doped tin dioxide, 180 nm)",
         "coated glass, SIV Solarsiv Blue 30/37 (titanium oxynitride, 30 nm)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "energy",
         "solar"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

@@ -134,15 +134,15 @@
         "DTGS",
         "bolometer"
       ],
-      "page": null
+      "page": 10
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 10
     },
     "materials_measured": {
       "value": [],
@@ -153,7 +153,7 @@
         "metrology",
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

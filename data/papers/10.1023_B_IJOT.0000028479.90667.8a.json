@@ -57,11 +57,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "direction corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "direction corrected from the paper's text, p. 2 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K completed from the paper's text, p. 10 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -113,27 +113,27 @@
         "InSb",
         "MCT"
       ],
-      "page": null
+      "page": 7
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 6
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 10
     },
     "materials_measured": {
       "value": [
         "Fecralloy steel (medium-ground)"
       ],
-      "page": null
+      "page": 10
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": null
+      "page": 15
     }
   },
   "coding": {
@@ -148,7 +148,7 @@
   "evidence": {
     "instrument.direction": {
       "verdict": "corrected",
-      "page": null,
+      "page": 2,
       "v1": "normal",
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",
@@ -156,7 +156,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 10,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

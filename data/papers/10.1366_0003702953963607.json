@@ -60,11 +60,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_control_method completed from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -106,11 +106,11 @@
     },
     "reference_type": {
       "value": "heat-pipe blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 1
     },
     "materials_measured": {
       "value": [
@@ -119,7 +119,7 @@
         "sodium metaborate NaBO2",
         "boron oxide B2O3"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
@@ -140,7 +140,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 2,
       "v1": [
         "thermocouple"
       ],
@@ -150,7 +150,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 1,
       "v1": [
         "heat pipe (sodium)"
       ],

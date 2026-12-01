@@ -108,15 +108,15 @@
       "value": [
         "MCT"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
@@ -124,13 +124,13 @@
         "GH536 oxidized 720 min at 900 °C in air (S2)",
         "GH536 flame-treated in a kerosene diffusion flame (S3)"
       ],
-      "page": null
+      "page": 2
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": null
+      "page": 2
     }
   },
   "coding": {

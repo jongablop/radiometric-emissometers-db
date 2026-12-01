@@ -32,11 +32,11 @@
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
@@ -49,7 +49,7 @@
         "aerospace",
         "metrology"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -60,7 +60,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": null
+      "page": 6
     },
     "V03": {
       "value": "none",
@@ -69,12 +69,12 @@
     "V04": {
       "value": "on request",
       "note": "Recoded 29 Nov 2026 when «on request» entered the list (first pass had «none»).",
-      "page": null
+      "page": 13
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Seven sources in Table 1 (some assigned assumed values), summed in quadrature, Table 2 per wavelength and temperature.",
-      "page": null
+      "page": 9
     },
     "V06": {
       "stated": "yes",
@@ -83,14 +83,14 @@
       "relative": true,
       "wavelength_um": 10,
       "temperature_K": 273.15,
-      "page": null
+      "page": 1
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
       "note": "One isothermal blackbody at the sample temperature in the formula (ε_r = S1/S2 · ε_b), plus a liquid-nitrogen blackbody measured first as the cold reference; ε_b appears in the budget (0.03 %) but its value is not given.",
-      "page": null
+      "page": 9
     },
     "V08": {
       "value": "none",
@@ -100,21 +100,21 @@
     "V09": {
       "value": "measured or modelled with a stated term",
       "note": "The environment term ρ L_E is written in Eqs. (1)–(5) and dropped as three orders of magnitude smaller than the sample term.",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "vacuum",
-      "page": null
+      "page": 1
     },
     "V11": {
       "largest_mm": 60,
       "spot_mm": null,
       "shape": "not stated",
-      "page": null
+      "page": 5
     },
     "V12": {
       "value": "national metrology institute",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -122,7 +122,7 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "other or several",

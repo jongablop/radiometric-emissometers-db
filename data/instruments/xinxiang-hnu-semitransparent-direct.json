@@ -28,43 +28,43 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "silicon carbide (98.5 wt%, 25 mm diameter, 2 mm thick)",
         "sapphire (UV grade, 2 mm thick; transmissivity, emissivity, reflectivity)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
       "note": "COMSOL Multiphysics is part of the measurement chain (the sample temperature is taken from the thermal simulation anchored on the S-type thermocouple), not acquisition software; the rotating table is «computer-controlled» without a named program.",
-      "page": null
+      "page": 4
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": null
+      "page": 4
     },
     "V03": {
       "value": "on request",
-      "page": null
+      "page": 12
     },
     "V04": {
       "value": "none",
@@ -72,7 +72,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": null
+      "page": 10
     },
     "V06": {
       "stated": "yes",
@@ -81,36 +81,36 @@
       "relative": true,
       "wavelength_um": "3 to 12",
       "temperature_K": 1423,
-      "page": null
+      "page": 11
     },
     "V07": {
       "value": "regression over several temperatures",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": null
+      "page": 4
     },
     "V08": {
       "value": "silicon carbide",
       "compared_against": "literature",
-      "page": null
+      "page": 8
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "controlled or several",
-      "page": null
+      "page": 3
     },
     "V11": {
       "largest_mm": 25,
       "spot_mm": 4,
       "shape": "disc",
-      "page": null
+      "page": 6
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -118,11 +118,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 4
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 3
     }
   },
   "coding": {

@@ -63,15 +63,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 2 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -127,27 +127,27 @@
       "value": [
         "Si"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 6
     },
     "signal_recovery": {
       "value": "none",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
         "graphite (isostatically pressed, SGL Carbon R6650)"
       ],
-      "page": null
+      "page": 9
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -162,7 +162,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 3,
       "v1": [
         "array spectrometer"
       ],
@@ -172,7 +172,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 2,
       "v1": [
         "pyrometer",
         "calculated",
@@ -184,7 +184,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": null,
+      "page": 1,
       "v1": null,
       "coder": "assistant (Claude Fable 5.1), first pass",
       "date": "2026-11-29",

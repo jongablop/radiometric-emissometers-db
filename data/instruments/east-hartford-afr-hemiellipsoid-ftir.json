@@ -32,15 +32,15 @@
         "InGaAs",
         "MCT"
       ],
-      "page": null
+      "page": 2
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 2
     },
     "materials_measured": {
       "value": [
@@ -51,14 +51,14 @@
         "NiAl alloy on carbon steel",
         "Haynes alloy 230"
       ],
-      "page": null
+      "page": 5
     },
     "domain": {
       "value": [
         "materials processing",
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -70,7 +70,7 @@
     "V02": {
       "value": "qualitative",
       "note": "The feedback circuit controls the near-blackbody source (held at 800 °C); the sample is heated by torch, lamps or laser with no controller described.",
-      "page": null
+      "page": 4
     },
     "V03": {
       "value": "none",
@@ -82,7 +82,7 @@
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": null
+      "page": 7
     },
     "V06": {
       "stated": "yes",
@@ -92,13 +92,13 @@
       "wavelength_um": "0.8 to 20",
       "temperature_K": "373 to 1273 (surfaces between 100 and 1000 °C measured here)",
       "note": "The paper does not say whether the ±2–3 % is relative or in emittance units; a worst-case estimate, not a combined uncertainty with a coverage factor.",
-      "page": null
+      "page": 8
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": null
+      "page": 5
     },
     "V08": {
       "value": "none",
@@ -107,21 +107,21 @@
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 4
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 4
     },
     "V11": {
       "largest_mm": 38,
       "spot_mm": 3,
       "shape": "plate",
-      "page": null
+      "page": 3
     },
     "V12": {
       "value": "industry",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -129,11 +129,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "other or several",
-      "page": null
+      "page": 3
     }
   },
   "coding": {

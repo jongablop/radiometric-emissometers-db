@@ -32,7 +32,7 @@
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "not stated",
@@ -44,13 +44,13 @@
         "volatile flames of rice husk pellets",
         "volatile flames of fir wood pellets"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -62,7 +62,7 @@
     "V02": {
       "value": "qualitative",
       "note": "No temperature control: the combustion is set by feed rate (200 g/min), primary air (470 L/min) and secondary air (258 or 323 L/min).",
-      "page": null
+      "page": 2
     },
     "V03": {
       "value": "none",
@@ -75,7 +75,7 @@
     "V05": {
       "value": "a single number",
       "note": "The 1.8 % is the calibration check of radiative intensity against the blackbody; temperatures agree with the corrected thermocouple within 6 %. No emissivity uncertainty.",
-      "page": null
+      "page": 3
     },
     "V06": {
       "stated": "no",
@@ -91,7 +91,7 @@
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
       "note": "Absolute radiance calibration of the spectrometer on one blackbody furnace, coefficients compared at three temperatures and checked at three others; the emissivity itself comes from a soot model, not from a blackbody ratio.",
-      "page": null
+      "page": 3
     },
     "V08": {
       "value": "none",
@@ -105,17 +105,17 @@
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 2
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "other",
-      "page": null
+      "page": 2
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -123,11 +123,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "combustion or torch",
-      "page": null
+      "page": 1
     }
   },
   "coding": {

@@ -28,7 +28,7 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "not stated",
@@ -36,20 +36,20 @@
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
         "quartz, 0-30 µm grain size separate",
         "anorthite, 0-25 µm separate"
       ],
-      "page": null
+      "page": 3
     },
     "domain": {
       "value": [
         "planetary"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -60,7 +60,7 @@
     },
     "V02": {
       "value": "qualitative",
-      "page": null
+      "page": 3
     },
     "V03": {
       "value": "none",
@@ -73,7 +73,7 @@
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "The Appendix propagates the standard errors of the blackbody and sample scans through the response function and instrument radiance to the emissivity (Fig. 4); the only number in the text is the uncertainty of the Christiansen feature wavelength.",
-      "page": null
+      "page": 5
     },
     "V06": {
       "stated": "no",
@@ -82,36 +82,36 @@
       "relative": null,
       "wavelength_um": null,
       "temperature_K": null,
-      "page": null
+      "page": 5
     },
     "V07": {
       "value": "two blackbodies (two-temperature method)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
-      "page": null
+      "page": 3
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": null
+      "page": 4
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "controlled or several",
-      "page": null
+      "page": 3
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "other",
-      "page": null
+      "page": 2
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -119,11 +119,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "other or several",
-      "page": null
+      "page": 2
     }
   },
   "coding": {

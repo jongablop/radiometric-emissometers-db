@@ -33,40 +33,40 @@
         "InSb",
         "MCT"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
         "nickel polycrystalline plate (99.99 %, oxidising in air at 1100 K)",
         "thymol-blue solution (transmittance demonstration)"
       ],
-      "page": null
+      "page": 5
     },
     "domain": {
       "value": [
         "fundamental",
         "materials processing"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "No software is named; the authors' own control program is described as a seven-element sequence (figure 3) on an i80386 personal computer with multiplexers and 12-bit ADCs.",
-      "page": null
+      "page": 2
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": null
+      "page": 5
     },
     "V03": {
       "value": "none",
@@ -79,7 +79,7 @@
     "V05": {
       "value": "a single number",
       "note": "Two sources are quantified separately (wavelength inaccuracy per band; temperature inhomogeneity and instability ±0.2 K, i.e. less than ±0.1 % in the radiation characteristics) but no combination is shown; the overall figure is stated as one number.",
-      "page": null
+      "page": 4
     },
     "V06": {
       "stated": "yes",
@@ -88,13 +88,13 @@
       "relative": true,
       "wavelength_um": "0.30 to 11",
       "temperature_K": 1100,
-      "page": null
+      "page": 4
     },
     "V07": {
       "value": "regression over several temperatures",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": null
+      "page": 4
     },
     "V08": {
       "value": "none",
@@ -103,21 +103,21 @@
     },
     "V09": {
       "value": "mentioned, not quantified",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 5
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": 1,
       "shape": "plate",
-      "page": null
+      "page": 5
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -125,11 +125,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 3
     }
   },
   "coding": {

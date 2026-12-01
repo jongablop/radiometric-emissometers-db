@@ -35,11 +35,11 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
@@ -48,14 +48,14 @@
         "platinum",
         "Al2O3 crystal (laser-heating stability test)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "materials processing",
         "fundamental"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -81,7 +81,7 @@
     "V05": {
       "value": "a single number",
       "note": "Besides the single number: blackbody temperature 1288 ± 4 K from the Planck-ratio fit, temperature uncertainty under 1 % at the Christiansen point, and the effect of temperature drift during acquisition quantified (Table 2).",
-      "page": null
+      "page": 4
     },
     "V06": {
       "stated": "yes",
@@ -91,39 +91,39 @@
       "wavelength_um": "mid infrared",
       "temperature_K": "2080 (ruby example)",
       "note": "A standard uncertainty, so k = 1 by definition; no coverage factor is written.",
-      "page": null
+      "page": 4
     },
     "V07": {
       "value": "modified two-temperature (one room-temperature reference)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "One blackbody at constant temperature (1288 K, 1692 K for the visible) plus a supplementary measurement of the instrumental flux at ambient temperature, combined through Planck ratios (Eq. 7); the blackbody temperature is determined thermodynamically from flux ratios, its emissivity from a reflectivity comparison.",
-      "page": null
+      "page": 4
     },
     "V08": {
       "value": "other",
       "compared_against": "another instrument",
       "note": "Ruby and NdGaO3 are compared with their room-temperature emissivity from reflectance (and transmittance) spectroscopy; platinum is shown with its literature X point at 2.5 µm.",
-      "page": null
+      "page": 4
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 2
     },
     "V10": {
       "value": "controlled or several",
       "note": "Purged dry air around the optics and the turntable; the Vertex 80v works under vacuum.",
-      "page": null
+      "page": 2
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": 1,
       "shape": "not stated",
-      "page": null
+      "page": 2
     },
     "V12": {
       "value": "research centre or agency",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -131,11 +131,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "other or several",
-      "page": null
+      "page": 2
     }
   },
   "coding": {

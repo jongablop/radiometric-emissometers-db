@@ -28,15 +28,15 @@
       "value": [
         "MCT"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "none",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
@@ -44,25 +44,25 @@
         "polished 304 stainless steel",
         "polished G10 fibreglass-epoxy laminate"
       ],
-      "page": null
+      "page": 5
     },
     "domain": {
       "value": [
         "aerospace",
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
     "V01": {
       "value": "named, proprietary",
-      "page": null
+      "page": 4
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "Lake Shore 336 controller, resistor heaters, setpoints, fluctuations within 5 mK; cool-down 18 h (sample plate) and 22 h (system).",
-      "page": null
+      "page": 5
     },
     "V03": {
       "value": "none",
@@ -71,12 +71,12 @@
     "V04": {
       "value": "none",
       "note": "Results as figures only (Fig. 6) with a few values in the text; the data-availability statement says no data was used.",
-      "page": null
+      "page": 6
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Four components (thermometry with a 4ΔT/T sensitivity, voltmeter, blackbody emissivity, mirror reflectance) combined in quadrature (Eq. 3, Table 1 at 240 K).",
-      "page": null
+      "page": 4
     },
     "V06": {
       "stated": "yes",
@@ -86,39 +86,39 @@
       "wavelength_um": "2 to 12",
       "temperature_K": 240,
       "note": "Called expanded but no coverage factor; Table 1 gives 0.0204 while the text writes 2.040 %, so whether it is absolute (emissivity units, as the components are) or relative is left null.",
-      "page": null
+      "page": 4
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "Sample, cavity blackbody (ray-traced emissivity 0.996) and gold mirror (reflectance above 0.98) sit on the same plate at the same temperature; ε = (Ls − Lm)/(Lb − Lm), the mirror cancelling surroundings and detector-surround radiation.",
-      "page": null
+      "page": 6
     },
     "V08": {
       "value": "NEXTEL or another black coating",
       "compared_against": "literature",
       "note": "Literature value from PTB (Adibekyan et al. 2017); also a room-temperature FTIR check (Bruker INVENIO S, 0.955), and 304 stainless steel at 300 K against FTIR (0.190).",
-      "page": null
+      "page": 5
     },
     "V09": {
       "value": "measured or modelled with a stated term",
       "note": "Eq. (1) carries (1 − εs)L_e1(Te) for reflected surroundings and L_e2(Te) for the detector's surroundings; both cancel with the gold mirror in Eq. (2); cold shields at under 64 K.",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "vacuum",
-      "page": null
+      "page": 3
     },
     "V11": {
       "largest_mm": 25.4,
       "spot_mm": null,
       "shape": "disc",
-      "page": null
+      "page": 3
     },
     "V12": {
       "value": "research centre or agency",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -126,11 +126,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "cooling (cryogenic or fluid)",
-      "page": null
+      "page": 1
     }
   },
   "coding": {

@@ -65,15 +65,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 5 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_control_method corrected from the paper's text, p. 11 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -133,28 +133,28 @@
       "value": [
         "InGaAs"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
         "alumina (α-Al2O3, 99.8 %)",
         "hexagonal boron nitride (hot-pressed)"
       ],
-      "page": null
+      "page": 10
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -169,7 +169,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 5,
       "v1": [
         "no",
         "calculated"
@@ -180,7 +180,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "corrected",
-      "page": null,
+      "page": 11,
       "v1": [],
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
@@ -188,7 +188,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": null,
+      "page": 1,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",

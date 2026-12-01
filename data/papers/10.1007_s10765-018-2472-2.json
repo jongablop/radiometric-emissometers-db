@@ -65,15 +65,15 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 6 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_control_method completed from the paper's text, p. 6 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -158,21 +158,21 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 5
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "6H-SiC wafer (n-type doped)"
       ],
-      "page": null
+      "page": 8
     },
     "domain": {
       "value": [
@@ -180,7 +180,7 @@
         "solar",
         "energy"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -195,7 +195,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 4,
       "v1": [
         "FTIR",
         "ThermoFisher Nicolet Is50"
@@ -206,7 +206,7 @@
     },
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 6,
       "v1": [
         "thermocouple"
       ],
@@ -216,7 +216,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 6,
       "v1": [
         "electric heater"
       ],

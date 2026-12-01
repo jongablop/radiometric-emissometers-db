@@ -29,44 +29,44 @@
         "MCT",
         "other"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
         "zirconium diboride with 30 % silicon carbide",
         "hafnium diboride with 30 % silicon carbide"
       ],
-      "page": null
+      "page": 9
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
     "V01": {
       "value": "named, open",
       "note": "Two layers: the instrument control software is self-designed and unnamed; the data-processing code (multiwavelength pyrometry, Julia) is named BandPyrometry and open on GitHub. Coded at the higher tier; a stricter reading of the control layer alone would be «own code described».",
-      "page": null
+      "page": 4
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "Plateaus of about ten minutes, 50 °C steps, heating rate between plateaus up to 20 K/s (10 K/s used); the reference is held to at least 0.25 %.",
-      "page": null
+      "page": 4
     },
     "V03": {
       "value": "none",
-      "page": null
+      "page": 15
     },
     "V04": {
       "value": "none",
@@ -76,7 +76,7 @@
     "V05": {
       "value": "qualitative discussion of sources",
       "note": "No budget; the relative error of the polynomial emissivity approximation (equation 10, threshold 5·10⁻⁵) is the only quantified figure; the agreement of measured and integrated integral emissivity is offered as the proof of reliability.",
-      "page": null
+      "page": 2
     },
     "V06": {
       "stated": "no",
@@ -85,39 +85,39 @@
       "relative": null,
       "wavelength_um": null,
       "temperature_K": null,
-      "page": null
+      "page": 3
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "unclear",
       "reference_emissivity_stated": "unclear",
       "note": "Reference and sample at the same radiative temperature at each point, the spectral sensitivity C_ij calibrated from the reference at every temperature. The source is «certified» (no traceability chain stated) and its spectral emissivity ε_eth is taken from the supplier's tables without a value in the paper, hence «unclear» on both counts.",
-      "page": null
+      "page": 5
     },
     "V08": {
       "value": "none",
       "compared_against": "literature",
       "note": "No validation material: the diboride results are set against [25] and [22], and the setup's reliability is argued from the agreement of the power-meter integral emissivity with the integral of the spectral emissivity.",
-      "page": null
+      "page": 11
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 6
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 12
     },
     "V11": {
       "largest_mm": 30,
       "spot_mm": 17,
       "shape": "disc",
-      "page": null
+      "page": 4
     },
     "V12": {
       "value": "industry",
       "note": "A research and production enterprise (Obninsk); funding from the Russian Foundation for Basic Research.",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -126,11 +126,11 @@
     "V14": {
       "value": "spectral",
       "note": "Spectral (1 to 18 µm) and integral (power meter, 0.19 to 20 µm) channels in one setup; coded as spectral.",
-      "page": null
+      "page": 3
     },
     "V15": {
       "value": "induction",
-      "page": null
+      "page": 3
     }
   },
   "coding": {

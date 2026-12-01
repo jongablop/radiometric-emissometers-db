@@ -34,7 +34,7 @@
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 5
     },
     "signal_recovery": {
       "value": "not stated",
@@ -46,14 +46,14 @@
         "Tempil Pyromark 1200",
         "NEXTEL Velvet Coating 811-21"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "metrology",
         "aerospace"
       ],
-      "page": null
+      "page": 2
     }
   },
   "layers": {
@@ -65,7 +65,7 @@
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "The control described is of the two disks (setpoints 293 K and 370 K, hot-disk uniformity 1.56 K); the sample itself is deliberately not controlled.",
-      "page": null
+      "page": 5
     },
     "V03": {
       "value": "none",
@@ -73,11 +73,11 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": null
+      "page": 7
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": null
+      "page": 8
     },
     "V06": {
       "stated": "yes",
@@ -86,39 +86,39 @@
       "relative": true,
       "wavelength_um": "8 to 14",
       "temperature_K": 295,
-      "page": null
+      "page": 9
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "No blackbody: the emissivity follows from the change of the thermometer reading when the surrounding radiance is switched between two disks, through the Sakuma-Hattori equation; the thermometer and the PRT carry calibration uncertainties (0.2 K, 10 mK) but no traceability statement.",
-      "page": null
+      "page": 1
     },
     "V08": {
       "value": "NEXTEL or another black coating",
       "compared_against": "literature",
-      "page": null
+      "page": 7
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "air",
       "note": "No chamber is mentioned: the sample sits in the room, its surroundings being the disks and the room at T_rm; «air» is read from this open arrangement.",
-      "page": null
+      "page": 5
     },
     "V11": {
       "largest_mm": 45,
       "spot_mm": null,
       "shape": "disc",
-      "page": null
+      "page": 7
     },
     "V12": {
       "value": "national metrology institute",
       "note": "Authors from NIM, the University of Chinese Academy of Sciences and the Shanghai Institute of Technical Physics (CAS); the facility is NIM's.",
-      "page": null
+      "page": 2
     },
     "V13": {
       "value": "none",
@@ -126,11 +126,11 @@
     },
     "V14": {
       "value": "band-integrated",
-      "page": null
+      "page": 3
     },
     "V15": {
       "value": "not heated",
-      "page": null
+      "page": 5
     }
   },
   "coding": {

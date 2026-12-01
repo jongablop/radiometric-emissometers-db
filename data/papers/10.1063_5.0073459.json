@@ -65,7 +65,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "detection_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "detection_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -145,15 +145,15 @@
       "value": [
         "InGaAs"
       ],
-      "page": null
+      "page": 2
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": null
+      "page": 2
     },
     "materials_measured": {
       "value": [
@@ -161,7 +161,7 @@
         "Armco iron",
         "pure copper (during oxidation)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
@@ -169,7 +169,7 @@
         "aerospace",
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -184,7 +184,7 @@
   "evidence": {
     "instrument.detection_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 3,
       "v1": [
         "InGaAs detector with filters with locking anplifier"
       ],

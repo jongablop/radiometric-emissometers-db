@@ -44,13 +44,13 @@
         "GCr15 with 15.3 µm oxide film",
         "GCr15 with 26.7 µm oxide film"
       ],
-      "page": null
+      "page": 6
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": null
+      "page": 2
     }
   },
   "layers": {
@@ -60,7 +60,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": null
+      "page": 4
     },
     "V03": {
       "value": "none",
@@ -74,7 +74,7 @@
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Seven type B components (thermocouple, thermocouple-surface difference, spectrometer, surface uniformity, outside radiation, sleeve reflection, wavelength resolution) with partial-derivative sensitivities, combined in quadrature (Eqs. 7-8).",
-      "page": null
+      "page": 9
     },
     "V06": {
       "stated": "yes",
@@ -84,14 +84,14 @@
       "wavelength_um": 0.8,
       "temperature_K": 1273,
       "note": "Absolute emissivity units, a combined standard uncertainty (no coverage factor stated); 1000 °C converted to 1273 K.",
-      "page": null
+      "page": 9
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "no",
       "note": "The black body is not described; the traceability stated is the thermocouple's certification by a provincial metrology institute.",
-      "page": null
+      "page": 5
     },
     "V08": {
       "value": "none",
@@ -102,21 +102,21 @@
     "V09": {
       "value": "measured or modelled with a stated term",
       "note": "Sleeve temperature 118-133 °C measured by a NiCr/NiSi thermocouple; the reflected term is computed, neglected in the equation and kept as component u_B6 (1.8e-4) of the budget.",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "vacuum",
-      "page": null
+      "page": 4
     },
     "V11": {
       "largest_mm": 20,
       "spot_mm": 0.5,
       "shape": "square",
-      "page": null
+      "page": 5
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -124,11 +124,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 4
     }
   },
   "coding": {

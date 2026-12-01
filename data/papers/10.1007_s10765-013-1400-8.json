@@ -65,11 +65,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_control_method completed from the paper's text, p. 6 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K corrected from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -157,18 +157,18 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 6
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "none reported (validation on tungsten and graphite in progress)",
         "silicon carbide of the blackbody cavity (Fig. 2, measured earlier by LNE)"
       ],
-      "page": null
+      "page": 12
     },
     "domain": {
       "value": [
@@ -176,7 +176,7 @@
         "energy",
         "nuclear"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -191,7 +191,7 @@
   "evidence": {
     "instrument.temperature_control_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 6,
       "v1": [
         "halogen lamps"
       ],
@@ -201,7 +201,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "corrected",
-      "page": null,
+      "page": 4,
       "v1": [
         null,
         1723.0

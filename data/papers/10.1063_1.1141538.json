@@ -62,7 +62,7 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 4 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -110,11 +110,11 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 1
     },
     "materials_measured": {
       "value": [
@@ -128,14 +128,14 @@
         "silicon carbide",
         "coal ash and slag deposits"
       ],
-      "page": null
+      "page": 8
     },
     "domain": {
       "value": [
         "energy",
         "materials processing"
       ],
-      "page": null
+      "page": 8
     }
   },
   "coding": {
@@ -150,7 +150,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 4,
       "v1": [
         "calculated",
         "christiansen"

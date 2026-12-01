@@ -131,28 +131,28 @@
       "value": [
         "InGaAs"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "none",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "silicon carbide (SiC)",
         "pure silicon wafer"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

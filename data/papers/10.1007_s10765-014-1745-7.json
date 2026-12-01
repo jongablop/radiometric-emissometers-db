@@ -134,22 +134,22 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 5
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 5
     },
     "materials_measured": {
       "value": [
         "silicon carbide",
         "gold mirror"
       ],
-      "page": null
+      "page": 4
     },
     "domain": {
       "value": [
@@ -157,7 +157,7 @@
         "solar",
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

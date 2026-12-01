@@ -30,22 +30,22 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 6
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 6
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 6
     },
     "materials_measured": {
       "value": [
         "oxidized stainless steel",
         "n-type phosphorus-doped silicon wafer (double-sided ground)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
@@ -62,7 +62,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": null
+      "page": 8
     },
     "V03": {
       "value": "none",
@@ -74,7 +74,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": null
+      "page": 9
     },
     "V06": {
       "stated": "yes",
@@ -83,36 +83,36 @@
       "relative": true,
       "wavelength_um": "2.5 to 16",
       "temperature_K": "771 to 1063 (498 to 790 °C)",
-      "page": null
+      "page": 9
     },
     "V07": {
       "value": "other",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "no",
-      "page": null
+      "page": 6
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
-      "page": null
+      "page": 1
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "controlled or several",
-      "page": null
+      "page": 5
     },
     "V11": {
       "largest_mm": 26,
       "spot_mm": 5,
       "shape": "disc",
-      "page": null
+      "page": 8
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -120,11 +120,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "laser",
-      "page": null
+      "page": 5
     }
   },
   "coding": {

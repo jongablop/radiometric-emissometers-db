@@ -60,11 +60,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_control_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_control_method completed from the paper's text, p. 3 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -115,24 +115,24 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 2
     },
     "materials_measured": {
       "value": [
         "ZrO2 (normal spectral emissivity, 773-973 K)",
         "Al2O3 and Si3N4 (reflectivity at room temperature, Christiansen wavelengths)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "aerospace"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -147,7 +147,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 3,
       "v1": [
         "thermopile",
         "calculated"
@@ -158,7 +158,7 @@
     },
     "instrument.temperature_control_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 3,
       "v1": [
         "electric heater"
       ],

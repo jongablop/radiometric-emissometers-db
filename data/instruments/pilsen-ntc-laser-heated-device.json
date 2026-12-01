@@ -28,27 +28,27 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "DupliColor 800 °C coating on refractory steel"
       ],
-      "page": null
+      "page": 6
     },
     "domain": {
       "value": [
         "energy"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -59,7 +59,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": null
+      "page": 3
     },
     "V03": {
       "value": "none",
@@ -71,7 +71,7 @@
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": null
+      "page": 6
     },
     "V06": {
       "stated": "yes",
@@ -80,48 +80,48 @@
       "relative": true,
       "wavelength_um": 10,
       "temperature_K": 873,
-      "page": null
+      "page": 7
     },
     "V07": {
       "value": "two blackbodies (two-temperature method)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": null
+      "page": 4
     },
     "V08": {
       "value": "NEXTEL or another black coating",
       "compared_against": "an NMI",
-      "page": null
+      "page": 1
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 4
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 2
     },
     "V11": {
       "largest_mm": 25,
       "spot_mm": 7,
       "shape": "disc",
-      "page": null
+      "page": 2
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "bilateral",
-      "page": null
+      "page": 8
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "laser",
-      "page": null
+      "page": 2
     }
   },
   "coding": {

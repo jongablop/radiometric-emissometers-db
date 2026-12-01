@@ -59,11 +59,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "spectral corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "spectral corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "spectral_range_um corrected from the paper's text (coding pass, v2.0.0)"
+        "change": "spectral_range_um corrected from the paper's text, p. 1 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
@@ -109,7 +109,7 @@
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "not stated",
@@ -119,13 +119,13 @@
       "value": [
         "cryogenically compatible epoxy microwave absorber loaded with carbonyl iron powder at 0, 5, 10, 20, 30 and 50 % tap volume"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {
@@ -140,7 +140,7 @@
   "evidence": {
     "instrument.spectral": {
       "verdict": "corrected",
-      "page": null,
+      "page": 1,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",
@@ -148,7 +148,7 @@
     },
     "instrument.spectral_range_um": {
       "verdict": "corrected",
-      "page": null,
+      "page": 1,
       "v1": null,
       "coder": "assistant (Claude Opus 5.5), second pass",
       "date": "2026-11-30",

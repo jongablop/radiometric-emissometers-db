@@ -32,7 +32,7 @@
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "not stated",
@@ -43,20 +43,20 @@
         "nickel (99.5 %, polished)",
         "AISI 304 stainless steel (as received; sanded P1000; sanded P1000 then P220)"
       ],
-      "page": null
+      "page": 2
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "The own code is the axisymmetric heat-conduction simulation and the iterative nonlinear least-squares estimation of ε, K_R and t_syn (Table 2 gives the discretisation); no acquisition software named.",
-      "page": null
+      "page": 4
     },
     "V02": {
       "value": "not described",
@@ -74,7 +74,7 @@
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Seven contributors as relative standard deviations, combined to an expanded uncertainty with k = 2; sensitivities are shown as sensitivity-coefficient functions (Figs. 8-10) for the fitted parameters, not as coefficients in the budget.",
-      "page": null
+      "page": 4
     },
     "V06": {
       "stated": "yes",
@@ -83,20 +83,20 @@
       "relative": true,
       "wavelength_um": 1.064,
       "temperature_K": "300 to 450",
-      "page": null
+      "page": 4
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
       "note": "No blackbody: the emissivity is taken equal to the absorptivity at 1064 nm (detailed balance) and computed as absorbed over incident pulse energy; the camera is calibrated in temperature against a thermocouple.",
-      "page": null
+      "page": 2
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
       "note": "Polished nickel (r_a = 13 nm) is the test specimen, compared with a Fresnel value from handbook optical constants.",
-      "page": null
+      "page": 5
     },
     "V09": {
       "value": "not mentioned",
@@ -110,11 +110,11 @@
       "largest_mm": 162,
       "spot_mm": 3,
       "shape": "plate",
-      "page": null
+      "page": 2
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -122,11 +122,11 @@
     },
     "V14": {
       "value": "monochromatic",
-      "page": null
+      "page": 5
     },
     "V15": {
       "value": "laser",
-      "page": null
+      "page": 1
     }
   },
   "coding": {

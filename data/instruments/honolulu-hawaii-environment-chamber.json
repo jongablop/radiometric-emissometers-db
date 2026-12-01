@@ -30,27 +30,27 @@
       "value": [
         "MCT"
       ],
-      "page": null
+      "page": 2
     },
     "reference_type": {
       "value": "not stated",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
         "particulate quartz (0-50 µm, bulk density 0.6 g/cm³)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "planetary"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -62,7 +62,7 @@
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "Setpoint 500 K and stability ±0.5 K are given; the controller type is not.",
-      "page": null
+      "page": 3
     },
     "V03": {
       "value": "none",
@@ -75,7 +75,7 @@
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": null
+      "page": 4
     },
     "V06": {
       "stated": "no",
@@ -84,39 +84,39 @@
       "relative": null,
       "wavelength_um": null,
       "temperature_K": null,
-      "page": null
+      "page": 4
     },
     "V07": {
       "value": "two blackbodies (two-temperature method)",
       "traceability_stated": "no",
       "reference_emissivity_stated": "no",
       "note": "The cold (77 K) reference is treated as a zero-flux reference; the hot reference temperature is estimated from a daily measurement of an Infrared Industries calibrated blackbody, and the result is an «effective emissivity» normalised to unity at the brightness-temperature maximum.",
-      "page": null
+      "page": 3
     },
     "V08": {
       "value": "none",
       "compared_against": "literature",
       "note": "No validation material: the quartz results themselves are compared with Logan et al. (1973).",
-      "page": null
+      "page": 2
     },
     "V09": {
       "value": "blacksur or enclosure approximation",
-      "page": null
+      "page": 2
     },
     "V10": {
       "value": "controlled or several",
-      "page": null
+      "page": 3
     },
     "V11": {
       "largest_mm": 20,
       "spot_mm": null,
       "shape": "disc",
-      "page": null
+      "page": 3
     },
     "V12": {
       "value": "university",
       "note": "Authors at the University of Colorado and the University of Hawaii; the chamber is the University of Hawaii facility; NASA grant acknowledged.",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -124,11 +124,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 2
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 1
     }
   },
   "coding": {

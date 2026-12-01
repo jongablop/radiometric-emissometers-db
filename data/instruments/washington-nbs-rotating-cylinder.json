@@ -30,15 +30,15 @@
       "value": [
         "thermopile"
       ],
-      "page": null
+      "page": 7
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "chopper only",
-      "page": null
+      "page": 7
     },
     "materials_measured": {
       "value": [
@@ -49,14 +49,14 @@
         "platinum-13 % rhodium alloy",
         "polished and grit-blasted platinum (stray-radiation test)"
       ],
-      "page": null
+      "page": 2
     },
     "domain": {
       "value": [
         "aerospace",
         "fundamental"
       ],
-      "page": null
+      "page": 2
     }
   },
   "layers": {
@@ -68,7 +68,7 @@
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
       "note": "Proportional, derivative and repeat (reset) current control actuating a saturable-core reactor (Fig. 3); setpoints 1200, 1400, 1600 K; inoperative at 1800 K because of thermocouple noise.",
-      "page": null
+      "page": 6
     },
     "V03": {
       "value": "none",
@@ -76,12 +76,12 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": null
+      "page": 14
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "A 1966 error analysis, not GUM by name: extraneous reflected radiation (measured bound), temperature (sensitivity factor F of the Planck function, eq. 4), random error (pooled standard deviation, Student t at 95 %), combined linearly into asymmetric outer limits.",
-      "page": null
+      "page": 13
     },
     "V06": {
       "stated": "yes",
@@ -91,39 +91,39 @@
       "wavelength_um": 2,
       "temperature_K": 1200,
       "note": "Asymmetric outer limits, absolute emittance units; U records the larger bound. Stated as one of the worst conditions.",
-      "page": null
+      "page": 22
     },
     "V07": {
       "value": "one blackbody",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
       "note": "The reference is blackbody No. 1 at the specimen temperature; blackbody No. 2, at the same temperature, gives the 100 percent line (baseline). Linearity corrected with sectored-disk attenuators. Thermocouples and optical pyrometer calibrated by the NBS Temperature Physics Laboratory/Section.",
-      "page": null
+      "page": 1
     },
     "V08": {
       "value": "platinum or Pt-10Rh",
       "compared_against": "another instrument",
       "note": "The alloy is Pt-13Rh (heated strip, ellipsoidal reflectometer and laser reflectometer in the same laboratory, Fig. 16). The oxides are also set against literature (Figs. 17-18) and room-temperature ellipsoidal-reflectometer values on the same materials (Fig. 19).",
-      "page": null
+      "page": 19
     },
     "V09": {
       "value": "measured or modelled with a stated term",
       "note": "Furnace radiation reflected into the specimen beam was measured against the specimen-to-port separation (grit-blasted Pt: high by no more than about 0.005 at 0.01 in; alumina: bound +0.02); a stated bound, not a correction.",
-      "page": null
+      "page": 11
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 3
     },
     "V11": {
       "largest_mm": 25.4,
       "spot_mm": null,
       "shape": "other",
-      "page": null
+      "page": 3
     },
     "V12": {
       "value": "national metrology institute",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -131,11 +131,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 3
     }
   },
   "coding": {

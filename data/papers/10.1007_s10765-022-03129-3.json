@@ -63,11 +63,11 @@
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_measurement_method completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_measurement_method completed from the paper's text, p. 8 (coding pass, v2.0.0)"
       },
       {
         "date": "2026-11-30",
-        "change": "temperature_range_K completed from the paper's text (coding pass, v2.0.0)"
+        "change": "temperature_range_K completed from the paper's text, p. 6 (coding pass, v2.0.0)"
       }
     ],
     "schema_version": "2.0.0"
@@ -132,29 +132,29 @@
       "value": [
         "DTGS"
       ],
-      "page": null
+      "page": 5
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 5
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 5
     },
     "materials_measured": {
       "value": [
         "silicon carbide (6H-SiC, 95 wt%)",
         "copper (oxidising in dry air, 673–973 K)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "solar",
         "nuclear"
       ],
-      "page": null
+      "page": 2
     }
   },
   "coding": {
@@ -169,7 +169,7 @@
   "evidence": {
     "instrument.temperature_measurement_method": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 8,
       "v1": [
         "thermocouple"
       ],
@@ -179,7 +179,7 @@
     },
     "instrument.temperature_range_K": {
       "verdict": "incomplete",
-      "page": null,
+      "page": 6,
       "v1": [
         673.0,
         1073.0

@@ -101,15 +101,15 @@
         "DTGS",
         "Si"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "heat-pipe blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 3
     },
     "materials_measured": {
       "value": [
@@ -118,13 +118,13 @@
         "brick",
         "concrete"
       ],
-      "page": null
+      "page": 10
     },
     "domain": {
       "value": [
         "materials processing"
       ],
-      "page": null
+      "page": 10
     }
   },
   "coding": {

@@ -28,28 +28,28 @@
       "value": [
         "other"
       ],
-      "page": null
+      "page": 3
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "none",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "tungsten (squirted-paste tubular filaments, polished and unpolished)",
         "tungsten (polished filament and molten arc-terminal mirrors, at room temperature, by reflection)"
       ],
-      "page": null
+      "page": 2
     },
     "domain": {
       "value": [
         "fundamental"
       ],
-      "page": null
+      "page": 19
     }
   },
   "layers": {
@@ -69,12 +69,12 @@
     "V04": {
       "value": "tables in the paper",
       "note": "Table II gives the emissive power at 0.665 µm with the true and brightness temperatures from 1200 to 3000 K brightness temperature and the melting point.",
-      "page": null
+      "page": 15
     },
     "V05": {
       "value": "qualitative discussion of sources",
       "note": "A section «Corrections and Errors» discusses the sources one by one; two are quantified (the inner-outer wall temperature difference, Table I; the hole's departure from blackness, 0.1 to 0.2 per cent), no combination; a probable 1 per cent on the emissive power is stated.",
-      "page": null
+      "page": 8
     },
     "V06": {
       "stated": "yes",
@@ -84,20 +84,20 @@
       "wavelength_um": 0.665,
       "temperature_K": null,
       "note": "A probable figure, not a combined or expanded uncertainty; no coverage factor.",
-      "page": null
+      "page": 15
     },
     "V07": {
       "value": "other",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
       "note": "The reference is a cavity in the sample itself (the hole in the hollow filament), so the emissive power is a brightness ratio at one temperature; the departure of the hole from blackness is computed (about 0.1 per cent for the small holes, 0.2 per cent for the large). Traceability is to the temperature scale: a standard lamp standardized at the palladium point, gold point 1336 K and C2 = 14350 µm K, sectored disks calibrated photometrically.",
-      "page": null
+      "page": 2
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
       "note": "The sample, tungsten, is itself compared with Shackelford, Hulburt, Weniger and Pfund (very good agreement) and with Langmuir and Pirani and Meyer.",
-      "page": null
+      "page": 16
     },
     "V09": {
       "value": "not mentioned",
@@ -105,17 +105,17 @@
     },
     "V10": {
       "value": "controlled or several",
-      "page": null
+      "page": 3
     },
     "V11": {
       "largest_mm": null,
       "spot_mm": null,
       "shape": "other",
-      "page": null
+      "page": 3
     },
     "V12": {
       "value": "industry",
-      "page": null
+      "page": 19
     },
     "V13": {
       "value": "none",
@@ -123,11 +123,11 @@
     },
     "V14": {
       "value": "monochromatic",
-      "page": null
+      "page": 3
     },
     "V15": {
       "value": "Joule (current through the sample)",
-      "page": null
+      "page": 3
     }
   },
   "coding": {

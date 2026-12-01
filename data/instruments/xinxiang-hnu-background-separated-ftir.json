@@ -32,11 +32,11 @@
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
@@ -44,14 +44,14 @@
         "polished SiC (reference)",
         "polished Al2O3 (reference)"
       ],
-      "page": null
+      "page": 5
     },
     "domain": {
       "value": [
         "energy",
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -70,11 +70,11 @@
     "V04": {
       "value": "none",
       "note": "Data availability: confidential. Results are curves only.",
-      "page": null
+      "page": 8
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
-      "page": null
+      "page": 7
     },
     "V06": {
       "stated": "yes",
@@ -84,28 +84,28 @@
       "wavelength_um": 15,
       "temperature_K": 373,
       "note": "A combined standard uncertainty (k not written); whether the percentages are relative or percentage points of emissivity is not said; coded relative as written. 100 °C converted to 373 K.",
-      "page": null
+      "page": 7
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
       "note": "Calibration on two reference samples instead of a blackbody: SiC at two temperatures gives the response, SiC and Al2O3 at one temperature separate the two backgrounds; their emissivities come from ellipsometry (VASE) via Fresnel equations. A reference blackbody is listed among the modules but not used in the equations.",
-      "page": null
+      "page": 2
     },
     "V08": {
       "value": "other",
       "compared_against": "unclear",
       "note": "The Pt/Cr/Si emitter is compared with the authors' own simulation and with two other evaluation methods on the same instrument, not with literature, another instrument or an NMI.",
-      "page": null
+      "page": 1
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 2
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 4
     },
     "V11": {
       "largest_mm": null,
@@ -115,7 +115,7 @@
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -123,7 +123,7 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "not stated",

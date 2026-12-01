@@ -126,11 +126,11 @@
       "value": [
         "other"
       ],
-      "page": null
+      "page": 2
     },
     "reference_type": {
       "value": "cavity blackbody",
-      "page": null
+      "page": 3
     },
     "signal_recovery": {
       "value": "none",
@@ -140,13 +140,13 @@
       "value": [
         "graphite (four surface roughness grades, Ra 1.41 to 6.907 µm)"
       ],
-      "page": null
+      "page": 8
     },
     "domain": {
       "value": [
         "nuclear"
       ],
-      "page": null
+      "page": 1
     }
   },
   "coding": {

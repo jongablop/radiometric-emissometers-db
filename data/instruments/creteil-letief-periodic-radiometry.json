@@ -28,15 +28,15 @@
       "value": [
         "pyroelectric"
       ],
-      "page": null
+      "page": 5
     },
     "reference_type": {
       "value": "none",
-      "page": null
+      "page": 1
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": null
+      "page": 5
     },
     "materials_measured": {
       "value": [
@@ -44,13 +44,13 @@
         "duralumin plate",
         "aluminum paint"
       ],
-      "page": null
+      "page": 4
     },
     "domain": {
       "value": [
         "other"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
@@ -61,7 +61,7 @@
     },
     "V02": {
       "value": "with parameters (controller type, period, setpoints)",
-      "page": null
+      "page": 4
     },
     "V03": {
       "value": "none",
@@ -69,11 +69,11 @@
     },
     "V04": {
       "value": "tables in the paper",
-      "page": null
+      "page": 7
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": null
+      "page": 6
     },
     "V06": {
       "stated": "yes",
@@ -83,26 +83,26 @@
       "wavelength_um": "total",
       "temperature_K": 293,
       "note": "Statistical uncertainties only (from the signal-to-noise ratio); the amplitudes of Table 1 carry confidence ranges four times the standard deviation, so the ± on ε is not a stated k.",
-      "page": null
+      "page": 7
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": null
+      "page": 4
     },
     "V08": {
       "value": "other",
       "compared_against": "nothing",
-      "page": null
+      "page": 7
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 2
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 5
     },
     "V11": {
       "largest_mm": 55,
@@ -112,7 +112,7 @@
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -120,11 +120,11 @@
     },
     "V14": {
       "value": "total",
-      "page": null
+      "page": 5
     },
     "V15": {
       "value": "other or several",
-      "page": null
+      "page": 4
     }
   },
   "coding": {

@@ -31,40 +31,40 @@
       "value": [
         "thermopile"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "other",
-      "page": null
+      "page": 2
     },
     "signal_recovery": {
       "value": "chopper and lock-in",
-      "page": null
+      "page": 4
     },
     "materials_measured": {
       "value": [
         "clear float glass",
         "mat enamel black paint on float glass (reference)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "energy",
         "solar"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "One sentence on an in-house on-line program for the statistics; the lock-in's RS232 output is logged by a PC. No acquisition or control software is named.",
-      "page": null
+      "page": 5
     },
     "V02": {
       "value": "qualitative",
-      "page": null
+      "page": 3
     },
     "V03": {
       "value": "none",
@@ -73,12 +73,12 @@
     "V04": {
       "value": "tables in the paper",
       "note": "Table I holds the normalized DTE at seven angles with uncertainties; the absolute values are only plotted (Fig. 4).",
-      "page": null
+      "page": 8
     },
     "V05": {
       "value": "GUM-type budget (sources, sensitivities, combination)",
       "note": "Appendix: four components (three voltages and the reference emissivity) with partial derivatives, combined in quadrature with a factor 2; the GUM is reference 23.",
-      "page": null
+      "page": 11
     },
     "V06": {
       "stated": "yes",
@@ -88,37 +88,37 @@
       "wavelength_um": "total (detector band 5 to 20)",
       "temperature_K": 323,
       "note": "The tabulated uncertainties are on the self-referenced (normalized) DTE; the absolute values carry the reference's 0.01 as well but are only shown as error bars.",
-      "page": null
+      "page": 11
     },
     "V07": {
       "value": "other",
       "traceability_stated": "no",
       "reference_emissivity_stated": "yes",
-      "page": null
+      "page": 8
     },
     "V08": {
       "value": "other",
       "compared_against": "literature",
       "note": "The check is the float glass itself, against DTE derived from an NPL reflectance certificate and against published values; no second instrument measured the sample.",
-      "page": null
+      "page": 7
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 3
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 4
     },
     "V11": {
       "largest_mm": 80,
       "spot_mm": null,
       "shape": "plate",
-      "page": null
+      "page": 3
     },
     "V12": {
       "value": "university",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -126,11 +126,11 @@
     },
     "V14": {
       "value": "total",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 3
     }
   },
   "coding": {

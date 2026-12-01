@@ -29,39 +29,39 @@
         "DTGS",
         "InSb"
       ],
-      "page": null
+      "page": 4
     },
     "reference_type": {
       "value": "variable-temperature blackbody",
-      "page": null
+      "page": 4
     },
     "signal_recovery": {
       "value": "interferometer modulation",
-      "page": null
+      "page": 5
     },
     "materials_measured": {
       "value": [
         "lightly oxidised brass",
         "lightly oxidised nickel (NPL specimen)"
       ],
-      "page": null
+      "page": 1
     },
     "domain": {
       "value": [
         "metrology"
       ],
-      "page": null
+      "page": 1
     }
   },
   "layers": {
     "V01": {
       "value": "own code described",
       "note": "Own least-squares program (algorithm given in Section 3) written in Array Basic under the proprietary Spectra Calc / GRAMS/386 host from Galactic Industries.",
-      "page": null
+      "page": 4
     },
     "V02": {
       "value": "qualitative",
-      "page": null
+      "page": 4
     },
     "V03": {
       "value": "none",
@@ -73,7 +73,7 @@
     },
     "V05": {
       "value": "qualitative discussion of sources",
-      "page": null
+      "page": 4
     },
     "V06": {
       "stated": "yes",
@@ -83,36 +83,36 @@
       "wavelength_um": "3.18 to 5.06 (3145 and 1976 cm⁻¹)",
       "temperature_K": "296 to 389",
       "note": "The ± is given without a coverage factor or the word uncertainty; for brass the figure is a maximum variation between calculations (a repeatability).",
-      "page": null
+      "page": 8
     },
     "V07": {
       "value": "regression over several temperatures",
       "traceability_stated": "yes",
       "reference_emissivity_stated": "yes",
-      "page": null
+      "page": 7
     },
     "V08": {
       "value": "other",
       "compared_against": "an NMI",
-      "page": null
+      "page": 7
     },
     "V09": {
       "value": "measured or modelled with a stated term",
-      "page": null
+      "page": 2
     },
     "V10": {
       "value": "air",
-      "page": null
+      "page": 4
     },
     "V11": {
       "largest_mm": 25.0,
       "spot_mm": 6.4,
       "shape": "square",
-      "page": null
+      "page": 4
     },
     "V12": {
       "value": "mixed",
-      "page": null
+      "page": 1
     },
     "V13": {
       "value": "none",
@@ -120,11 +120,11 @@
     },
     "V14": {
       "value": "spectral",
-      "page": null
+      "page": 1
     },
     "V15": {
       "value": "electric furnace or heater",
-      "page": null
+      "page": 4
     }
   },
   "coding": {
